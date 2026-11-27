@@ -547,6 +547,21 @@
           </svg>
         </div>
       </div>
+
+      <!-- 18. Task Management (Jira & QA Test Management) -->
+      <div class="rail-item" id="railItemTaskManager" data-tooltip="Task Management"
+        onclick="switchRailItem(this, 'taskmanager')">
+        <div class="rail-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+            <rect x="8" y="2" width="8" height="4" rx="1" ry="1" />
+            <path d="m9 14 2 2 4-4" />
+          </svg>
+        </div>
+        <span class="rail-label">Task Management</span>
+        <span class="icon-badge" style="background: #2563EB;">12</span>
+      </div>
     </nav>
 
     <!-- MAIN AREA -->
@@ -9419,6 +9434,200 @@
         </div>
       </div>
 
+      <!-- =========================================================
+           TASK MANAGEMENT SECTION (JIRA + TEST CASE MANAGEMENT)
+      ========================================================= -->
+      <div id="task-manager-view" class="task-manager-view" style="display: none;">
+        <!-- Top Sub-Navigation -->
+        <div class="task-subnav-bar">
+          <div class="task-subnav-left">
+            <button type="button" class="task-subnav-tab active" id="taskTab-board" onclick="switchTaskTab('board')">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 3v18"/><path d="M15 3v18"/></svg>
+              Jira Board
+            </button>
+            <button type="button" class="task-subnav-tab" id="taskTab-testcases" onclick="switchTaskTab('testcases')">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+              Test Case Repository <span class="task-tab-badge" id="taskTcTotalBadge">24</span>
+            </button>
+            <button type="button" class="task-subnav-tab" id="taskTab-testruns" onclick="switchTaskTab('testruns')">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              Test Runs & Execution
+            </button>
+            <button type="button" class="task-subnav-tab" id="taskTab-backlog" onclick="switchTaskTab('backlog')">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+              Backlog & Sprints
+            </button>
+            <button type="button" class="task-subnav-tab" id="taskTab-traceability" onclick="switchTaskTab('traceability')">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M6 21V9a9 9 0 0 0 9 9"/></svg>
+              Traceability & QA Matrix
+            </button>
+          </div>
+          <div class="task-subnav-right">
+            <button type="button" class="task-btn-secondary" onclick="exportTestCasesCSV()">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Export CSV
+            </button>
+            <button type="button" class="task-btn-success" onclick="openStartTestRunModal()">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              Run Test Cycle
+            </button>
+            <button type="button" class="task-btn-outline" onclick="openCreateTestCaseModal()">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              + New Test Case
+            </button>
+            <button type="button" class="task-btn-primary" onclick="openCreateJiraModal()">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              + Create Issue
+            </button>
+          </div>
+        </div>
+
+        <!-- Filter & Control Bar -->
+        <div class="task-filter-bar">
+          <div class="task-search-wrap">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#64748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="text" id="taskGlobalSearch" class="task-search-input" placeholder="Search issues, keys (OMNI-108), or TC ID (TC_006)..." oninput="handleTaskFilterChange()">
+          </div>
+          <div class="task-filter-group">
+            <select id="taskFilterType" class="task-filter-select" onchange="handleTaskFilterChange()">
+              <option value="all">All Types</option>
+              <option value="Story">Story</option>
+              <option value="Bug">Bug</option>
+              <option value="Task">Task</option>
+              <option value="Epic">Epic</option>
+            </select>
+            <select id="taskFilterPriority" class="task-filter-select" onchange="handleTaskFilterChange()">
+              <option value="all">All Priorities</option>
+              <option value="Critical">Critical</option>
+              <option value="High">High</option>
+              <option value="Medium">Medium</option>
+              <option value="Low">Low</option>
+            </select>
+            <select id="taskFilterAssignee" class="task-filter-select" onchange="handleTaskFilterChange()">
+              <option value="all">All Assignees</option>
+            </select>
+            <select id="taskFilterStatus" class="task-filter-select" onchange="handleTaskFilterChange()">
+              <option value="all">All Statuses / Results</option>
+              <option value="To Do">To Do</option>
+              <option value="In Progress">In Progress</option>
+              <option value="Code Review">Code Review</option>
+              <option value="QA / Testing">QA / Testing</option>
+              <option value="Done">Done</option>
+              <option value="Pass">QA: Pass</option>
+              <option value="Fail">QA: Fail</option>
+              <option value="Blocked">QA: Blocked</option>
+            </select>
+            <button type="button" class="task-btn-clear" onclick="clearTaskFilters()">Reset Filters</button>
+          </div>
+        </div>
+
+        <!-- TAB 1: JIRA KANBAN BOARD -->
+        <div id="taskTabContent-board" class="task-tab-content">
+          <div class="jira-sprint-banner">
+            <div class="jira-sprint-info">
+              <div class="jira-sprint-title-row">
+                <span class="jira-sprint-badge">ACTIVE SPRINT</span>
+                <h3 class="jira-sprint-title" id="jiraActiveSprintTitle">Sprint 14: LMS Grievance & Insurance Refund Core</h3>
+                <span class="jira-sprint-dates">Nov 18, 2026 – Dec 02, 2026 (5 days remaining)</span>
+              </div>
+              <p class="jira-sprint-goal"><strong>Sprint Goal:</strong> Stabilize insurance cancellation data autofill, fix policy fetching bugs, and validate grievance submission workflows.</p>
+            </div>
+            <div class="jira-sprint-stats">
+              <div class="jira-stat-item">
+                <span class="jira-stat-num" id="jiraStatCompletedPoints">28 / 41</span>
+                <span class="jira-stat-label">Story Points</span>
+              </div>
+              <div class="jira-stat-item">
+                <span class="jira-stat-num" id="jiraStatDoneIssues">5 / 10</span>
+                <span class="jira-stat-label">Issues Resolved</span>
+              </div>
+              <div class="jira-stat-item">
+                <span class="jira-stat-num" style="color: #EF4444;" id="jiraStatOpenBugs">3</span>
+                <span class="jira-stat-label">Open Bugs</span>
+              </div>
+              <button type="button" class="task-btn-secondary" onclick="completeSprintPrompt()">Complete Sprint</button>
+            </div>
+          </div>
+
+          <div class="jira-board-columns" id="jiraBoardContainer">
+            <!-- Rendered by taskManagerApp.renderBoard() -->
+          </div>
+        </div>
+
+        <!-- TAB 2: TEST CASE REPOSITORY (TESTRAIL / XRAY STYLE) -->
+        <div id="taskTabContent-testcases" class="task-tab-content" style="display:none;">
+          <div class="tc-summary-bar">
+            <div class="tc-summary-stats">
+              <div class="tc-stat-card">
+                <span class="tc-stat-val" id="tcMetricTotal">24</span>
+                <span class="tc-stat-lbl">Total Test Cases</span>
+              </div>
+              <div class="tc-stat-card tc-stat-passed">
+                <span class="tc-stat-val" id="tcMetricPassed">14</span>
+                <span class="tc-stat-lbl">Passed (58.3%)</span>
+              </div>
+              <div class="tc-stat-card tc-stat-failed">
+                <span class="tc-stat-val" id="tcMetricFailed">8</span>
+                <span class="tc-stat-lbl">Failed (33.3%)</span>
+              </div>
+              <div class="tc-stat-card tc-stat-blocked">
+                <span class="tc-stat-val" id="tcMetricBlocked">2</span>
+                <span class="tc-stat-lbl">Blocked (8.4%)</span>
+              </div>
+            </div>
+            <div class="tc-progress-container">
+              <div class="tc-progress-labels">
+                <span>Execution Progress</span>
+                <span id="tcProgressPercent">91.6% Executed</span>
+              </div>
+              <div class="tc-progress-bar">
+                <div class="tc-prog-fill tc-prog-pass" id="tcProgPass" style="width: 58.3%;" title="Passed: 14"></div>
+                <div class="tc-prog-fill tc-prog-fail" id="tcProgFail" style="width: 33.3%;" title="Failed: 8"></div>
+                <div class="tc-prog-fill tc-prog-block" id="tcProgBlock" style="width: 8.4%;" title="Blocked: 2"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tc-suite-header-bar">
+            <div class="tc-suite-title-area">
+              <div class="tc-suite-badge">TEST SUITE</div>
+              <h3 class="tc-suite-title">Insurance Cancellation & Refund Tracker – Test Cases</h3>
+              <span class="tc-suite-env">Environment: <strong>Staging LMS v2.4.1</strong></span>
+            </div>
+            <div class="tc-suite-actions">
+              <button type="button" class="task-btn-secondary" onclick="batchMarkSelectedTC('Pass')">Mark Pass (Selected)</button>
+              <button type="button" class="task-btn-secondary" onclick="batchMarkSelectedTC('Fail')">Mark Fail (Selected)</button>
+            </div>
+          </div>
+
+          <div class="tc-table-wrapper" id="tcTableContainer">
+            <!-- Rendered by taskManagerApp.renderTestCases() -->
+          </div>
+        </div>
+
+        <!-- TAB 3: TEST RUNS & EXECUTION CYCLES -->
+        <div id="taskTabContent-testruns" class="task-tab-content" style="display:none;">
+          <div id="testRunsListContainer">
+            <!-- Rendered by taskManagerApp.renderTestRuns() -->
+          </div>
+        </div>
+
+        <!-- TAB 4: BACKLOG & SPRINTS -->
+        <div id="taskTabContent-backlog" class="task-tab-content" style="display:none;">
+          <div id="backlogSprintContainer">
+            <!-- Rendered by taskManagerApp.renderBacklog() -->
+          </div>
+        </div>
+
+        <!-- TAB 5: TRACEABILITY & QA METRICS -->
+        <div id="taskTabContent-traceability" class="task-tab-content" style="display:none;">
+          <div id="traceabilityContainer">
+            <!-- Rendered by taskManagerApp.renderTraceability() -->
+          </div>
+        </div>
+
+      </div>
+
     </main>
 
     <!-- Marketing Modals -->
@@ -15379,6 +15588,327 @@
     </div>
   </div>
 
+
+  <!-- JIRA ISSUE CREATION MODAL -->
+  <div id="jiraCreateModal" class="task-modal-backdrop" style="display: none;">
+    <div class="task-modal-card">
+      <div class="task-modal-header">
+        <div style="display: flex; align-items: center; gap: 10px;">
+          <div style="width: 32px; height: 32px; border-radius: 6px; background: #0052CC; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px;">J</div>
+          <div>
+            <h3 class="task-modal-title" id="jiraModalTitle">Create Jira Issue</h3>
+            <p style="margin: 0; font-size: 12px; color: #64748B;">Project: Omnichannel LMS (OMNI)</p>
+          </div>
+        </div>
+        <button type="button" class="task-modal-close-btn" onclick="closeCreateJiraModal()">&times;</button>
+      </div>
+      <div class="task-modal-body">
+        <form id="jiraCreateForm" onsubmit="submitCreateJiraIssue(event)">
+          <div class="task-form-row" style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px;">
+            <div class="task-form-group">
+              <label class="task-form-label">Issue Type <span style="color:#EF4444;">*</span></label>
+              <select id="jiraIssueType" class="task-form-control" required onchange="handleIssueTypeChange(this.value)">
+                <option value="Story">ðŸ“– Story</option>
+                <option value="Bug">ðŸ › Bug / Defect</option>
+                <option value="Task">â˜‘ Task</option>
+                <option value="Epic">âš¡ Epic</option>
+              </select>
+            </div>
+            <div class="task-form-group">
+              <label class="task-form-label">Priority</label>
+              <select id="jiraIssuePriority" class="task-form-control">
+                <option value="Critical">â®‘ Critical (Highest)</option>
+                <option value="High" selected>â®‘ High</option>
+                <option value="Medium">â•  Medium</option>
+                <option value="Low">â®“ Low</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="task-form-group">
+            <label class="task-form-label">Summary / Title <span style="color:#EF4444;">*</span></label>
+            <input type="text" id="jiraIssueSummary" class="task-form-control" placeholder="e.g. Verify Customer Name autofill fails and remains editable" required>
+          </div>
+
+          <div class="task-form-group">
+            <label class="task-form-label">Description / Steps to Reproduce</label>
+            <textarea id="jiraIssueDesc" class="task-form-control" rows="4" placeholder="Detailed description, preconditions, steps to reproduce, and acceptance criteria..."></textarea>
+          </div>
+
+          <div class="task-form-row" style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px;">
+            <div class="task-form-group">
+              <label class="task-form-label">Assignee</label>
+              <select id="jiraIssueAssignee" class="task-form-control">
+                <!-- Dynamically populated -->
+              </select>
+            </div>
+            <div class="task-form-group">
+              <label class="task-form-label">Story Points</label>
+              <input type="number" id="jiraIssuePoints" class="task-form-control" min="0" max="40" value="3">
+            </div>
+          </div>
+
+          <div class="task-form-row" style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px;">
+            <div class="task-form-group">
+              <label class="task-form-label">Sprint</label>
+              <select id="jiraIssueSprint" class="task-form-control">
+                <option value="Sprint 14" selected>Sprint 14 (Active)</option>
+                <option value="Sprint 15">Sprint 15 (Next)</option>
+                <option value="Backlog">Backlog</option>
+              </select>
+            </div>
+            <div class="task-form-group">
+              <label class="task-form-label">Linked Test Case(s)</label>
+              <input type="text" id="jiraIssueLinkedTC" class="task-form-control" placeholder="e.g. TC_006, TC_007">
+            </div>
+          </div>
+
+          <div class="task-modal-footer">
+            <button type="button" class="task-btn-secondary" onclick="closeCreateJiraModal()">Cancel</button>
+            <button type="submit" class="task-btn-primary" style="background: #0052CC; border-color: #0052CC;">Create Issue</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- TEST CASE CREATION / EDIT MODAL -->
+  <div id="tcCreateModal" class="task-modal-backdrop" style="display: none;">
+    <div class="task-modal-card">
+      <div class="task-modal-header">
+        <div style="display: flex; align-items: center; gap: 10px;">
+          <div style="width: 32px; height: 32px; border-radius: 6px; background: #059669; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px;">TC</div>
+          <div>
+            <h3 class="task-modal-title" id="tcModalTitle">New Test Case</h3>
+            <p style="margin: 0; font-size: 12px; color: #64748B;">Insurance Cancellation & Refund Tracker Suite</p>
+          </div>
+        </div>
+        <button type="button" class="task-modal-close-btn" onclick="closeCreateTestCaseModal()">&times;</button>
+      </div>
+      <div class="task-modal-body">
+        <form id="tcCreateForm" onsubmit="submitCreateTestCase(event)">
+          <div class="task-form-row" style="display: grid; grid-template-columns: 140px 1fr; gap: 14px;">
+            <div class="task-form-group">
+              <label class="task-form-label">TC ID <span style="color:#EF4444;">*</span></label>
+              <input type="text" id="tcFieldId" class="task-form-control" placeholder="TC_025" required>
+            </div>
+            <div class="task-form-group">
+              <label class="task-form-label">Section / Module</label>
+              <select id="tcFieldSection" class="task-form-control">
+                <option value="1. Grievance Team – Request Creation & Data Autofill">1. Grievance Team – Request Creation & Data Autofill</option>
+                <option value="2. Grievance Team – Validation & Submission">2. Grievance Team – Validation & Submission</option>
+                <option value="3. LMS Loan Disbursal & Payments Core">3. LMS Loan Disbursal & Payments Core</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="task-form-group">
+            <label class="task-form-label">Test Scenario <span style="color:#EF4444;">*</span></label>
+            <input type="text" id="tcFieldScenario" class="task-form-control" placeholder="e.g. Verify Customer Name autofill" required>
+          </div>
+
+          <div class="task-form-group">
+            <label class="task-form-label">Expected Result <span style="color:#EF4444;">*</span></label>
+            <textarea id="tcFieldExpected" class="task-form-control" rows="3" placeholder="Customer Name should populate correctly and remain read-only." required></textarea>
+          </div>
+
+          <div class="task-form-row" style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px;">
+            <div class="task-form-group">
+              <label class="task-form-label">Execution Result (Staging)</label>
+              <select id="tcFieldResult" class="task-form-control">
+                <option value="Pass">Pass</option>
+                <option value="Fail">Fail</option>
+                <option value="Blocked">Blocked</option>
+                <option value="Untested" selected>Untested</option>
+              </select>
+            </div>
+            <div class="task-form-group">
+              <label class="task-form-label">Linked Jira Issue</label>
+              <input type="text" id="tcFieldJiraKey" class="task-form-control" placeholder="e.g. OMNI-108">
+            </div>
+          </div>
+
+          <div class="task-form-group">
+            <label class="task-form-label">Actual Result / Defect Notes</label>
+            <textarea id="tcFieldActual" class="task-form-control" rows="2" placeholder="e.g. manually editable and not auto populate"></textarea>
+          </div>
+
+          <div class="task-modal-footer">
+            <button type="button" class="task-btn-secondary" onclick="closeCreateTestCaseModal()">Cancel</button>
+            <button type="submit" class="task-btn-success">Save Test Case</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE TEST RUNNER MODAL -->
+  <div id="testRunnerModal" class="task-modal-backdrop" style="display: none;">
+    <div class="task-modal-card" style="max-width: 700px;">
+      <div class="task-modal-header" style="background: #F8FAFC; border-bottom: 1px solid #E2E8F0;">
+        <div style="display: flex; align-items: center; gap: 10px;">
+          <span style="background: #2563EB; color: #fff; padding: 4px 8px; border-radius: 4px; font-weight: 700; font-size: 11px;">RUNNER</span>
+          <div>
+            <h3 class="task-modal-title" id="runnerSuiteTitle">Sprint 14 Staging Regression</h3>
+            <p style="margin: 0; font-size: 12px; color: #64748B;">Step <span id="runnerCurrentIndex">1</span> of <span id="runnerTotalCount">24</span></p>
+          </div>
+        </div>
+        <button type="button" class="task-modal-close-btn" onclick="closeTestRunnerModal()">&times;</button>
+      </div>
+
+      <div class="task-modal-body" style="padding: 24px;">
+        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px;">
+          <span id="runnerTcIdBadge" style="background: #EFF6FF; color: #1D4ED8; font-weight: 700; font-size: 13px; padding: 3px 8px; border-radius: 4px;">TC_001</span>
+          <span id="runnerSectionName" style="font-size: 12px; color: #64748B; font-weight: 500;">Grievance Team - Request Creation</span>
+        </div>
+
+        <h4 id="runnerScenario" style="font-size: 16px; font-weight: 700; color: #0F172A; margin: 0 0 16px 0;">Verify Insurance Refund Tracker tab visibility</h4>
+
+        <div style="background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 8px; padding: 14px 16px; margin-bottom: 16px;">
+          <label style="display: block; font-size: 11px; font-weight: 700; color: #64748B; text-transform: uppercase; margin-bottom: 4px;">Expected Result</label>
+          <div id="runnerExpected" style="font-size: 13.5px; color: #1E293B; line-height: 1.5;">Insurance Refund Tracker tab should be visible to authorized LMS users.</div>
+        </div>
+
+        <div style="margin-bottom: 20px;">
+          <label style="display: block; font-size: 11px; font-weight: 700; color: #64748B; text-transform: uppercase; margin-bottom: 6px;">Actual Result / Defect Observation</label>
+          <textarea id="runnerActualInput" class="task-form-control" rows="2" placeholder="Record actual behavior or defect notes here..."></textarea>
+        </div>
+
+        <div style="text-align: center; margin-bottom: 18px;">
+          <label style="display: block; font-size: 12px; font-weight: 600; color: #475569; margin-bottom: 10px;">Mark Execution Result for this Step:</label>
+          <div style="display: flex; justify-content: center; gap: 12px;">
+            <button type="button" class="runner-btn runner-btn-pass" onclick="runnerSubmitStatus('Pass')">âœ“ PASS</button>
+            <button type="button" class="runner-btn runner-btn-fail" onclick="runnerSubmitStatus('Fail')">âœ— FAIL</button>
+            <button type="button" class="runner-btn runner-btn-blocked" onclick="runnerSubmitStatus('Blocked')">âŠ˜ BLOCKED</button>
+          </div>
+        </div>
+
+        <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #E2E8F0; padding-top: 14px;">
+          <button type="button" class="task-btn-secondary" onclick="runnerNav(-1)">â†  Previous</button>
+          <label style="font-size: 12.5px; color: #475569; display: flex; align-items: center; gap: 6px; cursor: pointer;">
+            <input type="checkbox" id="runnerAutoJiraBug" checked>
+            Prompt to log Jira Bug on Failure
+          </label>
+          <button type="button" class="task-btn-secondary" onclick="runnerNav(1)">Next â†’</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JIRA ISSUE DETAIL DRAWER -->
+  <div id="jiraIssueDrawerBackdrop" class="jira-drawer-backdrop" style="display: none;" onclick="closeJiraDrawer()"></div>
+  <div id="jiraIssueDrawer" class="jira-drawer" style="display: none;">
+    <div class="jira-drawer-header">
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <span id="drawerIssueTypeBadge" class="jira-type-pill jira-type-bug">ðŸ › Bug</span>
+        <span id="drawerIssueKey" class="jira-drawer-key">OMNI-108</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px;">
+        <button type="button" class="task-btn-secondary" style="padding: 4px 10px; font-size: 12px;" onclick="copyIssueLink()">Copy Key</button>
+        <button type="button" class="task-modal-close-btn" onclick="closeJiraDrawer()">&times;</button>
+      </div>
+    </div>
+
+    <div class="jira-drawer-body">
+      <!-- Left Column: Summary, Description, Subtasks, Comments -->
+      <div class="jira-drawer-main">
+        <h2 id="drawerSummary" class="jira-drawer-title" contenteditable="true" onblur="updateDrawerIssueSummary(this.innerText)">Customer Name, Phone & Email are editable instead of auto-populated read-only</h2>
+
+        <div style="margin-bottom: 24px;">
+          <label class="jira-section-label">Description</label>
+          <div id="drawerDescription" class="jira-drawer-desc" contenteditable="true" onblur="updateDrawerIssueDesc(this.innerText)">
+            <!-- Rendered dynamically -->
+          </div>
+        </div>
+
+        <!-- Linked Test Cases Box -->
+        <div style="margin-bottom: 24px;">
+          <label class="jira-section-label">Linked Test Cases (QA)</label>
+          <div id="drawerLinkedTCContainer" style="display: flex; flex-wrap: wrap; gap: 8px;">
+            <!-- Rendered dynamically -->
+          </div>
+        </div>
+
+        <!-- Subtasks Section -->
+        <div style="margin-bottom: 24px;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+            <label class="jira-section-label" style="margin: 0;">Sub-tasks & Checklist</label>
+            <button type="button" class="task-btn-secondary" style="font-size: 11px; padding: 2px 8px;" onclick="addDrawerSubtask()">+ Add item</button>
+          </div>
+          <div id="drawerSubtasksList" class="jira-subtasks-list">
+            <!-- Rendered dynamically -->
+          </div>
+        </div>
+
+        <!-- Comments & Activity -->
+        <div>
+          <label class="jira-section-label">Activity & Comments</label>
+          <div id="drawerCommentsList" style="margin-bottom: 12px;"></div>
+          <div class="jira-comment-box">
+            <textarea id="drawerNewCommentInput" class="task-form-control" rows="2" placeholder="Add a comment... (use @name to mention)"></textarea>
+            <div style="display: flex; justify-content: flex-end; margin-top: 8px;">
+              <button type="button" class="task-btn-primary" style="font-size: 12px; padding: 6px 14px;" onclick="submitDrawerComment()">Save Comment</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Status, Assignee, Priority, Story Points, Sprint -->
+      <div class="jira-drawer-sidebar">
+        <div class="jira-sidebar-group">
+          <label class="jira-sidebar-label">Status</label>
+          <select id="drawerStatusSelect" class="task-form-control" onchange="updateDrawerIssueStatus(this.value)">
+            <option value="To Do">To Do</option>
+            <option value="In Progress">In Progress</option>
+            <option value="Code Review">Code Review</option>
+            <option value="QA / Testing">QA / Testing</option>
+            <option value="Done">Done</option>
+          </select>
+        </div>
+
+        <div class="jira-sidebar-group">
+          <label class="jira-sidebar-label">Assignee</label>
+          <select id="drawerAssigneeSelect" class="task-form-control" onchange="updateDrawerIssueAssignee(this.value)">
+            <!-- Rendered dynamically -->
+          </select>
+        </div>
+
+        <div class="jira-sidebar-group">
+          <label class="jira-sidebar-label">Priority</label>
+          <select id="drawerPrioritySelect" class="task-form-control" onchange="updateDrawerIssuePriority(this.value)">
+            <option value="Critical">â®‘ Critical</option>
+            <option value="High">â®‘ High</option>
+            <option value="Medium">â•  Medium</option>
+            <option value="Low">â®“ Low</option>
+          </select>
+        </div>
+
+        <div class="jira-sidebar-group">
+          <label class="jira-sidebar-label">Story Points</label>
+          <input type="number" id="drawerPointsInput" class="task-form-control" min="0" max="40" onchange="updateDrawerIssuePoints(this.value)">
+        </div>
+
+        <div class="jira-sidebar-group">
+          <label class="jira-sidebar-label">Sprint</label>
+          <select id="drawerSprintSelect" class="task-form-control" onchange="updateDrawerIssueSprint(this.value)">
+            <option value="Sprint 14">Sprint 14 (Active)</option>
+            <option value="Sprint 15">Sprint 15 (Next)</option>
+            <option value="Backlog">Backlog</option>
+          </select>
+        </div>
+
+        <div class="jira-sidebar-group">
+          <label class="jira-sidebar-label">Reporter</label>
+          <div style="font-size: 13px; color: #1E293B; font-weight: 500;">Thor Odinson</div>
+        </div>
+
+        <div class="jira-sidebar-group">
+          <label class="jira-sidebar-label">Created</label>
+          <div style="font-size: 12px; color: #64748B;">Nov 20, 2026, 11:42 AM</div>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <div id="railFloatingTooltip" class="rail-floating-tooltip"></div>
   <!-- Modularized Application Script -->
