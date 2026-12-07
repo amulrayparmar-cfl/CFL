@@ -3409,6 +3409,11 @@
         const isTarget = (btn.getAttribute('data-omni-tab') === tabName);
         btn.classList.toggle('active', isTarget);
       });
+      const kpiPop = document.getElementById('kpiFilterPopover');
+      const filterBtn = document.getElementById('omniFilterToggleBtn');
+      if (kpiPop) kpiPop.classList.remove('show');
+      if (filterBtn) filterBtn.classList.remove('active');
+
       if (tabName === 'tickets') {
         switchView('tickets');
       } else if (tabName === 'manageall') {
@@ -3420,13 +3425,66 @@
       } else if (tabName === 'kpi') {
         switchView('kpi');
       }
+      if (typeof updateKpiFilterBadge === 'function') {
+        updateKpiFilterBadge();
+      }
       if (window.lucide) {
         window.lucide.createIcons();
       }
     }
 
-    function toggleOmniFilters() {
+    function updateKpiFilterBadge() {
+      const badge = document.getElementById('kpiFilterCountBadge');
+      const viewKpi = document.getElementById('view-kpi');
+      if (!badge) return;
+      if (!viewKpi || !viewKpi.classList.contains('active')) {
+        badge.style.display = 'none';
+        return;
+      }
+      const ids = ['kpiFilterCreated', 'kpiFilterDept', 'kpiFilterNBFC', 'kpiFilterClosed', 'kpiFilterTeammate'];
+      let activeCount = 0;
+      ids.forEach(id => {
+        if (typeof getSelectedValues === 'function') {
+          if (getSelectedValues(id).length > 0) activeCount++;
+        } else {
+          const el = document.getElementById(id);
+          if (el && el.value && el.value.toLowerCase() !== 'all') activeCount++;
+        }
+      });
+      badge.textContent = String(activeCount);
+      badge.style.display = activeCount > 0 ? 'inline-block' : 'none';
+    }
+
+    function onKpiFilterChanged() {
+      if (typeof filterKpi === 'function') filterKpi();
+      updateKpiFilterBadge();
+    }
+
+    function resetKpiFilters() {
+      const ids = ['kpiFilterCreated', 'kpiFilterDept', 'kpiFilterNBFC', 'kpiFilterClosed', 'kpiFilterTeammate'];
+      ids.forEach(id => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        el.value = 'All';
+        if (el.selectedValues) el.selectedValues = ['All'];
+        if (typeof refreshSearchSelect === 'function') refreshSearchSelect(el);
+      });
+      onKpiFilterChanged();
+    }
+
+    function toggleOmniFilters(ev) {
       const btn = document.getElementById('omniFilterToggleBtn');
+      const viewKpi = document.getElementById('view-kpi');
+      if (viewKpi && viewKpi.classList.contains('active')) {
+        if (ev && ev.stopPropagation) ev.stopPropagation();
+        const pop = document.getElementById('kpiFilterPopover');
+        if (pop) {
+          const willOpen = !pop.classList.contains('show');
+          pop.classList.toggle('show', willOpen);
+          if (btn) btn.classList.toggle('active', willOpen);
+        }
+        return;
+      }
       const viewTickets = document.getElementById('view-tickets');
       if (viewTickets && viewTickets.classList.contains('active')) {
         const tb = viewTickets.querySelector('.filterbar');
@@ -3444,6 +3502,17 @@
         if (btn) btn.classList.toggle('active', isHidden);
       }
     }
+
+    document.addEventListener('click', function (ev) {
+      const pop = document.getElementById('kpiFilterPopover');
+      const btn = document.getElementById('omniFilterToggleBtn');
+      if (pop && pop.classList.contains('show')) {
+        if (!pop.contains(ev.target) && (!btn || !btn.contains(ev.target))) {
+          pop.classList.remove('show');
+          if (btn) btn.classList.remove('active');
+        }
+      }
+    });
 
     function handleOmniCustomerSearch(val) {
       const q = (val || '').trim();

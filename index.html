@@ -760,10 +760,83 @@
               <input type="text" id="omniCustomerSearch" placeholder="search: ticketID, phone, name"
                 oninput="handleOmniCustomerSearch(this.value)">
             </div>
-            <button type="button" class="omni-filter-btn" id="omniFilterToggleBtn" onclick="toggleOmniFilters()">
-              <i data-lucide="filter" style="width: 14px; height: 14px;"></i>
-              <span>Filters</span>
-            </button>
+            <div style="position: relative; display: inline-block;">
+              <button type="button" class="omni-filter-btn" id="omniFilterToggleBtn" onclick="toggleOmniFilters(event)">
+                <i data-lucide="filter" style="width: 14px; height: 14px;"></i>
+                <span>Filters</span>
+                <span id="kpiFilterCountBadge"
+                  style="display:none; background:#2563EB; color:#fff; border-radius:10px; padding:1px 6px; font-size:10px; font-weight:700;"></span>
+              </button>
+
+              <!-- KPI Dashboard Filter Popover (LMS pattern) -->
+              <div class="filter-popover" id="kpiFilterPopover" onclick="event.stopPropagation()"
+                style="width: 320px; right: 0; top: 100%; margin-top: 8px; z-index: 250;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                  <strong style="font-size: 13px; color: #0F172A;">Filter KPI Dashboard</strong>
+                  <a href="javascript:void(0)" onclick="resetKpiFilters()"
+                    style="font-size: 12px; color: #2563EB; text-decoration: none; font-weight: 600;">Reset All</a>
+                </div>
+                <div class="form-group" style="margin-bottom: 10px;">
+                  <label
+                    style="font-size: 11px; font-weight: 600; color: #475569; margin-bottom: 4px; display: block; text-transform: uppercase;">Opened
+                    Date/Created Date</label>
+                  <select id="kpiFilterCreated" class="ins-form-select" onchange="onKpiFilterChanged()">
+                    <option value="All">All</option>
+                    <option value="Today">Today</option>
+                    <option value="Yesterday">Yesterday</option>
+                    <option value="This Week">This Week</option>
+                  </select>
+                </div>
+                <div class="form-group" style="margin-bottom: 10px;">
+                  <label
+                    style="font-size: 11px; font-weight: 600; color: #475569; margin-bottom: 4px; display: block; text-transform: uppercase;">Department</label>
+                  <select id="kpiFilterDept" class="ins-form-select" onchange="onKpiFilterChanged()">
+                    <option value="All">All</option>
+                    <option value="Support">Support</option>
+                    <option value="Collection">Collection</option>
+                    <option value="Legal Related">Legal Related</option>
+                    <option value="Grievance">Grievance</option>
+                  </select>
+                </div>
+                <div class="form-group" style="margin-bottom: 10px;">
+                  <label
+                    style="font-size: 11px; font-weight: 600; color: #475569; margin-bottom: 4px; display: block; text-transform: uppercase;">NBFC
+                    Partner</label>
+                  <select id="kpiFilterNBFC" class="ins-form-select" onchange="onKpiFilterChanged()">
+                    <option value="All">All</option>
+                    <option value="Chinmay Finlease Limited">Chinmay Finlease Limited</option>
+                    <option value="TAPADIYA CAPITAL PRIVATE">TAPADIYA CAPITAL PRIVATE</option>
+                  </select>
+                </div>
+                <div class="form-group" style="margin-bottom: 10px;">
+                  <label
+                    style="font-size: 11px; font-weight: 600; color: #475569; margin-bottom: 4px; display: block; text-transform: uppercase;">Date/Time
+                    Closed</label>
+                  <select id="kpiFilterClosed" class="ins-form-select" onchange="onKpiFilterChanged()">
+                    <option value="All">All</option>
+                    <option value="Today" selected>equals Today</option>
+                    <option value="Yesterday">equals Yesterday</option>
+                  </select>
+                </div>
+                <div class="form-group" style="margin-bottom: 14px;">
+                  <label
+                    style="font-size: 11px; font-weight: 600; color: #475569; margin-bottom: 4px; display: block; text-transform: uppercase;">Teammate</label>
+                  <select id="kpiFilterTeammate" class="ins-form-select" onchange="onKpiFilterChanged()">
+                    <option value="All">All</option>
+                    <option value="a1">Natalie Portman</option>
+                    <option value="a2">Emma Watson</option>
+                    <option value="a3">Angelina Jolie</option>
+                    <option value="a4">Anne Hathaway</option>
+                    <option value="a5">Chris Hemsworth</option>
+                    <option value="a6">Tom Hiddleston</option>
+                    <option value="a7">Charlize Theron</option>
+                    <option value="a8">Florence Pugh</option>
+                  </select>
+                </div>
+                <button type="button" class="ins-btn ins-btn-indigo" style="width: 100%; justify-content: center;"
+                  onclick="toggleOmniFilters(event)">Done</button>
+              </div>
+            </div>
             <button type="button" class="omni-fullscreen-btn" id="omniFullscreenBtn" onclick="toggleOmniFullscreen()"
               title="Expand in Chrome">
               <i data-lucide="maximize-2" style="width: 15px; height: 15px;"></i>
@@ -1165,73 +1238,6 @@
               </div>
               <button class="btn btn-ghost" onclick="refreshKpiData()"
                 style="color: var(--ink-soft); border-color: var(--line);">🔄 Refresh</button>
-            </div>
-
-            <!-- FILTERS -->
-            <div
-              style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin-bottom: 24px; background: var(--panel); padding: 16px; border-radius: 8px; border: 1px solid var(--line);">
-              <div>
-                <label
-                  style="display: block; font-size: 11px; font-weight: 600; color: var(--ink-soft); margin-bottom: 6px; text-transform: uppercase;">Opened
-                  Date/Created Date</label>
-                <select id="kpiFilterCreated" onchange="filterKpi()"
-                  style="width: 100%; background: var(--bg); color: var(--ink); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; font-size: 12.5px; outline: none; cursor: pointer;">
-                  <option value="All">All</option>
-                  <option value="Today">Today</option>
-                  <option value="Yesterday">Yesterday</option>
-                  <option value="This Week">This Week</option>
-                </select>
-              </div>
-              <div>
-                <label
-                  style="display: block; font-size: 11px; font-weight: 600; color: var(--ink-soft); margin-bottom: 6px; text-transform: uppercase;">Department</label>
-                <select id="kpiFilterDept" onchange="filterKpi()"
-                  style="width: 100%; background: var(--bg); color: var(--ink); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; font-size: 12.5px; outline: none; cursor: pointer;">
-                  <option value="All">All</option>
-                  <option value="Support">Support</option>
-                  <option value="Collection">Collection</option>
-                  <option value="Legal Related">Legal Related</option>
-                  <option value="Grievance">Grievance</option>
-                </select>
-              </div>
-              <div>
-                <label
-                  style="display: block; font-size: 11px; font-weight: 600; color: var(--ink-soft); margin-bottom: 6px; text-transform: uppercase;">NBFC
-                  Partner</label>
-                <select id="kpiFilterNBFC" onchange="filterKpi()"
-                  style="width: 100%; background: var(--bg); color: var(--ink); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; font-size: 12.5px; outline: none; cursor: pointer;">
-                  <option value="All">All</option>
-                  <option value="Chinmay Finlease Limited">Chinmay Finlease Limited</option>
-                  <option value="TAPADIYA CAPITAL PRIVATE">TAPADIYA CAPITAL PRIVATE</option>
-                </select>
-              </div>
-              <div>
-                <label
-                  style="display: block; font-size: 11px; font-weight: 600; color: var(--ink-soft); margin-bottom: 6px; text-transform: uppercase;">Date/Time
-                  Closed</label>
-                <select id="kpiFilterClosed" onchange="filterKpi()"
-                  style="width: 100%; background: var(--bg); color: var(--ink); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; font-size: 12.5px; outline: none; cursor: pointer;">
-                  <option value="All">All</option>
-                  <option value="Today" selected>equals Today</option>
-                  <option value="Yesterday">equals Yesterday</option>
-                </select>
-              </div>
-              <div>
-                <label
-                  style="display: block; font-size: 11px; font-weight: 600; color: var(--ink-soft); margin-bottom: 6px; text-transform: uppercase;">Teammate</label>
-                <select id="kpiFilterTeammate" onchange="filterKpi()"
-                  style="width: 100%; background: var(--bg); color: var(--ink); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; font-size: 12.5px; outline: none; cursor: pointer;">
-                  <option value="All">All</option>
-                  <option value="a1">Natalie Portman</option>
-                  <option value="a2">Emma Watson</option>
-                  <option value="a3">Angelina Jolie</option>
-                  <option value="a4">Anne Hathaway</option>
-                  <option value="a5">Chris Hemsworth</option>
-                  <option value="a6">Tom Hiddleston</option>
-                  <option value="a7">Charlize Theron</option>
-                  <option value="a8">Florence Pugh</option>
-                </select>
-              </div>
             </div>
 
             <!-- GRID OF CARDS -->
