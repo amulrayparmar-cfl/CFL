@@ -3417,6 +3417,8 @@
         switchView('customers');
       } else if (tabName === 'team') {
         switchView('team');
+      } else if (tabName === 'kpi') {
+        switchView('kpi');
       }
       if (window.lucide) {
         window.lucide.createIcons();
