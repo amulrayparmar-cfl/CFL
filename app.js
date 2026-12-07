@@ -1,4 +1,4 @@
-    function escapeHTML(str) {
+﻿    function escapeHTML(str) {
       if (str === null || str === undefined) return '';
       return String(str)
         .replace(/&/g, '&amp;')
@@ -13,13 +13,13 @@
     ========================================================= */
     const AGENTS = [
       { id: 'qt', name: 'QA Test', assigned: 14, resolved: 9, aht: '11m', sla: 96, csat: 4.7 },
-      { id: 'as', name: 'Akhil Shah', assigned: 12, resolved: 8, aht: '12m', sla: 92, csat: 4.6 },
-      { id: 'ys', name: 'Yash Suthar', assigned: 10, resolved: 7, aht: '10m', sla: 95, csat: 4.8 },
-      { id: 'a1', name: 'Riya Sen', assigned: 14, resolved: 9, aht: '11m', sla: 96, csat: 4.7 },
+      { id: 'as', name: 'Hugh Jackman', assigned: 12, resolved: 8, aht: '12m', sla: 92, csat: 4.6 },
+      { id: 'ys', name: 'Keanu Reeves', assigned: 10, resolved: 7, aht: '10m', sla: 95, csat: 4.8 },
+      { id: 'a1', name: 'Natalie Portman', assigned: 14, resolved: 9, aht: '11m', sla: 96, csat: 4.7 },
       { id: 'a2', name: 'Emma Watson', assigned: 11, resolved: 7, aht: '14m', sla: 88, csat: 4.4 },
-      { id: 'a3', name: 'Ananya Iyer', assigned: 9, resolved: 8, aht: '9m', sla: 99, csat: 4.9 },
-      { id: 'a4', name: 'Farhan Ali', assigned: 16, resolved: 10, aht: '18m', sla: 79, csat: 4.1 },
-      { id: 'a5', name: 'Priya Nair', assigned: 6, resolved: 6, aht: '8m', sla: 100, csat: 4.8 },
+      { id: 'a3', name: 'Angelina Jolie', assigned: 9, resolved: 8, aht: '9m', sla: 99, csat: 4.9 },
+      { id: 'a4', name: 'Christian Bale', assigned: 16, resolved: 10, aht: '18m', sla: 79, csat: 4.1 },
+      { id: 'a5', name: 'Anne Hathaway', assigned: 6, resolved: 6, aht: '8m', sla: 100, csat: 4.8 },
     ];
     const DEPT_AGENTS = {
       "Support": ["a2", "a4"],
@@ -1458,37 +1458,37 @@
     }
 
     const CUSTOMERS = [
-      { name: 'Aarav Sharma', phone: '+91 98765 01101', loanStage: 'EMI active', closedBy: 'Riya Sen', npsScore: 9, starRating: 5, feedbackContent: 'Quick resolution on double EMI deduction. Very prompt!' },
-      { name: 'Advard', phone: '+1 647 555 0119', loanStage: 'KYC verification', closedBy: 'Emma Watson', npsScore: 8, starRating: 4, feedbackContent: 'Aadhaar upload guide was clear and helpful.' },
-      { name: 'Ariel Elves', phone: '+1 905 555 0134', loanStage: 'Disbursal pending', closedBy: 'Priya Nair', npsScore: 8, starRating: 4, feedbackContent: 'Escalated quickly and resolved disbursal delay.' },
-      { name: 'Arnold Black', phone: '+1 416 555 0177', loanStage: 'Pre-disbursement', closedBy: 'Farhan Ali', npsScore: 9, starRating: 5, feedbackContent: 'Explained tenure options clearly.' },
-      { name: 'Arvin White', phone: '+1 437 555 0188', loanStage: 'EMI active', closedBy: 'Priya Nair', npsScore: 7, starRating: 3, feedbackContent: 'Grievance taken seriously by manager.' },
-      { name: 'Alisa', phone: '+1 416 555 0199', loanStage: 'Loan closed', closedBy: 'Emma Watson', npsScore: 9, starRating: 5, feedbackContent: 'Double processing fee refunded within 24 hours.' },
-      { name: 'Rohan Verma', phone: '+91 98765 01210', loanStage: 'Disbursal pending', closedBy: 'Riya Sen', npsScore: 8, starRating: 4, feedbackContent: 'Bank transfer issue resolved smoothly.' },
+      { name: 'Shah Rukh Khan', phone: '+91 98765 01101', loanStage: 'EMI active', closedBy: 'Natalie Portman', npsScore: 9, starRating: 5, feedbackContent: 'Quick resolution on double EMI deduction. Very prompt!' },
+      { name: 'Kartik Aaryan', phone: '+1 647 555 0119', loanStage: 'KYC verification', closedBy: 'Emma Watson', npsScore: 8, starRating: 4, feedbackContent: 'Aadhaar upload guide was clear and helpful.' },
+      { name: 'Ayushmann Khurrana', phone: '+1 905 555 0134', loanStage: 'Disbursal pending', closedBy: 'Anne Hathaway', npsScore: 8, starRating: 4, feedbackContent: 'Escalated quickly and resolved disbursal delay.' },
+      { name: 'Rajkummar Rao', phone: '+1 416 555 0177', loanStage: 'Pre-disbursement', closedBy: 'Christian Bale', npsScore: 9, starRating: 5, feedbackContent: 'Explained tenure options clearly.' },
+      { name: 'Sidharth Malhotra', phone: '+1 437 555 0188', loanStage: 'EMI active', closedBy: 'Anne Hathaway', npsScore: 7, starRating: 3, feedbackContent: 'Grievance taken seriously by manager.' },
+      { name: 'Katrina Kaif', phone: '+1 416 555 0199', loanStage: 'Loan closed', closedBy: 'Emma Watson', npsScore: 9, starRating: 5, feedbackContent: 'Double processing fee refunded within 24 hours.' },
+      { name: 'Salman Khan', phone: '+91 98765 01210', loanStage: 'Disbursal pending', closedBy: 'Natalie Portman', npsScore: 8, starRating: 4, feedbackContent: 'Bank transfer issue resolved smoothly.' },
       { name: 'Sanya Malhotra', phone: '+1 647 555 0222', loanStage: 'KYC verification', closedBy: 'Emma Watson', npsScore: 9, starRating: 5, feedbackContent: 'OTP timeout guidance was very clear.' },
-      { name: 'Rohan Gupta', phone: '+1 416 555 0233', loanStage: 'EMI active', closedBy: 'Ananya Iyer', npsScore: 8, starRating: 4, feedbackContent: 'Auto-debit failure issue sorted out.' },
-      { name: 'Vikramaditya Rao', phone: '+1 905 555 0244', loanStage: 'Legal review', closedBy: 'Priya Nair', npsScore: 7, starRating: 3, feedbackContent: 'Legal clarification provided.' },
-      { name: 'Deepika Padukone', phone: '+1 437 555 0255', loanStage: 'EMI active', closedBy: 'Priya Nair', npsScore: 9, starRating: 5, feedbackContent: 'Collection call complaint investigated professionally.' },
-      { name: 'Kabir Singh', phone: '+1 416 555 0266', loanStage: 'Loan closed', closedBy: 'Farhan Ali', npsScore: 9, starRating: 5, feedbackContent: 'Mobile number update completed fast.' },
+      { name: 'Rohan Gupta', phone: '+1 416 555 0233', loanStage: 'EMI active', closedBy: 'Aishwarya Rai', npsScore: 8, starRating: 4, feedbackContent: 'Auto-debit failure issue sorted out.' },
+      { name: 'Vikramaditya Rao', phone: '+1 905 555 0244', loanStage: 'Legal review', closedBy: 'Anne Hathaway', npsScore: 7, starRating: 3, feedbackContent: 'Legal clarification provided.' },
+      { name: 'Deepika Padukone', phone: '+1 437 555 0255', loanStage: 'EMI active', closedBy: 'Anne Hathaway', npsScore: 9, starRating: 5, feedbackContent: 'Collection call complaint investigated professionally.' },
+      { name: 'Kabir Singh', phone: '+1 416 555 0266', loanStage: 'Loan closed', closedBy: 'Christian Bale', npsScore: 9, starRating: 5, feedbackContent: 'Mobile number update completed fast.' },
       { name: 'Meera Chopra', phone: '+1 647 555 0277', loanStage: 'KYC verification', closedBy: 'Emma Watson', npsScore: 8, starRating: 4, feedbackContent: 'Helpful response on PAN re-upload.' },
-      { name: 'Tarun Bajaj', phone: '+1 905 555 0288', loanStage: 'Disbursal pending', closedBy: 'Ananya Iyer', npsScore: 8, starRating: 4, feedbackContent: 'IFSC correction guidance was helpful.' },
-      { name: 'Siddharth Malhotra', phone: '+1 416 555 0299', loanStage: 'Legal review', closedBy: 'Priya Nair', npsScore: 7, starRating: 3, feedbackContent: 'Arbitration hearing schedule details provided.' },
-      { name: 'Nisha Verma', phone: '+1 437 555 0311', loanStage: 'EMI active', closedBy: 'Riya Sen', npsScore: 9, starRating: 5, feedbackContent: 'Repayment extension approved.' },
+      { name: 'Tarun Bajaj', phone: '+1 905 555 0288', loanStage: 'Disbursal pending', closedBy: 'Aishwarya Rai', npsScore: 8, starRating: 4, feedbackContent: 'IFSC correction guidance was helpful.' },
+      { name: 'Siddharth Malhotra', phone: '+1 416 555 0299', loanStage: 'Legal review', closedBy: 'Anne Hathaway', npsScore: 7, starRating: 3, feedbackContent: 'Arbitration hearing schedule details provided.' },
+      { name: 'Nisha Verma', phone: '+1 437 555 0311', loanStage: 'EMI active', closedBy: 'Natalie Portman', npsScore: 9, starRating: 5, feedbackContent: 'Repayment extension approved.' },
       { name: 'Varun Dhawan', phone: '+1 647 555 0322', loanStage: 'Pre-disbursement', closedBy: 'Emma Watson', npsScore: 9, starRating: 5, feedbackContent: 'Very fast customer support response.' },
-      { name: 'Shraddha Kapoor', phone: '+1 416 555 0333', loanStage: 'Loan closed', closedBy: 'Farhan Ali', npsScore: 8, starRating: 4, feedbackContent: 'Loan NOC document sent on email.' },
-      { name: 'Ayushmann Khurrana', phone: '+1 905 555 0344', loanStage: 'EMI active', closedBy: 'Ananya Iyer', npsScore: 9, starRating: 5, feedbackContent: 'Great service overall.' },
-      { name: 'Kriti Sanon', phone: '+1 437 555 0355', loanStage: 'Disbursal pending', closedBy: 'Riya Sen', npsScore: 8, starRating: 4, feedbackContent: 'Clear communication.' },
+      { name: 'Shraddha Kapoor', phone: '+1 416 555 0333', loanStage: 'Loan closed', closedBy: 'Christian Bale', npsScore: 8, starRating: 4, feedbackContent: 'Loan NOC document sent on email.' },
+      { name: 'Ayushmann Khurrana', phone: '+1 905 555 0344', loanStage: 'EMI active', closedBy: 'Aishwarya Rai', npsScore: 9, starRating: 5, feedbackContent: 'Great service overall.' },
+      { name: 'Kriti Sanon', phone: '+1 437 555 0355', loanStage: 'Disbursal pending', closedBy: 'Natalie Portman', npsScore: 8, starRating: 4, feedbackContent: 'Clear communication.' },
       { name: 'Rajkummar Rao', phone: '+1 416 555 0366', loanStage: 'EMI active', closedBy: 'Emma Watson', npsScore: 9, starRating: 5, feedbackContent: 'Excellent assistance!' },
       { name: 'Amit Sharma', phone: '+1 647 555 0411', loanStage: 'EMI active', closedBy: 'Emma Watson', npsScore: 10, starRating: 5, feedbackContent: 'Excellent work on resolving my account login issue.' },
-      { name: 'Neha Sen', phone: '+1 416 555 0412', loanStage: 'EMI active', closedBy: 'Riya Sen', npsScore: 9, starRating: 5, feedbackContent: 'Prompt foreclosure calculation.' },
-      { name: 'Rahul Bose', phone: '+1 437 555 0413', loanStage: 'Disbursal pending', closedBy: 'Ananya Iyer', npsScore: 8, starRating: 4, feedbackContent: 'Corrected bank mandate details.' },
-      { name: 'Pooja Roy', phone: '+1 905 555 0414', loanStage: 'Loan closed', closedBy: 'Priya Nair', npsScore: 9, starRating: 5, feedbackContent: 'Extremely helpful grievance redressal.' },
+      { name: 'Neha Sen', phone: '+1 416 555 0412', loanStage: 'EMI active', closedBy: 'Natalie Portman', npsScore: 9, starRating: 5, feedbackContent: 'Prompt foreclosure calculation.' },
+      { name: 'Rahul Bose', phone: '+1 437 555 0413', loanStage: 'Disbursal pending', closedBy: 'Aishwarya Rai', npsScore: 8, starRating: 4, feedbackContent: 'Corrected bank mandate details.' },
+      { name: 'Pooja Roy', phone: '+1 905 555 0414', loanStage: 'Loan closed', closedBy: 'Anne Hathaway', npsScore: 9, starRating: 5, feedbackContent: 'Extremely helpful grievance redressal.' },
       { name: 'Vijay Kumar', phone: '+1 647 555 0415', loanStage: 'EMI active', closedBy: 'Emma Watson', npsScore: null },
-      { name: 'Sunita Rao', phone: '+1 416 555 0416', loanStage: 'Disbursal pending', closedBy: 'Riya Sen', npsScore: null },
-      { name: 'Anil Kapoor', phone: '+1 437 555 0417', loanStage: 'Loan closed', closedBy: 'Ananya Iyer', npsScore: null },
-      { name: 'Karan Johar', phone: '+1 905 555 0418', loanStage: 'Legal review', closedBy: 'Priya Nair', npsScore: null },
+      { name: 'Deepika Padukone', phone: '+1 416 555 0416', loanStage: 'Disbursal pending', closedBy: 'Natalie Portman', npsScore: null },
+      { name: 'Anil Kapoor', phone: '+1 437 555 0417', loanStage: 'Loan closed', closedBy: 'Aishwarya Rai', npsScore: null },
+      { name: 'Karan Johar', phone: '+1 905 555 0418', loanStage: 'Legal review', closedBy: 'Anne Hathaway', npsScore: null },
       { name: 'Rajesh Khanna', phone: '+1 647 555 0419', loanStage: 'EMI active', closedBy: 'Emma Watson', npsScore: null },
-      { name: 'Jitendra Prasad', phone: '+1 416 555 0420', loanStage: 'Pre-disbursement', closedBy: 'Riya Sen', npsScore: null },
+      { name: 'Jitendra Prasad', phone: '+1 416 555 0420', loanStage: 'Pre-disbursement', closedBy: 'Natalie Portman', npsScore: null },
     ];
 
     function daysAgo(n, h, m) { const d = new Date(); d.setDate(d.getDate() - n); d.setHours(h, m, 0, 0); return d; }
@@ -1522,7 +1522,7 @@
         activity: ['Ticket created via Chat', 'Resolved by QA Test', 'Status set to Closed']
       },
       {
-        id: 'TCK-338', subject: 'Webhook time check', customer: 'Akhil Prashant Shah', phone: '1660000222', email: 'akhil.shah@example.com', channel: '',
+        id: 'TCK-338', subject: 'Webhook time check', customer: 'Akshay Kumar', phone: '1660000222', email: 'akhil.shah@example.com', channel: '',
         priority: 'Low', status: 'unassigned', queue: 'CHATSUPPORT', department: 'CHATSUPPORT', classification: 'Query',
         category: 'Declined Profile', subCategory: '—', owner: 'System', assignee: '', updated: '42m ago', slaMins: null,
         creationType: 'system', creatorName: 'SYSTEM', createdAt: daysAgo(0, 9, 30),
@@ -1530,18 +1530,18 @@
         activity: ['Ticket created via system webhook', 'Awaiting triage']
       },
       {
-        id: 'TCK-555', subject: 'Manual ticket create', customer: 'Akhil Prashant Shah', phone: '1660000222', email: 'akhil.shah@example.com', channel: '',
+        id: 'TCK-555', subject: 'Manual ticket create', customer: 'Akshay Kumar', phone: '1660000222', email: 'akhil.shah@example.com', channel: '',
         priority: 'Low', status: 'Assigned', queue: 'CHATSUPPORT', department: 'CHATSUPPORT', classification: 'Complain',
-        category: 'Declined Profile', subCategory: 'Analyst Decline', owner: 'Akhil Shah', assignee: 'a2', updated: '1h ago', slaMins: 1297,
-        creationType: 'manual', creatorName: 'AKHIL SHAH', createdAt: daysAgo(0, 8, 45),
+        category: 'Declined Profile', subCategory: 'Analyst Decline', owner: 'Hugh Jackman', assignee: 'a2', updated: '1h ago', slaMins: 1297,
+        creationType: 'manual', creatorName: 'HUGH JACKMAN', createdAt: daysAgo(0, 8, 45),
         thread: [{ dir: 'out', text: 'Manual ticket created for profile review following analyst decline.', chan: 'Internal', time: '08:45 AM' }],
-        activity: ['Ticket manually logged by Akhil Shah', 'Assigned to Emma Watson']
+        activity: ['Ticket manually logged by Hugh Jackman', 'Assigned to Emma Watson']
       },
       {
-        id: 'TCK-335', subject: 'Testing big subject for U...', customer: 'Suthar Yash Narendrakumar', phone: '1580000012', email: 'yash.suthar@example.com', channel: 'WhatsApp',
+        id: 'TCK-335', subject: 'Testing big subject for U...', customer: 'Hrithik Roshan', phone: '1580000012', email: 'yash.suthar@example.com', channel: 'WhatsApp',
         priority: 'Low', status: 'Assigned', queue: 'CHATSUPPORT', department: 'CHATSUPPORT', classification: 'Complain',
-        category: 'Declined Profile', subCategory: 'Analyst Decline', owner: 'Yash Suthar', assignee: 'qt', updated: '2h ago', slaMins: 1294,
-        creationType: 'manual', creatorName: 'YASH SUTHAR', createdAt: daysAgo(0, 7, 10),
+        category: 'Declined Profile', subCategory: 'Analyst Decline', owner: 'Keanu Reeves', assignee: 'qt', updated: '2h ago', slaMins: 1294,
+        creationType: 'manual', creatorName: 'KEANU REEVES', createdAt: daysAgo(0, 7, 10),
         thread: [{ dir: 'in', text: 'Customer query regarding decline reason.', chan: 'WhatsApp', time: '07:10 AM' }],
         activity: ['Ticket received via WhatsApp', 'Assigned to QA Test']
       },
@@ -1572,31 +1572,31 @@
         activity: ['Ticket created by System', 'Ticket closed by Customer', 'Ticket Assigned by QA Test', 'Ticket closed by System']
       },
       {
-        id: 'TCK-10231', subject: 'EMI deducted twice this month', customer: 'Amul Roy', phone: '+1 416 555 0101', email: 'amul.roy@gmail.com', channel: 'WhatsApp', companyWhatsApp: '9510644456', priority: 'High', status: 'Assigned', queue: 'Collection', department: 'Collection', category: 'Repayment', subCategory: 'Auto Debit related', assignee: 'a1', updated: '12m ago', slaMins: 38, createdAt: daysAgo(0, 10, 2),
+        id: 'TCK-10231', subject: 'EMI deducted twice this month', customer: 'Aamir Khan', phone: '+1 416 555 0101', email: 'amul.roy@gmail.com', channel: 'WhatsApp', companyWhatsApp: '9510644456', priority: 'High', status: 'Assigned', queue: 'Collection', department: 'Collection', category: 'Repayment', subCategory: 'Auto Debit related', assignee: 'a1', updated: '12m ago', slaMins: 38, createdAt: daysAgo(0, 10, 2),
         thread: [
           { dir: 'in', text: "Hi, my EMI got deducted twice this month for the same loan. Can you check?", chan: 'WhatsApp', to: '9510644456', time: '10:02 AM', attachments: [{ name: 'Bank_Statement_August.pdf', size: '320 KB', type: 'pdf' }, { name: 'Debit_SMS_Screenshot.png', size: '1.2 MB', type: 'image' }] },
           { dir: 'out', text: "Hi Amul, sorry for the trouble — pulling up your loan account now. Sharing the duplicate debit reversal receipt below.", chan: 'WhatsApp', fromNumber: '9510644456', time: '10:05 AM', attachments: [{ name: 'Reversal_Receipt_REC9921.pdf', size: '240 KB', type: 'pdf' }] },
           { dir: 'in', text: "Thanks, reference should be on the app under transaction history.", chan: 'WhatsApp', to: '9510644456', time: '10:06 AM' },
         ],
-        activity: ['Ticket created via WhatsApp (received on +91 95106 44456) — auto-routed to Collection', 'Auto-assigned to Riya Sen', 'Status set to Assigned', 'Attachment Reversal_Receipt_REC9921.pdf shared by Riya Sen']
+        activity: ['Ticket created via WhatsApp (received on +91 95106 44456) — auto-routed to Collection', 'Auto-assigned to Natalie Portman', 'Status set to Assigned', 'Attachment Reversal_Receipt_REC9921.pdf shared by Natalie Portman']
       },
 
       {
-        id: 'TCK-10232', subject: 'KYC document re-upload not working', customer: 'Advard', phone: '+1 647 555 0119', email: 'advard@gmail.com', channel: 'Email', priority: 'Medium', status: 'Assigned', queue: 'Support', department: 'Support', category: 'KYC Verification', subCategory: 'Under process', assignee: 'a2', updated: '26m ago', slaMins: 180, createdAt: daysAgo(0, 9, 40),
+        id: 'TCK-10232', subject: 'KYC document re-upload not working', customer: 'Kartik Aaryan', phone: '+1 647 555 0119', email: 'kartik.aaryan@gmail.com', channel: 'Email', priority: 'Medium', status: 'Assigned', queue: 'Support', department: 'Support', category: 'KYC Verification', subCategory: 'Under process', assignee: 'a2', updated: '26m ago', slaMins: 180, createdAt: daysAgo(0, 9, 40),
         thread: [
           { dir: 'in', text: "I tried re-uploading my Aadhaar 3 times, the app keeps rejecting it as blurry.", chan: 'Email', time: '9:40 AM', attachments: [{ name: 'Aadhaar_Front_Scan.pdf', size: '540 KB', type: 'pdf' }] },
-          { dir: 'out', text: "Hi Advard, please find our KYC upload guidelines document attached for reference.", chan: 'Email', time: '9:50 AM', attachments: [{ name: 'KYC_Verification_Guidelines.pdf', size: '410 KB', type: 'pdf' }] }
+          { dir: 'out', text: "Hi Kartik Aaryan, please find our KYC upload guidelines document attached for reference.", chan: 'Email', time: '9:50 AM', attachments: [{ name: 'KYC_Verification_Guidelines.pdf', size: '410 KB', type: 'pdf' }] }
         ],
         activity: ['Ticket created via Email', 'Assigned to Emma Watson']
       },
 
       {
-        id: 'TCK-10233', subject: 'Loan disbursal delayed beyond promised time', customer: 'Ariel Elves', phone: '+1 905 555 0134', email: 'ariel.elves@gmail.com', channel: 'Call', priority: 'High', status: 'Escalated', queue: 'Support', department: 'Support', category: 'Disbursement Pending', subCategory: 'Amount Not Credited', assignee: 'a3', updated: '4m ago', slaMins: -22, createdAt: daysAgo(0, 7, 15),
+        id: 'TCK-10233', subject: 'Loan disbursal delayed beyond promised time', customer: 'Ayushmann Khurrana', phone: '+1 905 555 0134', email: 'ariel.elves@gmail.com', channel: 'Call', priority: 'High', status: 'Escalated', queue: 'Support', department: 'Support', category: 'Disbursement Pending', subCategory: 'Amount Not Credited', assignee: 'a3', updated: '4m ago', slaMins: -22, createdAt: daysAgo(0, 7, 15),
         emailDraft: {
           from: 'support@lenditt.com',
           to: 'ariel.elves@gmail.com',
           subject: 'Re: Loan disbursal delayed beyond promised time',
-          bodyHtml: 'Dear Ariel Elves,<br><br>Thank you for contacting Lenditt Support. We\'ve logged your request under reference TCK-10233 and are reviewing it. We\'ll respond with an update within one business day.<br><br>Regards,<br>Lenditt Customer Support'
+          bodyHtml: 'Dear Ayushmann Khurrana,<br><br>Thank you for contacting Lenditt Support. We\'ve logged your request under reference TCK-10233 and are reviewing it. We\'ll respond with an update within one business day.<br><br>Regards,<br>Lenditt Customer Support'
         },
         thread: [
           { dir: 'in', text: "Called in — customer says approval came through 2 days ago but funds haven't arrived.", chan: 'Call', time: '9:12 AM', call: true },
@@ -1606,7 +1606,7 @@
       },
 
       {
-        id: 'TCK-10234', subject: 'Wants to know repayment tenure options', customer: 'Arnold Black', phone: '+1 416 555 0177', email: 'arnold.black@gmail.com', channel: 'Chat', priority: 'Low', status: 'unassigned', queue: 'Support', department: 'Support', intraDepartment: 'Sales', category: 'Loan Offer', subCategory: 'Tenure / EMI Schedule', assignee: 'a4', updated: '2m ago', slaMins: 1420, createdAt: daysAgo(0, 11, 25),
+        id: 'TCK-10234', subject: 'Wants to know repayment tenure options', customer: 'Rajkummar Rao', phone: '+1 416 555 0177', email: 'arnold.black@gmail.com', channel: 'Chat', priority: 'Low', status: 'unassigned', queue: 'Support', department: 'Support', intraDepartment: 'Sales', category: 'Loan Offer', subCategory: 'Tenure / EMI Schedule', assignee: 'a4', updated: '2m ago', slaMins: 1420, createdAt: daysAgo(0, 11, 25),
         thread: [
           { dir: 'in', text: "Hey! Does Lenditt offer a 6-month repayment option or only 12?", chan: 'Chat', time: '11:01 AM' },
         ],
@@ -1614,17 +1614,17 @@
       },
 
       {
-        id: 'TCK-10235', subject: 'Complaint about collections call tone', customer: 'Arvin White', phone: '+1 437 555 0188', email: 'arvin.white@gmail.com', channel: 'Call', priority: 'High', status: 'Waiting from customer', queue: 'Grievance', department: 'Grievance', intraDepartment: 'None', category: 'Collection Related', subCategory: 'Collection Related', assignee: 'a5', updated: '1h ago', slaMins: 95, createdAt: daysAgo(0, 8, 0),
+        id: 'TCK-10235', subject: 'Complaint about collections call tone', customer: 'Sidharth Malhotra', phone: '+1 437 555 0188', email: 'arvin.white@gmail.com', channel: 'Call', priority: 'High', status: 'Waiting from customer', queue: 'Grievance', department: 'Grievance', intraDepartment: 'None', category: 'Collection Related', subCategory: 'Collection Related', assignee: 'a5', updated: '1h ago', slaMins: 95, createdAt: daysAgo(0, 8, 0),
         thread: [
           { dir: 'in', text: "I want to file a complaint about how I was spoken to on a collections call yesterday.", chan: 'Call', time: 'Yesterday, 4:32 PM', call: true },
           { dir: 'out', text: "I'm very sorry to hear that. I've logged this as a formal grievance and I'm pulling the call recording to review.", chan: 'Call', time: 'Yesterday, 4:40 PM' },
           { dir: 'note', text: "Call recording reviewed — flagging agent for QA coaching. Awaiting customer confirmation of resolution.", chan: 'Internal', time: 'Today, 9:15 AM' },
         ],
-        activity: ['Ticket created via inbound call', 'Routed to Grievance queue', 'Assigned to Priya Nair', 'Internal note added']
+        activity: ['Ticket created via inbound call', 'Routed to Grievance queue', 'Assigned to Anne Hathaway', 'Internal note added']
       },
 
       {
-        id: 'TCK-10236', subject: 'Refund for double processing fee', customer: 'Alisa', phone: '+1 416 555 0199', email: 'alisa@gmail.com', channel: 'WhatsApp', companyWhatsApp: '9510644456', priority: 'Medium', status: 'Resolved', queue: 'Support', department: 'Support', intraDepartment: 'None', category: 'Refund/Credit', subCategory: 'Refund Request', assignee: 'a2', updated: '3h ago', slaMins: 600, createdAt: daysAgo(1, 14, 30),
+        id: 'TCK-10236', subject: 'Refund for double processing fee', customer: 'Katrina Kaif', phone: '+1 416 555 0199', email: 'katrina.kaif@gmail.com', channel: 'WhatsApp', companyWhatsApp: '9510644456', priority: 'Medium', status: 'Resolved', queue: 'Support', department: 'Support', intraDepartment: 'None', category: 'Refund/Credit', subCategory: 'Refund Request', assignee: 'a2', updated: '3h ago', slaMins: 600, createdAt: daysAgo(1, 14, 30),
         thread: [
           { dir: 'in', text: "Processing fee was charged twice on my last loan. Please refund.", chan: 'WhatsApp', to: '9510644456', time: '8:10 AM', attachments: [{ name: 'Bank_Statement_Duplicate_Fee.pdf', size: '280 KB', type: 'pdf' }] },
           { dir: 'out', text: "Confirmed the duplicate charge — refund of the extra fee has been initiated, should reflect in 3-5 business days.", chan: 'WhatsApp', fromNumber: '9510644456', time: '8:44 AM', attachments: [{ name: 'Refund_Voucher_RV7712.png', size: '890 KB', type: 'image' }] },
@@ -1633,21 +1633,21 @@
       },
 
       {
-        id: 'TCK-10237', subject: 'Duplicate: EMI deducted twice', customer: 'Amul Roy', phone: '+1 416 555 0101', email: 'amul.roy@gmail.com', cc: 'accounts@chinmayfinlease.com', channel: 'Email', priority: 'Medium', status: 'Reopened', queue: 'Collection', department: 'Collection', intraDepartment: 'Collection', category: 'Repayment', subCategory: 'Auto Debit related', assignee: 'a1', updated: '8m ago', slaMins: 150, createdAt: daysAgo(0, 10, 3),
+        id: 'TCK-10237', subject: 'Duplicate: EMI deducted twice', customer: 'Aamir Khan', phone: '+1 416 555 0101', email: 'amul.roy@gmail.com', cc: 'accounts@chinmayfinlease.com', channel: 'Email', priority: 'Medium', status: 'Reopened', queue: 'Collection', department: 'Collection', intraDepartment: 'Collection', category: 'Repayment', subCategory: 'Auto Debit related', assignee: 'a1', updated: '8m ago', slaMins: 150, createdAt: daysAgo(0, 10, 3),
         thread: [
           { dir: 'in', text: "Following up by email in case WhatsApp doesn't reach the right team — double EMI deduction issue.", cc: 'accounts@chinmayfinlease.com', chan: 'Email', time: '10:15 AM', attachments: [{ name: 'Duplicate_Transaction_Slip.pdf', size: '360 KB', type: 'pdf' }] },
         ],
-        activity: ['Ticket created via Email', 'Assigned to Riya Sen', 'Flagged as likely duplicate of TCK-10231', 'Intra department set to Collection — SLA & FRT calculations stopped']
+        activity: ['Ticket created via Email', 'Assigned to Natalie Portman', 'Flagged as likely duplicate of TCK-10231', 'Intra department set to Collection — SLA & FRT calculations stopped']
       },
 
       {
-        id: 'TCK-10238', subject: 'App crashes on loan application step 3', customer: 'Advard', phone: '+1 647 555 0119', email: 'advard@gmail.com', channel: 'Chat', priority: 'Low', status: 'Hold', queue: 'Support', department: 'Support', category: 'KYC Verification', subCategory: 'Other-3rd Party Error', assignee: 'a4', updated: '50m ago', slaMins: 800, createdAt: daysAgo(1, 16, 45),
+        id: 'TCK-10238', subject: 'App crashes on loan application step 3', customer: 'Kartik Aaryan', phone: '+1 647 555 0119', email: 'kartik.aaryan@gmail.com', channel: 'Chat', priority: 'Low', status: 'Hold', queue: 'Support', department: 'Support', category: 'KYC Verification', subCategory: 'Other-3rd Party Error', assignee: 'a4', updated: '50m ago', slaMins: 800, createdAt: daysAgo(1, 16, 45),
         thread: [{ dir: 'in', text: "App keeps crashing when I try to submit my bank details. Using Android 14.", chan: 'Chat', time: '9:55 AM' }],
-        activity: ['Ticket created via in-app chat', 'Assigned to Farhan Ali', 'On hold — pending engineering confirmation']
+        activity: ['Ticket created via in-app chat', 'Assigned to Christian Bale', 'On hold — pending engineering confirmation']
       },
 
       {
-        id: 'TCK-10239', subject: 'Bank account credit failure after disbursal', customer: 'Rohan Verma', phone: '+1 416 555 0210', email: 'karan.m@gmail.com', cc: 'ops.supervisor@lenditt.com', channel: 'Email', priority: 'High', status: 'unassigned', queue: 'Support', department: 'Support', category: 'Disbursement Pending', subCategory: 'Amount Not Credited', assignee: '', updated: '15m ago', slaMins: 120, createdAt: daysAgo(0, 11, 10),
+        id: 'TCK-10239', subject: 'Bank account credit failure after disbursal', customer: 'Salman Khan', phone: '+1 416 555 0210', email: 'karan.m@gmail.com', cc: 'ops.supervisor@lenditt.com', channel: 'Email', priority: 'High', status: 'unassigned', queue: 'Support', department: 'Support', category: 'Disbursement Pending', subCategory: 'Amount Not Credited', assignee: '', updated: '15m ago', slaMins: 120, createdAt: daysAgo(0, 11, 10),
         thread: [{ dir: 'in', text: "Loan status shows disbursed but amount not credited to my HDFC account.", cc: 'ops.supervisor@lenditt.com', chan: 'Email', time: '11:10 AM' }],
         activity: ['Ticket created via Email', 'Awaiting assignment to support lead']
       },
@@ -1673,7 +1673,7 @@
       {
         id: 'TCK-10243', subject: 'Harassment complaint regarding collection agent call', customer: 'Deepika Padukone', phone: '+1 437 555 0255', email: 'deepika.p@gmail.com', channel: 'Email', priority: 'High', status: 'Assigned', queue: 'Grievance', department: 'Grievance', category: 'Harassment', subCategory: 'Harassment', assignee: 'a5', updated: '2h ago', slaMins: 60, createdAt: daysAgo(0, 8, 30),
         thread: [{ dir: 'in', text: "Agent repeatedly calling family members despite regular communication.", chan: 'Email', time: '8:30 AM' }],
-        activity: ['Ticket created via Email', 'Routed to Grievance queue', 'Assigned to Priya Nair']
+        activity: ['Ticket created via Email', 'Routed to Grievance queue', 'Assigned to Anne Hathaway']
       },
 
       {
@@ -1682,7 +1682,7 @@
           { dir: 'in', text: "I lost my old SIM. How do I change my registered phone number?", chan: 'WhatsApp', to: '8488886341', time: '2 days ago' },
           { dir: 'out', text: "Hi Kabir, mobile number updated after video KYC verification.", chan: 'WhatsApp', fromNumber: '8488886341', time: '2 days ago' }
         ],
-        activity: ['Ticket created via WhatsApp (received on +91 84888 86341)', 'Resolved by Farhan Ali']
+        activity: ['Ticket created via WhatsApp (received on +91 84888 86341)', 'Resolved by Christian Bale']
       },
 
       {
@@ -1703,7 +1703,7 @@
       {
         id: 'TCK-10247', subject: 'Notice clarification for arbitration proceeding', customer: 'Siddharth Malhotra', phone: '+1 416 555 0299', email: 'sid.m@gmail.com', channel: 'Email', priority: 'High', status: 'Assigned', queue: 'Legal Related', department: 'Legal Related', category: 'Legal Case Information', subCategory: 'Legal Case Information', assignee: 'a5', updated: '4h ago', slaMins: 110, createdAt: daysAgo(0, 9, 0),
         thread: [{ dir: 'in', text: "Seeking legal department clarification regarding arbitration hearing schedule.", chan: 'Email', time: '9:00 AM' }],
-        activity: ['Ticket created via Email', 'Assigned to Priya Nair']
+        activity: ['Ticket created via Email', 'Assigned to Anne Hathaway']
       },
 
       {
@@ -1730,13 +1730,13 @@
       {
         id: 'TCK-10251', subject: 'Duplicate EMI deduction refund status', customer: 'Ayushmann Khurrana', phone: '+1 905 555 0344', email: 'ayushmann.k@gmail.com', channel: 'WhatsApp', priority: 'Medium', status: 'Assigned', queue: 'Collection', department: 'Collection', category: 'Repayment', subCategory: 'Manual Payment Updation', assignee: 'a1', updated: '25m ago', slaMins: 95, createdAt: daysAgo(0, 11, 5),
         thread: [{ dir: 'in', text: "Bank statement shows double deduction on 5th Aug. UTR 4819203.", chan: 'WhatsApp', time: '11:05 AM' }],
-        activity: ['Assigned to Riya Sen', 'Refund verification in progress']
+        activity: ['Assigned to Natalie Portman', 'Refund verification in progress']
       },
 
       {
         id: 'TCK-10252', subject: 'Legal advice on loan settlement terms', customer: 'Kriti Sanon', phone: '+1 437 555 0355', email: 'kriti.s@gmail.com', channel: 'Email', priority: 'Medium', status: 'Assigned', queue: 'Legal Related', department: 'Legal Related', category: 'Settlement', subCategory: 'Extension', assignee: 'a5', updated: '1h ago', slaMins: 350, createdAt: daysAgo(0, 9, 30),
         thread: [{ dir: 'in', text: "Requesting written confirmation of settlement terms signed by legal representative.", chan: 'Email', time: '9:30 AM' }],
-        activity: ['Assigned to Priya Nair']
+        activity: ['Assigned to Anne Hathaway']
       },
 
       {
@@ -1746,33 +1746,33 @@
       },
 
       {
-        id: 'TCK-10254', subject: 'Salary slip upload failed during verification', customer: 'Advard', phone: '+1 647 555 0119', email: 'advard@gmail.com', channel: 'Email', priority: 'Medium', status: 'Closed', queue: 'Support', department: 'Support', category: 'Salary verification', subCategory: 'Salary Slip', assignee: 'a2', updated: '2d ago', slaMins: 180, createdAt: daysAgo(3, 9, 40),
+        id: 'TCK-10254', subject: 'Salary slip upload failed during verification', customer: 'Kartik Aaryan', phone: '+1 647 555 0119', email: 'kartik.aaryan@gmail.com', channel: 'Email', priority: 'Medium', status: 'Closed', queue: 'Support', department: 'Support', category: 'Salary verification', subCategory: 'Salary Slip', assignee: 'a2', updated: '2d ago', slaMins: 180, createdAt: daysAgo(3, 9, 40),
         thread: [
           { dir: 'in', text: "App rejects my salary slip PDF saying file is corrupt. But it opens fine on my phone.", chan: 'Email', time: '3 days ago' },
-          { dir: 'out', text: "Hi Advard, I've manually processed your PDF upload. Your verification is now complete.", chan: 'Email', time: '2 days ago' },
+          { dir: 'out', text: "Hi Kartik Aaryan, I've manually processed your PDF upload. Your verification is now complete.", chan: 'Email', time: '2 days ago' },
           { dir: 'in', text: "Great, thank you! I can see the offer updated in the app.", chan: 'Email', time: '2 days ago' }
         ],
         activity: ['Ticket created via Email', 'Assigned to Emma Watson', 'Salary slip verification completed manually', 'Status changed to Closed']
       },
 
       {
-        id: 'TCK-10255', subject: 'Requesting foreclosure query waiver link', customer: 'Arnold Black', phone: '+1 416 555 0177', email: 'arnold.black@gmail.com', channel: 'Chat', priority: 'High', status: 'Closed', queue: 'Collection', department: 'Collection', category: 'Repayment', subCategory: 'Waiver Link', assignee: 'a1', updated: '2d ago', slaMins: 240, createdAt: daysAgo(2, 10, 0),
+        id: 'TCK-10255', subject: 'Requesting foreclosure query waiver link', customer: 'Rajkummar Rao', phone: '+1 416 555 0177', email: 'arnold.black@gmail.com', channel: 'Chat', priority: 'High', status: 'Closed', queue: 'Collection', department: 'Collection', category: 'Repayment', subCategory: 'Waiver Link', assignee: 'a1', updated: '2d ago', slaMins: 240, createdAt: daysAgo(2, 10, 0),
         thread: [
           { dir: 'in', text: "I want to close my loan today. Please share the foreclosure waiver payment link.", chan: 'Chat', time: '2 days ago' },
           { dir: 'out', text: "Hi Arnold, here is your dynamic waiver link for early foreclosure: https://pay.lenditt.com/foreclose/arnold.", chan: 'Chat', time: '2 days ago' },
           { dir: 'in', text: "Paid! Loan closed successfully.", chan: 'Chat', time: '2 days ago' }
         ],
-        activity: ['Ticket created via Chat', 'Assigned to Riya Sen', 'Waiver link sent to customer', 'Foreclosure payment confirmed', 'Status changed to Closed']
+        activity: ['Ticket created via Chat', 'Assigned to Natalie Portman', 'Waiver link sent to customer', 'Foreclosure payment confirmed', 'Status changed to Closed']
       },
 
       {
-        id: 'TCK-10256', subject: 'Lending process explanation request', customer: 'Arvin White', phone: '+1 437 555 0188', email: 'arvin.white@gmail.com', channel: 'Call', priority: 'Low', status: 'Closed', queue: 'Grievance', department: 'Grievance', category: 'Lending Process', subCategory: 'Lending Process', assignee: 'a5', updated: '3d ago', slaMins: 1440, createdAt: daysAgo(4, 8, 0),
+        id: 'TCK-10256', subject: 'Lending process explanation request', customer: 'Sidharth Malhotra', phone: '+1 437 555 0188', email: 'arvin.white@gmail.com', channel: 'Call', priority: 'Low', status: 'Closed', queue: 'Grievance', department: 'Grievance', category: 'Lending Process', subCategory: 'Lending Process', assignee: 'a5', updated: '3d ago', slaMins: 1440, createdAt: daysAgo(4, 8, 0),
         thread: [
           { dir: 'in', text: "I need formal documentation of Lenditt's interest calculation methods.", chan: 'Call', time: '4 days ago', call: true },
           { dir: 'out', text: "Dear Arvin, I have attached the formal PDF schedule explaining the day-count convention and monthly interest compounding policy.", chan: 'Email', time: '3 days ago' },
           { dir: 'in', text: "Understood. Thanks for sharing the detailed document.", chan: 'Email', time: '3 days ago' }
         ],
-        activity: ['Ticket created via inbound call', 'Assigned to Priya Nair', 'Interest computation document dispatched', 'Clarifications accepted', 'Status changed to Closed']
+        activity: ['Ticket created via inbound call', 'Assigned to Anne Hathaway', 'Interest computation document dispatched', 'Clarifications accepted', 'Status changed to Closed']
       },
 
       {
@@ -1782,7 +1782,7 @@
           { dir: 'out', text: "Hi Meera, there was a temporary gateway delay. Please try again now.", chan: 'Chat', time: '3 days ago' },
           { dir: 'in', text: "Worked now, registration completed.", chan: 'Chat', time: '3 days ago' }
         ],
-        activity: ['Ticket created via Chat', 'Assigned to Farhan Ali', 'Gateway issue reported to network ops', 'OTP verified successfully', 'Status changed to Closed']
+        activity: ['Ticket created via Chat', 'Assigned to Christian Bale', 'Gateway issue reported to network ops', 'OTP verified successfully', 'Status changed to Closed']
       },
 
       {
@@ -1792,7 +1792,7 @@
           { dir: 'out', text: "Hi Ayushmann, we've initiated a reverse credit for the second deduction. It should reflect in 24 hours.", chan: 'WhatsApp', time: 'Yesterday, 11:30 AM' },
           { dir: 'in', text: "Received the credit back in my account. Thank you!", chan: 'WhatsApp', time: 'Yesterday, 4:00 PM' }
         ],
-        activity: ['Ticket created via WhatsApp', 'Assigned to Riya Sen', 'Reversal transaction initiated', 'Refund credit confirmed by customer', 'Status changed to Closed']
+        activity: ['Ticket created via WhatsApp', 'Assigned to Natalie Portman', 'Reversal transaction initiated', 'Refund credit confirmed by customer', 'Status changed to Closed']
       },
 
       {
@@ -1822,7 +1822,7 @@
           { dir: 'out', text: "Dear Shraddha, we've waived the fee and adjusted it in the outstanding ledger. Please check your app statement.", chan: 'Email', time: '3 days ago' },
           { dir: 'in', text: "Verified, the fee waiver has been applied. Thank you.", chan: 'Email', time: '3 days ago' }
         ],
-        activity: ['Ticket created via inbound call', 'Assigned to Priya Nair', 'Fee ledger adjustment completed', 'Customer checked and confirmed waiver', 'Status changed to Closed']
+        activity: ['Ticket created via inbound call', 'Assigned to Anne Hathaway', 'Fee ledger adjustment completed', 'Customer checked and confirmed waiver', 'Status changed to Closed']
       },
 
       {
@@ -1832,7 +1832,7 @@
           { dir: 'out', text: "Hi Rajkummar, the NSDL server was down. It is back online now. Please retry.", chan: 'Chat', time: '2 days ago' },
           { dir: 'in', text: "Retried and signed. The loan offer is now under final disbursal check.", chan: 'Chat', time: '2 days ago' }
         ],
-        activity: ['Ticket created via Chat', 'Assigned to Farhan Ali', 'Server check initiated', 'NSDL transaction verified', 'Status changed to Closed']
+        activity: ['Ticket created via Chat', 'Assigned to Christian Bale', 'Server check initiated', 'NSDL transaction verified', 'Status changed to Closed']
       },
 
       {
@@ -1863,7 +1863,7 @@
           { dir: 'out', text: "Hi Neha, there is a 2% foreclosure waiver fee applicable for early settlements. Let me pull up your statement.", chan: 'Chat', time: '1d ago' },
           { dir: 'out', text: "Hi Neha, we value your experience. Please rate your support from 1 to 5: https://feedback.lenditt.com/rate?ticket=TCK-10265&customer=Neha%20Sen", chan: 'Chat', time: '1d ago' }
         ],
-        activity: ['Ticket created via Chat', 'Assigned to Riya Sen', 'Foreclosure terms details dispatched', 'Manager shared feedback survey link (Chat)', 'Status changed to Closed']
+        activity: ['Ticket created via Chat', 'Assigned to Natalie Portman', 'Foreclosure terms details dispatched', 'Manager shared feedback survey link (Chat)', 'Status changed to Closed']
       },
 
       {
@@ -1883,7 +1883,7 @@
           { dir: 'out', text: "Hi Pooja, grace period interest charges have been corrected and waived as per revised policy.", chan: 'Email', time: '1 day ago' },
           { dir: 'out', text: "Hi Pooja, we value your experience. Please rate your support from 1 to 5: https://feedback.lenditt.com/rate?ticket=TCK-10267&customer=Pooja%20Roy", chan: 'Email', time: '1 day ago' }
         ],
-        activity: ['Ticket created via Email', 'Assigned to Priya Nair', 'Grievance waiver processed', 'Manager shared feedback survey link (Email)', 'Status changed to Closed']
+        activity: ['Ticket created via Email', 'Assigned to Anne Hathaway', 'Grievance waiver processed', 'Manager shared feedback survey link (Email)', 'Status changed to Closed']
       },
 
       {
@@ -1897,13 +1897,13 @@
       },
 
       {
-        id: 'TCK-10269', subject: 'Settled loan NOC delay statement', customer: 'Sunita Rao', phone: '+1 416 555 0416', email: 'sunita.rao@gmail.com', channel: 'Chat', priority: 'Medium', status: 'Closed', queue: 'Collection', department: 'Collection', category: 'Disbursement Pending', subCategory: 'Amount Not Credited', assignee: 'a1', updated: '1d ago', slaMins: 720, createdAt: daysAgo(2, 16, 0),
+        id: 'TCK-10269', subject: 'Settled loan NOC delay statement', customer: 'Deepika Padukone', phone: '+1 416 555 0416', email: 'sunita.rao@gmail.com', channel: 'Chat', priority: 'Medium', status: 'Closed', queue: 'Collection', department: 'Collection', category: 'Disbursement Pending', subCategory: 'Amount Not Credited', assignee: 'a1', updated: '1d ago', slaMins: 720, createdAt: daysAgo(2, 16, 0),
         thread: [
           { dir: 'in', text: "Paid full settlement yesterday but app shows EMI due. I need my NOC.", chan: 'Chat', time: '2 days ago' },
           { dir: 'out', text: "Hi Sunita, your ledger has been reconciled. NOC generated and sent via email.", chan: 'Chat', time: '1 day ago' },
           { dir: 'out', text: "Hi Sunita, we value your experience. Please rate your support from 1 to 5: https://feedback.lenditt.com/rate?ticket=TCK-10269&customer=Sunita%20Rao", chan: 'Chat', time: '1 day ago' }
         ],
-        activity: ['Ticket created via Chat', 'Assigned to Riya Sen', 'NOC generated and sent', 'Manager shared feedback survey link (Chat)', 'Status changed to Closed']
+        activity: ['Ticket created via Chat', 'Assigned to Natalie Portman', 'NOC generated and sent', 'Manager shared feedback survey link (Chat)', 'Status changed to Closed']
       },
 
       {
@@ -1921,7 +1921,7 @@
           { dir: 'in', text: "I was charged twice for late processing. Please verify.", chan: 'Call', time: '4 days ago', call: true },
           { dir: 'out', text: "Hi Karan, we've reversed the duplicate surcharge amount.", chan: 'Email', time: '3 days ago' }
         ],
-        activity: ['Ticket created via Call', 'Assigned to Priya Nair', 'Duplicate surcharge reversed', 'Status changed to Closed']
+        activity: ['Ticket created via Call', 'Assigned to Anne Hathaway', 'Duplicate surcharge reversed', 'Status changed to Closed']
       },
 
       {
@@ -1939,13 +1939,13 @@
           { dir: 'in', text: "What is the recurring payment schedule date limit?", chan: 'Email', time: '4 days ago' },
           { dir: 'out', text: "Hi Jitendra, recurring deductions occur on the 5th of every month.", chan: 'Email', time: '3 days ago' }
         ],
-        activity: ['Ticket created via Email', 'Assigned to Riya Sen', 'Recurring parameters clarified', 'Status changed to Closed']
+        activity: ['Ticket created via Email', 'Assigned to Natalie Portman', 'Recurring parameters clarified', 'Status changed to Closed']
       },
 
       {
         id: 'TCK-10274', subject: 'Pre-EMI calculation dispute', customer: 'Ramesh Kumar', phone: '+91 98765 43210', email: 'ramesh.k@gmail.com', channel: 'Email', priority: 'High', status: 'Assigned', queue: 'Collection', department: 'Collection', category: 'Repayment', subCategory: 'Auto Debit related', assignee: 'a1', updated: '1h ago', slaMins: 40, createdAt: daysAgo(0, 9, 0),
         thread: [{ dir: 'in', text: "My pre-EMI interest was calculated at 30 days instead of 28. Please correct.", chan: 'Email', time: '9:00 AM' }],
-        activity: ['Ticket created via Email', 'Assigned to Riya Sen']
+        activity: ['Ticket created via Email', 'Assigned to Natalie Portman']
       },
       {
         id: 'TCK-10275', subject: 'Unable to sign loan agreement via DigiLocker', customer: 'Sanjay Dutt', phone: '+91 98765 43211', email: 'sanjay.d@gmail.com', channel: 'WhatsApp', priority: 'Medium', status: 'Assigned', queue: 'Support', department: 'Support', category: 'E-Sign', subCategory: 'Unable to process E-Sign', assignee: 'a2', updated: '45m ago', slaMins: 220, createdAt: daysAgo(0, 10, 0),
@@ -1963,14 +1963,14 @@
         activity: ['Ticket created via Chat', 'Unassigned query in queue']
       },
       {
-        id: 'TCK-10278', subject: 'Duplicate EMI inquiry from WhatsApp', customer: 'Amul Roy', phone: '+1 416 555 0101', email: 'amul.roy@gmail.com', channel: 'WhatsApp', priority: 'Medium', status: 'Merge', queue: 'Collection', department: 'Collection', category: 'Repayment', subCategory: 'Auto Debit related', assignee: 'a1', updated: '20m ago', slaMins: 100, createdAt: daysAgo(0, 10, 4),
+        id: 'TCK-10278', subject: 'Duplicate EMI inquiry from WhatsApp', customer: 'Aamir Khan', phone: '+1 416 555 0101', email: 'amul.roy@gmail.com', channel: 'WhatsApp', priority: 'Medium', status: 'Merge', queue: 'Collection', department: 'Collection', category: 'Repayment', subCategory: 'Auto Debit related', assignee: 'a1', updated: '20m ago', slaMins: 100, createdAt: daysAgo(0, 10, 4),
         thread: [{ dir: 'in', text: "Just wanted to make sure someone saw my earlier screenshot.", chan: 'WhatsApp', time: '10:18 AM', mergedFrom: 'TCK-10278' }],
         activity: ['Ticket created via WhatsApp', 'Merged into TCK-10231 by agent']
       },
       {
         id: 'TCK-10280', subject: 'CIBIL report show active status for closed loan', customer: 'Ranbir Kapoor', phone: '+91 98765 43216', email: 'ranbir.k@gmail.com', channel: 'WhatsApp', priority: 'High', status: 'Assigned', queue: 'Grievance', department: 'Grievance', category: 'Charges Related', subCategory: 'Charges Related', assignee: 'a5', updated: '30m ago', slaMins: 60, createdAt: daysAgo(0, 10, 15),
         thread: [{ dir: 'in', text: "Loan shows active on my CIBIL statement despite full payment in May. Please update.", chan: 'WhatsApp', time: '10:15 AM' }],
-        activity: ['Ticket created via WhatsApp', 'Assigned to Priya Nair', 'Verification in progress']
+        activity: ['Ticket created via WhatsApp', 'Assigned to Anne Hathaway', 'Verification in progress']
       },
       {
         id: 'TCK-10281', subject: 'Incorrect late payment surcharge calculation', customer: 'Alia Bhatt', phone: '+91 98765 43217', email: 'alia.b@gmail.com', channel: 'Email', priority: 'Medium', status: 'Assigned', queue: 'Support', department: 'Support', category: 'Charges Related', subCategory: 'Charges Related', assignee: 'a2', updated: '2h ago', slaMins: 180, createdAt: daysAgo(0, 9, 30),
@@ -1993,7 +1993,7 @@
           { dir: 'in', text: "Please waive the 2% foreclosure charges. I am ready to close my loan today.", chan: 'WhatsApp', time: 'Yesterday, 9:15 AM' },
           { dir: 'out', text: "We can offer a 50% waiver on foreclosure charges. Please confirm to generate payment link.", chan: 'WhatsApp', time: 'Yesterday, 10:30 AM' }
         ],
-        activity: ['Ticket created via WhatsApp', 'Assigned to Riya Sen', 'Waiver terms shared']
+        activity: ['Ticket created via WhatsApp', 'Assigned to Natalie Portman', 'Waiver terms shared']
       },
       {
         id: 'TCK-10285', subject: 'Interest computation detail documentation request', customer: 'Anushka Sharma', phone: '+91 98765 43221', email: 'anushka.s@gmail.com', channel: 'Email', priority: 'Low', status: 'Resolved', queue: 'Support', department: 'Support', category: 'Loan Offer', subCategory: 'Tenure / EMI Schedule', assignee: 'a2', updated: '1d ago', slaMins: 900, createdAt: daysAgo(2, 14, 30),
@@ -2018,7 +2018,7 @@
           { dir: 'out', text: "Hi Rahul, please try uploading PDF statement instead of netbanking log-in.", chan: 'Chat', time: '4 days ago' },
           { dir: 'in', text: "PDF verification went through successfully. Offer approved. Thanks!", chan: 'Chat', time: '4 days ago' }
         ],
-        activity: ['Ticket created via Chat', 'Assigned to Farhan Ali', 'Perfios workaround shared', 'Status changed to Closed']
+        activity: ['Ticket created via Chat', 'Assigned to Christian Bale', 'Perfios workaround shared', 'Status changed to Closed']
       },
       {
         id: 'TCK-10288', subject: 'Grievance dispute on recovery executive behavior', customer: 'Hardik Pandya', phone: '+91 98765 43224', email: 'hardik.p@gmail.com', channel: 'Email', priority: 'High', status: 'Closed', queue: 'Grievance', department: 'Grievance', category: 'Collection Related', subCategory: 'Collection Related', assignee: 'a5', updated: '5d ago', slaMins: 720, createdAt: daysAgo(5, 8, 30),
@@ -2027,7 +2027,7 @@
           { dir: 'out', text: "Dear Hardik, we have initiated formal disciplinary check against the agency representative. Very sorry for this behavior.", chan: 'Email', time: '4 days ago' },
           { dir: 'in', text: "Thanks for prompt action. Hope this does not repeat.", chan: 'Email', time: '4 days ago' }
         ],
-        activity: ['Ticket created via Email', 'Assigned to Priya Nair', 'QA escalation logged', 'Agency penalised', 'Status changed to Closed']
+        activity: ['Ticket created via Email', 'Assigned to Anne Hathaway', 'QA escalation logged', 'Agency penalised', 'Status changed to Closed']
       },
       {
         id: 'TCK-10289', subject: 'Incorrect ECS bounce charge recovery', customer: 'Jasprit Bumrah', phone: '+91 98765 43225', email: 'jasprit.b@gmail.com', channel: 'WhatsApp', priority: 'Medium', status: 'Closed', queue: 'Collection', department: 'Collection', category: 'ECS Charge', subCategory: 'ECS Related', assignee: 'a1', updated: '3d ago', slaMins: 720, createdAt: daysAgo(3, 10, 30),
@@ -2036,10 +2036,10 @@
           { dir: 'out', text: "Hi Jasprit, bank triggered the bounce twice due to presentation limit. We have reversed one charge.", chan: 'WhatsApp', time: '3 days ago' },
           { dir: 'in', text: "Great, received the credit back.", chan: 'WhatsApp', time: '3 days ago' }
         ],
-        activity: ['Ticket created via WhatsApp', 'Assigned to Riya Sen', 'Reversal processed', 'Status changed to Closed']
+        activity: ['Ticket created via WhatsApp', 'Assigned to Natalie Portman', 'Reversal processed', 'Status changed to Closed']
       },
       {
-        id: 'TCK-10290', subject: 'Settlement terms extension request LN-2019', customer: 'Rohit Sharma', phone: '+91 98765 43226', email: 'rohit.s@gmail.com', channel: 'Call', priority: 'High', status: 'Resolved', queue: 'Legal Related', department: 'Legal Related', category: 'Settlement', subCategory: 'Extension', assignee: 'a3', updated: '1d ago', slaMins: 300, createdAt: daysAgo(2, 11, 15),
+        id: 'TCK-10290', subject: 'Settlement terms extension request LN-2019', customer: 'Shahid Kapoor', phone: '+91 98765 43226', email: 'rohit.s@gmail.com', channel: 'Call', priority: 'High', status: 'Resolved', queue: 'Legal Related', department: 'Legal Related', category: 'Settlement', subCategory: 'Extension', assignee: 'a3', updated: '1d ago', slaMins: 300, createdAt: daysAgo(2, 11, 15),
         thread: [
           { dir: 'in', text: "Requesting 7 days grace to pay the settled lump sum amount of Rs 25,000.", chan: 'Call', time: '2 days ago', call: true },
           { dir: 'out', text: "Dear Rohit, extension approved by legal lead. New payment deadline is 15th Aug.", chan: 'Email', time: 'Yesterday' }
@@ -2069,7 +2069,7 @@
           { dir: 'in', text: "I was charged interest during system outage window. Please refund.", chan: 'WhatsApp', time: 'Yesterday, 10:00 AM' },
           { dir: 'out', text: "Hi Rishabh, confirmed the billing issue. We have reversed the extra interest charge.", chan: 'WhatsApp', time: 'Yesterday, 4:00 PM' }
         ],
-        activity: ['Ticket created via WhatsApp', 'Assigned to Priya Nair', 'System outage interest reversed', 'Status changed to Resolved']
+        activity: ['Ticket created via WhatsApp', 'Assigned to Anne Hathaway', 'System outage interest reversed', 'Status changed to Resolved']
       },
       {
         id: 'TCK-10294', subject: 'Loan application basic details verification delay', customer: 'Shreyas Iyer', phone: '+91 98765 43230', email: 'shreyas.i@gmail.com', channel: 'Chat', priority: 'Low', status: 'Closed', queue: 'Support', department: 'Support', category: 'Registration', subCategory: 'Basic Details', assignee: 'a4', updated: '4d ago', slaMins: 1440, createdAt: daysAgo(4, 10, 30),
@@ -2077,7 +2077,7 @@
           { dir: 'in', text: "Basic profile shows under review for 3 days. What is pending?", chan: 'Chat', time: '4 days ago' },
           { dir: 'out', text: "Hi Shreyas, profile has been approved. You can now proceed to select loan tenure.", chan: 'Chat', time: '4 days ago' }
         ],
-        activity: ['Ticket created via Chat', 'Assigned to Farhan Ali', 'Verification completed', 'Status changed to Closed']
+        activity: ['Ticket created via Chat', 'Assigned to Christian Bale', 'Verification completed', 'Status changed to Closed']
       },
       {
         id: 'TCK-10295', subject: 'NOC soft copy dispatch pending', customer: 'Ravindra Jadeja', phone: '+91 98765 43231', email: 'ravindra.j@gmail.com', channel: 'Email', priority: 'Medium', status: 'Closed', queue: 'Collection', department: 'Collection', category: 'Disbursement Pending', subCategory: 'Amount Not Credited', assignee: 'a1', updated: '1d ago', slaMins: 720, createdAt: daysAgo(2, 11, 0),
@@ -2085,7 +2085,7 @@
           { dir: 'in', text: "Request soft copy of NOC statement. Need it to apply for new credit card.", chan: 'Email', time: '2 days ago' },
           { dir: 'out', text: "Hi Ravindra, soft copy NOC has been sent. Original hard copy will arrive in 5 working days.", chan: 'Email', time: 'Yesterday' }
         ],
-        activity: ['Ticket created via Email', 'Assigned to Riya Sen', 'NOC copy generated and sent', 'Status changed to Closed']
+        activity: ['Ticket created via Email', 'Assigned to Natalie Portman', 'NOC copy generated and sent', 'Status changed to Closed']
       },
       {
         id: 'TCK-10296', subject: 'Dispute on settlement schedule rate', customer: 'Mohammed Shami', phone: '+91 98765 43232', email: 'shami.m@gmail.com', channel: 'Call', priority: 'High', status: 'Closed', queue: 'Grievance', department: 'Grievance', category: 'Settlement', subCategory: 'Extension', assignee: 'a5', updated: '2d ago', slaMins: 240, createdAt: daysAgo(2, 14, 0),
@@ -2093,7 +2093,7 @@
           { dir: 'in', text: "Offered settlement rate is 50% principal, but collection executive demands 60%. Please verify.", chan: 'Call', time: '2 days ago', call: true },
           { dir: 'out', text: "Dear Mohammed, we have confirmed the 50% settlement rate. Revised clearance link shared.", chan: 'Email', time: 'Yesterday' }
         ],
-        activity: ['Ticket created via Call', 'Assigned to Priya Nair', 'Dispute reviewed', 'Correct settlement rate applied', 'Status changed to Closed']
+        activity: ['Ticket created via Call', 'Assigned to Anne Hathaway', 'Dispute reviewed', 'Correct settlement rate applied', 'Status changed to Closed']
       },
       {
         id: 'TCK-10297', subject: 'Aadhaar signature verification failed error', customer: 'Ishant Sharma', phone: '+91 98765 43233', email: 'ishant.s@gmail.com', channel: 'Chat', priority: 'Low', status: 'Closed', queue: 'Support', department: 'Support', category: 'KYC Verification', subCategory: 'Under process', assignee: 'a2', updated: '3d ago', slaMins: 1440, createdAt: daysAgo(3, 15, 0),
@@ -2123,7 +2123,7 @@
         thread: [
           { dir: 'in', text: "My bank account had sufficient balance, but your auto debit failed and I was charged a penalty of Rs 500. This is incorrect.", chan: 'Chat', time: '45m ago', unread: true }
         ],
-        activity: ['Ticket created via Chat', 'Assigned to Riya Sen']
+        activity: ['Ticket created via Chat', 'Assigned to Natalie Portman']
       },
       {
         id: 'TCK-10301', subject: 'Foreclosure notice clarification request', customer: 'Rahul Dravid', phone: '+91 98765 43237', email: 'rahul.d@gmail.com', channel: 'Email', priority: 'High', status: 'Assigned', queue: 'Legal Related', department: 'Legal Related', category: 'Legal Case Information', subCategory: 'Legal Case Information', assignee: 'a3', updated: '30m ago', slaMins: 45, createdAt: daysAgo(0, 1, 10),
@@ -2139,7 +2139,7 @@
           { dir: 'in', text: "Recovery executive called me at 9:30 PM. RBI guidelines state calls are only allowed between 8 AM and 7 PM. I want to log a formal complaint.", chan: 'Call', time: '1d ago', call: true },
           { dir: 'out', text: "Dear Sourav, we sincerely apologize. The executive has been warned and your account is tagged as DNC.", chan: 'Email', time: '1d ago' }
         ],
-        activity: ['Ticket created via Call', 'Assigned to Priya Nair', 'DNC flag activated', 'Status changed to Resolved']
+        activity: ['Ticket created via Call', 'Assigned to Anne Hathaway', 'DNC flag activated', 'Status changed to Resolved']
       },
       {
         id: 'TCK-10303', subject: 'Incorrect welcome letter loan terms', customer: 'VVS Laxman', phone: '+91 98765 43239', email: 'vvs.l@gmail.com', channel: 'SMS', priority: 'Medium', status: 'Closed', queue: 'Support', department: 'Support', category: 'Loan Offer', subCategory: 'Tenure / EMI Schedule', assignee: 'a2', updated: '2d ago', slaMins: 360, createdAt: daysAgo(2, 5, 0),
@@ -2147,10 +2147,10 @@
           { dir: 'in', text: "Welcome letter shows interest rate as 14.5% instead of the agreed 13.5%. Please correct this document.", chan: 'SMS', time: '2d ago' },
           { dir: 'out', text: "Hi VVS, interest rate welcome letter has been corrected to 13.5% and resent to your email.", chan: 'SMS', time: '2d ago' }
         ],
-        activity: ['Ticket created via SMS', 'Assigned to Farhan Ali', 'Correction verified', 'Status changed to Closed']
+        activity: ['Ticket created via SMS', 'Assigned to Christian Bale', 'Correction verified', 'Status changed to Closed']
       },
       {
-        id: 'TCK-10211', subject: 'Interest Rate Queries & Prepayment Option', customer: 'Amul Roy', phone: '+1 416 555 0101', email: 'amul.roy@gmail.com', channel: 'Email', priority: 'Low', status: 'Closed', queue: 'Support', department: 'Support', category: 'Loan Offer', subCategory: 'Tenure / EMI Schedule', assignee: 'a2', updated: '5d ago', slaMins: 480, createdAt: daysAgo(5, 14, 30),
+        id: 'TCK-10211', subject: 'Interest Rate Queries & Prepayment Option', customer: 'Aamir Khan', phone: '+1 416 555 0101', email: 'amul.roy@gmail.com', channel: 'Email', priority: 'Low', status: 'Closed', queue: 'Support', department: 'Support', category: 'Loan Offer', subCategory: 'Tenure / EMI Schedule', assignee: 'a2', updated: '5d ago', slaMins: 480, createdAt: daysAgo(5, 14, 30),
         thread: [
           { dir: 'in', text: "Hello team, I recently took a loan (LN-44018) from Chinmay Finlease. I would like to know if there are any charges if I prepay the loan amount early?", chan: 'Email', time: '2:30 PM' },
           { dir: 'out', text: "Hello Amul, thank you for writing to us. For early prepayment/foreclosure of loans, there are zero charges after 3 successful EMI payments. Before that, a nominal 2% charge applies on the outstanding principal.", chan: 'Email', time: '3:15 PM' },
@@ -2162,7 +2162,7 @@
         activity: ['Ticket created via Email', 'Assigned to Emma Watson', 'Prepayment terms shared', 'Outstanding balance verified', 'Status changed to Closed']
       },
       {
-        id: 'TCK-10215', subject: 'Address update request in KYC', customer: 'Amul Roy', phone: '+1 416 555 0101', email: 'amul.roy@gmail.com', channel: 'Chat', priority: 'Medium', status: 'Closed', queue: 'Support', department: 'Support', category: 'KYC Verification', subCategory: 'Address mismatch', assignee: 'a4', updated: '3d ago', slaMins: 360, createdAt: daysAgo(3, 11, 10),
+        id: 'TCK-10215', subject: 'Address update request in KYC', customer: 'Aamir Khan', phone: '+1 416 555 0101', email: 'amul.roy@gmail.com', channel: 'Chat', priority: 'Medium', status: 'Closed', queue: 'Support', department: 'Support', category: 'KYC Verification', subCategory: 'Address mismatch', assignee: 'a4', updated: '3d ago', slaMins: 360, createdAt: daysAgo(3, 11, 10),
         thread: [
           { dir: 'in', text: "Hi, I moved to a new apartment in Mumbai and need to update my billing address for the active loan.", chan: 'Chat', time: '11:10 AM' },
           { dir: 'out', text: "Hello Amul, I can help you with that. Please share a copy of your new Aadhaar card or rent agreement for verification.", chan: 'Chat', time: '11:15 AM' },
@@ -2171,35 +2171,35 @@
           { dir: 'in', text: "Thanks a lot for the quick support! Appreciate it.", chan: 'Chat', time: '11:50 AM' },
           { dir: 'out', text: "You're welcome! Resolved. Please rate our service when prompted.", chan: 'Chat', time: '11:55 AM' }
         ],
-        activity: ['Ticket created via Chat', 'Assigned to Farhan Ali', 'Aadhaar file received and verified', 'Address updated in LMS', 'Status changed to Closed']
+        activity: ['Ticket created via Chat', 'Assigned to Christian Bale', 'Aadhaar file received and verified', 'Address updated in LMS', 'Status changed to Closed']
       },
       {
-        id: 'TCK-10304', subject: 'Repayment schedule mismatch on dashboard', customer: 'Amul Roy', phone: '+1 416 555 0101', email: 'amul.roy@gmail.com', channel: 'Chat', priority: 'Medium', status: 'unassigned', queue: 'Support', department: 'Support', category: 'Loan Offer', subCategory: 'Tenure / EMI Schedule', assignee: '', updated: '5m ago', slaMins: 120, createdAt: daysAgo(0, 11, 45),
+        id: 'TCK-10304', subject: 'Repayment schedule mismatch on dashboard', customer: 'Aamir Khan', phone: '+1 416 555 0101', email: 'amul.roy@gmail.com', channel: 'Chat', priority: 'Medium', status: 'unassigned', queue: 'Support', department: 'Support', category: 'Loan Offer', subCategory: 'Tenure / EMI Schedule', assignee: '', updated: '5m ago', slaMins: 120, createdAt: daysAgo(0, 11, 45),
         thread: [
           { dir: 'in', text: "My active loan details on the dashboard show my next EMI date as Sept 5th, but my bank NACH shows auto debit on Sept 1st. Please clarify which one is correct.", chan: 'Chat', time: '11:45 AM' }
         ],
         activity: ['Ticket created via Chat', 'Unassigned query in Support queue']
       },
       {
-        id: 'TCK-10305', subject: 'Delay in NOC document dispatch', customer: 'Amul Roy', phone: '+1 416 555 0101', email: 'amul.roy@gmail.com', channel: 'SMS', priority: 'Low', status: 'Assigned', queue: 'Support', department: 'Support', category: 'NOC Related', subCategory: 'NOC Not Received', assignee: 'a2', updated: '15m ago', slaMins: 480, createdAt: daysAgo(0, 11, 30),
+        id: 'TCK-10305', subject: 'Delay in NOC document dispatch', customer: 'Aamir Khan', phone: '+1 416 555 0101', email: 'amul.roy@gmail.com', channel: 'SMS', priority: 'Low', status: 'Assigned', queue: 'Support', department: 'Support', category: 'NOC Related', subCategory: 'NOC Not Received', assignee: 'a2', updated: '15m ago', slaMins: 480, createdAt: daysAgo(0, 11, 30),
         thread: [
           { dir: 'in', text: "I closed my previous loan LN-3910 two weeks ago. When will I receive the No Objection Certificate (NOC) on my email?", chan: 'SMS', time: '11:30 AM' }
         ],
         activity: ['Ticket created via SMS', 'Assigned to Emma Watson']
       },
       {
-        id: 'TCK-10306', subject: 'Legal notice query regarding penalty charges', customer: 'Amul Roy', phone: '+1 416 555 0101', email: 'amul.roy@gmail.com', channel: 'Call', priority: 'High', status: 'Escalated', queue: 'Legal Related', department: 'Legal Related', category: 'Legal Case Information', subCategory: 'Legal Case Information', assignee: 'a3', updated: '30m ago', slaMins: -15, createdAt: daysAgo(0, 10, 0),
+        id: 'TCK-10306', subject: 'Legal notice query regarding penalty charges', customer: 'Aamir Khan', phone: '+1 416 555 0101', email: 'amul.roy@gmail.com', channel: 'Call', priority: 'High', status: 'Escalated', queue: 'Legal Related', department: 'Legal Related', category: 'Legal Case Information', subCategory: 'Legal Case Information', assignee: 'a3', updated: '30m ago', slaMins: -15, createdAt: daysAgo(0, 10, 0),
         thread: [
           { dir: 'in', text: "Customer called inquiring about penalty charges listed in the system message. Says it does not match the agreement term sheet.", chan: 'Call', time: '10:00 AM', call: true }
         ],
         activity: ['Ticket created via inbound call', 'Assigned to Ananya Iyer', 'Escalated to legal manager']
       },
       {
-        id: 'TCK-10307', subject: 'Double processing fee deduction complaint', customer: 'Amul Roy', phone: '+1 416 555 0101', email: 'amul.roy@gmail.com', channel: 'Email', priority: 'High', status: 'Assigned', queue: 'Grievance', department: 'Grievance', category: 'Refund/Credit', subCategory: 'Refund Request', assignee: 'a5', updated: '45m ago', slaMins: 90, createdAt: daysAgo(0, 9, 30),
+        id: 'TCK-10307', subject: 'Double processing fee deduction complaint', customer: 'Aamir Khan', phone: '+1 416 555 0101', email: 'amul.roy@gmail.com', channel: 'Email', priority: 'High', status: 'Assigned', queue: 'Grievance', department: 'Grievance', category: 'Refund/Credit', subCategory: 'Refund Request', assignee: 'a5', updated: '45m ago', slaMins: 90, createdAt: daysAgo(0, 9, 30),
         thread: [
           { dir: 'in', text: "I noticed my bank statement shows two deductions for processing fees on my loan application. I want a refund of the duplicate amount immediately.", chan: 'Email', time: '9:30 AM' }
         ],
-        activity: ['Ticket created via Email', 'Routed to Grievance queue', 'Assigned to Priya Nair']
+        activity: ['Ticket created via Email', 'Routed to Grievance queue', 'Assigned to Anne Hathaway']
       }
     ];
 
@@ -2221,9 +2221,9 @@
 
     function getCustomerPhoto(name) {
       const photos = {
-        'Amul Roy': 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=120',
-        'Ariel Elves': 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=120',
-        'Advard': 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=120',
+        'Aamir Khan': 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=120',
+        'Ayushmann Khurrana': 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=120',
+        'Kartik Aaryan': 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=120',
         'Nisha Verma': 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=120',
         'Deepika Padukone': 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=120',
         'Sachin Tendulkar': 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=120',
@@ -2976,6 +2976,8 @@
         if (window.lucide) window.lucide.createIcons();
       }, 230);
     }
+    window.toggleSidebarPanel = toggleSidebarPanel;
+    window.isSidebarPanelExpanded = isSidebarPanelExpanded;
 
     function initRailTooltips() {
       let tooltip = document.getElementById('railFloatingTooltip');
@@ -3039,12 +3041,20 @@
     function switchRailItem(el, targetKey) {
       if (typeof el === 'string' && !targetKey) {
         targetKey = el;
-        el = document.getElementById(`railItem-${targetKey}`) ||
+        el = document.getElementById(targetKey === 'taskmanager' ? 'railItemTaskManager' : '') ||
+             document.getElementById(`railItem-${targetKey}`) ||
              document.getElementById(`railItem${targetKey.charAt(0).toUpperCase() + targetKey.slice(1)}`) ||
              document.querySelector(`.rail-item[onclick*="'${targetKey}'"]`);
       }
       document.querySelectorAll('.left-rail .rail-item').forEach(item => item.classList.remove('active'));
       if (el && el.classList) el.classList.add('active');
+
+      if (targetKey !== 'analytics' && targetKey !== 'algorithm') {
+        const sub = document.getElementById('railAlgoSubmenu');
+        const arrow = document.getElementById('railAlgoArrowPath');
+        if (sub) sub.style.display = 'none';
+        if (arrow) arrow.setAttribute('d', 'm6 9 6 6 6-6');
+      }
 
       try {
         localStorage.setItem('lastActiveRailItem', targetKey);
@@ -3067,12 +3077,15 @@
         reports: 'Reports',
         chat: 'Omni channel',
         conversations: 'Omni channel',
+        outbound_omni: 'Outbound Omni · Sales & Collections WhatsApp',
         contacts: 'Role management',
         settings: 'Settings',
         legal: 'Legal',
         misc: 'Misc',
         activity: 'Log history',
-        analytics: 'Algorithm'
+        analytics: 'Algorithm',
+        taskmanager: 'Task Management',
+        tasks_management: 'Task Management'
       };
 
       const topTitleEl = document.getElementById('topHeaderTitle') || document.querySelector('.top-header .header-title');
@@ -3095,7 +3108,11 @@
         'user-stuck-view',
         'reports-view',
         'legal-view',
-        'role-management-view'
+        'role-management-view',
+        'task-manager-view',
+        'algorithm-view',
+        'log-history-view',
+        'outbound-omni-view'
       ];
       viewsToHide.forEach(id => {
         const v = document.getElementById(id);
@@ -3115,7 +3132,7 @@
           phoneSearch.placeholder = '[Ctrl+K] Search by "Customer ID"';
         } else if (targetKey === 'teams') {
           phoneSearch.placeholder = '[Ctrl+K] Search by "User ID"';
-        } else if (targetKey === 'chat' || targetKey === 'security') {
+        } else if (targetKey === 'security') {
           phoneSearch.placeholder = '[Ctrl+K] Search by "PAN"';
         } else if (targetKey === 'marketing' || targetKey === 'broadcasts' || targetKey === 'campaigns') {
           phoneSearch.placeholder = '[Ctrl+K] Search by "Email"';
@@ -3139,6 +3156,10 @@
             stuckView.style.display = 'flex';
             if (typeof initUserStuckView === 'function') initUserStuckView();
           }
+        } else if (targetKey === 'taskmanager' || targetKey === 'tasks_management') {
+          phoneSearch.placeholder = '[Ctrl+K] Search tasks, bugs or test cases...';
+        } else if (targetKey === 'analytics' || targetKey === 'algorithm') {
+          phoneSearch.placeholder = '[Ctrl+K] Search by "Email"';
         } else {
           phoneSearch.placeholder = '[Ctrl+K] Search by "Phone"';
         }
@@ -3148,16 +3169,20 @@
       if (dashControls) dashControls.style.display = 'flex';
       if (normalHeaderRight) normalHeaderRight.style.display = 'none';
 
+      const legalHdrTabs = document.getElementById('legalHeaderModeTabs');
+      if (legalHdrTabs) {
+        legalHdrTabs.style.display = (targetKey === 'legal') ? 'inline-flex' : 'none';
+      }
+
       // Center bank pill
       if (slaBreachBadge) {
         slaBreachBadge.style.display = 'flex';
         slaBreachBadge.innerHTML = `<div class="omni-bank-pill">Bank Balance: Yes bank : NA <span class="omni-info-dot" title="Account status normal">&#9432;</span></div>`;
       }
 
-      // Notification badge (matches screenshots count 20)
-      const notifBadge = document.querySelector('#dashNotificationBtn .dash-icon-badge');
-      if (notifBadge) {
-        notifBadge.textContent = '20';
+      // Sync dynamic LMS Notification Center badge
+      if (typeof renderLmsNotifications === 'function') {
+        renderLmsNotifications();
       }
 
       // Open related page ONLY
@@ -3222,8 +3247,12 @@
             window.didApp.populateCompanyNumberDropdown();
           }
         }
-      } else if (targetKey === 'activity') {
-        if (miscView) {
+      } else if (targetKey === 'activity' || targetKey === 'log_history') {
+        const logView = document.getElementById('log-history-view');
+        if (logView) {
+          logView.style.display = 'flex';
+          if (typeof initLogHistoryView === 'function') initLogHistoryView();
+        } else if (miscView) {
           miscView.style.display = 'flex';
           const cooldownTab = document.getElementById('miscTabCooldowns') || document.querySelector('[data-misc-tab="cooldowns"]');
           if (cooldownTab) cooldownTab.click();
@@ -3242,6 +3271,14 @@
         if (mainChat) {
           mainChat.style.display = 'flex';
           if (typeof switchOmniTab === 'function') switchOmniTab('manageall');
+        }
+      } else if (targetKey === 'outbound_omni') {
+        const ooView = document.getElementById('outbound-omni-view');
+        if (ooView) {
+          ooView.style.display = 'flex';
+          if (window.outboundOmniApp && typeof window.outboundOmniApp.init === 'function') {
+            window.outboundOmniApp.init();
+          }
         }
       } else if (targetKey === 'teams') {
         const usersView = document.getElementById('users-management-view');
@@ -3262,6 +3299,14 @@
           mainChat.style.display = 'flex';
           if (typeof setRole === 'function') setRole('manager');
           if (typeof switchView === 'function') switchView('kpi');
+        }
+      } else if (targetKey === 'taskmanager' || targetKey === 'tasks_management') {
+        const taskView = document.getElementById('task-manager-view');
+        if (taskView) {
+          taskView.style.display = 'flex';
+          if (window.taskManagerApp && typeof window.taskManagerApp.init === 'function') {
+            window.taskManagerApp.init();
+          }
         }
       } else if (targetKey === 'reports') {
         if (genericView) {
@@ -3302,6 +3347,12 @@
             `;
           }
         }
+      } else if (targetKey === 'analytics' || targetKey === 'algorithm') {
+        const algoView = document.getElementById('algorithm-view');
+        if (algoView) {
+          algoView.style.display = 'flex';
+          if (typeof initAlgorithmView === 'function') initAlgorithmView();
+        }
       } else {
         if (genericView) {
           genericView.style.display = 'flex';
@@ -3337,14 +3388,14 @@
     }
 
     function returnToChatConsole() {
-      const chatRailItem = document.getElementById('railItemChat');
-      switchRailItem(chatRailItem, 'chat');
+      const omniRailItem = document.getElementById('railItemConversations');
+      switchRailItem(omniRailItem, 'conversations');
     }
 
     function handlePhoneSearch(val) {
       if (!val.trim()) return;
-      const chatRailItem = document.getElementById('railItemChat');
-      switchRailItem(chatRailItem, 'chat');
+      const omniRailItem = document.getElementById('railItemConversations');
+      switchRailItem(omniRailItem, 'conversations');
       switchView('tickets');
       document.getElementById('fSearch').value = val;
       renderTicketList();
@@ -3373,8 +3424,18 @@
     }
 
     function toggleOmniFilters() {
-      const fb = document.getElementById('mfFilterbar');
       const btn = document.getElementById('omniFilterToggleBtn');
+      const viewTickets = document.getElementById('view-tickets');
+      if (viewTickets && viewTickets.classList.contains('active')) {
+        const tb = viewTickets.querySelector('.filterbar');
+        if (tb) {
+          const isHidden = (tb.style.display === 'none');
+          tb.style.display = isHidden ? 'flex' : 'none';
+          if (btn) btn.classList.toggle('active', isHidden);
+          return;
+        }
+      }
+      const fb = document.getElementById('mfFilterbar');
       if (fb) {
         const isHidden = (fb.style.display === 'none' || fb.style.display === '');
         fb.style.display = isHidden ? 'flex' : 'none';
@@ -3383,11 +3444,21 @@
     }
 
     function handleOmniCustomerSearch(val) {
-      const q = (val || '').toLowerCase().trim();
-      const rows = document.querySelectorAll('#manageAllTable tbody tr, #ticketsTable tbody tr');
-      rows.forEach(tr => {
-        const text = tr.textContent.toLowerCase();
-        tr.style.display = text.includes(q) ? '' : 'none';
+      const q = (val || '').trim();
+      const mfSearchEl = document.getElementById('mfSearch');
+      if (mfSearchEl) mfSearchEl.value = q;
+      const fSearchEl = document.getElementById('fSearch');
+      if (fSearchEl) fSearchEl.value = q;
+      if (typeof currentPage !== 'undefined' && currentPage && typeof currentPage === 'object') {
+        currentPage.mf = 1;
+        currentPage.f = 1;
+      }
+      if (typeof renderManageAll === 'function') renderManageAll();
+      if (typeof renderTicketList === 'function') renderTicketList();
+      const custRows = document.querySelectorAll('#customersTable tbody tr');
+      const ql = q.toLowerCase();
+      custRows.forEach(tr => {
+        tr.style.display = !ql || tr.textContent.toLowerCase().includes(ql) ? '' : 'none';
       });
     }
 
@@ -3403,20 +3474,24 @@
     function toggleOmniFullscreen() {
       const consoleEl = document.getElementById('main-chat-console');
       if (!consoleEl) return;
-      if (!document.fullscreenElement) {
-        if (consoleEl.requestFullscreen) {
-          consoleEl.requestFullscreen();
-        } else if (consoleEl.webkitRequestFullscreen) {
-          consoleEl.webkitRequestFullscreen();
-        } else if (consoleEl.msRequestFullscreen) {
-          consoleEl.msRequestFullscreen();
-        }
-      } else {
-        if (document.exitFullscreen) {
-          document.exitFullscreen();
+      const isExpanded = consoleEl.classList.toggle('omni-chrome-expanded');
+      const btns = [document.getElementById('omniFullscreenBtn'), ...document.querySelectorAll('#main-chat-console .conv-expand-icon-btn')];
+      btns.forEach(btn => {
+        if (!btn) return;
+        btn.title = isExpanded ? 'Restore Normal View' : 'Expand in Chrome';
+        btn.innerHTML = `<i data-lucide="${isExpanded ? 'minimize-2' : 'maximize-2'}" style="width: 15px; height: 15px;"></i>`;
+      });
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        const consoleEl = document.getElementById('main-chat-console');
+        if (consoleEl && consoleEl.classList.contains('omni-chrome-expanded')) {
+          toggleOmniFullscreen();
         }
       }
-    }
+    });
 
     /* =========================================================
        MARKETING MODULE & APP BANNERS DATA & LOGIC (REFERENCE UI)
@@ -4494,7 +4569,7 @@
     ========================================================= */
     const INITIAL_DID_DATA = {
       currentUser: {
-        name: "Adam",
+        name: "Tom Hardy",
         role: "MANAGER",
         department: "Lead",
         avatar: "AD",
@@ -4510,44 +4585,44 @@
       providers: ["Tata Tele", "Airtel"],
       default1600Number: "16008901234",
       dids: [
-        { id: "did-1", number: "918408001101", provider: "Tata Tele", department: "Lead", status: "Assigned", assignedBy: "Adam", assignedOn: "2024-05-01T10:30:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 342 },
-        { id: "did-2", number: "918408001102", provider: "Airtel", department: "Lending", status: "Assigned", assignedBy: "Adam", assignedOn: "2024-05-02T10:30:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 290 },
-        { id: "did-3", number: "918408001103", provider: "Tata Tele", department: "Lead", status: "Assigned", assignedBy: "Adam", assignedOn: "2024-05-03T10:30:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 415 },
-        { id: "did-4", number: "918408001104", provider: "Airtel", department: "Lead", status: "On Cooldown", assignedBy: "Adam", assignedOn: "2024-05-04T10:30:00", lastReleasedOn: "2024-07-20T14:15:00", cooldownUntil: "2024-10-18T14:15:00", releasedFromDept: "Lead", totalCallsCount: 512 },
-        { id: "did-5", number: "918408001105", provider: "Tata Tele", department: null, status: "Available", assignedBy: "Adam", assignedOn: "2024-05-05T10:30:00", lastReleasedOn: "2024-03-01T09:00:00", cooldownUntil: null, releasedFromDept: "Lead", totalCallsCount: 180 },
-        { id: "did-6", number: "918408001106", provider: "Airtel", department: "Collection", status: "Assigned", assignedBy: "Arwin White", assignedOn: "2024-05-06T11:00:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 620 },
-        { id: "did-7", number: "918408001107", provider: "Tata Tele", department: "Collection", status: "Assigned", assignedBy: "Arwin White", assignedOn: "2024-05-07T11:30:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 580 },
-        { id: "did-8", number: "918408001108", provider: "Airtel", department: "Lead", status: "Assigned", assignedBy: "Adam", assignedOn: "2024-05-08T09:15:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 390 },
-        { id: "did-9", number: "918408001109", provider: "Tata Tele", department: "Support", status: "Assigned", assignedBy: "Adam", assignedOn: "2024-05-09T14:00:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 420 },
-        { id: "did-10", number: "918408001110", provider: "Airtel", department: "Legal", status: "Assigned", assignedBy: "Adam", assignedOn: "2024-05-10T16:20:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 195 },
-        { id: "did-11", number: "918408001111", provider: "Tata Tele", department: "Lending", status: "Assigned", assignedBy: "Allen Tusk", assignedOn: "2024-05-11T10:00:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 310 },
-        { id: "did-12", number: "918408001112", provider: "Airtel", department: "Collection", status: "Assigned", assignedBy: "Arwin White", assignedOn: "2024-05-12T11:30:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 450 },
-        { id: "did-13", number: "918408001113", provider: "Tata Tele", department: null, status: "Available", assignedBy: "Adam", assignedOn: null, lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 50 },
-        { id: "did-14", number: "918408001114", provider: "Airtel", department: "Lending", status: "Assigned", assignedBy: "Allen Tusk", assignedOn: "2024-05-14T10:15:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 275 },
-        { id: "did-15", number: "918408001115", provider: "Tata Tele", department: "Support", status: "Assigned", assignedBy: "Arwin White", assignedOn: "2024-05-15T09:00:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 510 },
-        { id: "did-16", number: "918408001116", provider: "Airtel", department: "Lead", status: "Assigned", assignedBy: "Adam", assignedOn: "2024-05-16T12:45:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 330 },
-        { id: "did-17", number: "918408001117", provider: "Tata Tele", department: null, status: "Available", assignedBy: "Adam", assignedOn: null, lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 40 },
-        { id: "did-18", number: "918408001118", provider: "Airtel", department: "Collection", status: "On Cooldown", assignedBy: "Arwin White", assignedOn: "2024-05-18T10:00:00", lastReleasedOn: "2024-08-01T17:00:00", cooldownUntil: "2024-10-30T17:00:00", releasedFromDept: "Collection", totalCallsCount: 480 },
-        { id: "did-19", number: "918408001119", provider: "Tata Tele", department: "Lead", status: "Assigned", assignedBy: "Adam", assignedOn: "2024-05-19T11:15:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 360 },
-        { id: "did-20", number: "918408001120", provider: "Airtel", department: "Legal", status: "Assigned", assignedBy: "Allen Tusk", assignedOn: "2024-05-20T14:30:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 220 },
-        { id: "did-21", number: "918408001121", provider: "Tata Tele", department: "Collection", status: "Assigned", assignedBy: "Arwin White", assignedOn: "2024-05-21T09:30:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 590 },
-        { id: "did-22", number: "918408001122", provider: "Airtel", department: null, status: "Available", assignedBy: "Adam", assignedOn: null, lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 15 },
-        { id: "did-23", number: "918408001123", provider: "Tata Tele", department: "Lead", status: "Assigned", assignedBy: "Adam", assignedOn: "2024-05-23T15:00:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 305 },
-        { id: "did-24", number: "918408001124", provider: "Airtel", department: "Lending", status: "Assigned", assignedBy: "Allen Tusk", assignedOn: "2024-05-24T10:00:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 260 },
-        { id: "did-25", number: "918408001125", provider: "Tata Tele", department: "Collection", status: "Assigned", assignedBy: "Arwin White", assignedOn: "2024-05-25T11:45:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 630 },
-        { id: "did-26", number: "918408001126", provider: "Airtel", department: null, status: "Available", assignedBy: "Adam", assignedOn: null, lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 10 },
-        { id: "did-27", number: "918408001127", provider: "Tata Tele", department: "Support", status: "Assigned", assignedBy: "Adam", assignedOn: "2024-05-27T10:30:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 285 },
-        { id: "did-28", number: "918408001128", provider: "Airtel", department: "Collection", status: "Assigned", assignedBy: "Arwin White", assignedOn: "2024-05-28T09:15:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 540 },
-        { id: "did-29", number: "918408001129", provider: "Tata Tele", department: null, status: "Available", assignedBy: "Adam", assignedOn: null, lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 25 },
-        { id: "did-30", number: "918408001130", provider: "Airtel", department: null, status: "Available", assignedBy: "Adam", assignedOn: null, lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 5 }
+        { id: "did-1", number: "918408001101", provider: "Tata Tele", department: "Lead", status: "Assigned", assignedBy: "Tom Hardy", assignedOn: "2024-05-01T10:30:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 342 },
+        { id: "did-2", number: "918408001102", provider: "Airtel", department: "Lending", status: "Assigned", assignedBy: "Tom Hardy", assignedOn: "2024-05-02T10:30:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 290 },
+        { id: "did-3", number: "918408001103", provider: "Tata Tele", department: "Lead", status: "Assigned", assignedBy: "Tom Hardy", assignedOn: "2024-05-03T10:30:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 415 },
+        { id: "did-4", number: "918408001104", provider: "Airtel", department: "Lead", status: "On Cooldown", assignedBy: "Tom Hardy", assignedOn: "2024-05-04T10:30:00", lastReleasedOn: "2024-07-20T14:15:00", cooldownUntil: "2024-10-18T14:15:00", releasedFromDept: "Lead", totalCallsCount: 512 },
+        { id: "did-5", number: "918408001105", provider: "Tata Tele", department: null, status: "Available", assignedBy: "Tom Hardy", assignedOn: "2024-05-05T10:30:00", lastReleasedOn: "2024-03-01T09:00:00", cooldownUntil: null, releasedFromDept: "Lead", totalCallsCount: 180 },
+        { id: "did-6", number: "918408001106", provider: "Airtel", department: "Collection", status: "Assigned", assignedBy: "Daniel Craig", assignedOn: "2024-05-06T11:00:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 620 },
+        { id: "did-7", number: "918408001107", provider: "Tata Tele", department: "Collection", status: "Assigned", assignedBy: "Daniel Craig", assignedOn: "2024-05-07T11:30:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 580 },
+        { id: "did-8", number: "918408001108", provider: "Airtel", department: "Lead", status: "Assigned", assignedBy: "Tom Hardy", assignedOn: "2024-05-08T09:15:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 390 },
+        { id: "did-9", number: "918408001109", provider: "Tata Tele", department: "Support", status: "Assigned", assignedBy: "Tom Hardy", assignedOn: "2024-05-09T14:00:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 420 },
+        { id: "did-10", number: "918408001110", provider: "Airtel", department: "Legal", status: "Assigned", assignedBy: "Tom Hardy", assignedOn: "2024-05-10T16:20:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 195 },
+        { id: "did-11", number: "918408001111", provider: "Tata Tele", department: "Lending", status: "Assigned", assignedBy: "Hugh Grant", assignedOn: "2024-05-11T10:00:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 310 },
+        { id: "did-12", number: "918408001112", provider: "Airtel", department: "Collection", status: "Assigned", assignedBy: "Daniel Craig", assignedOn: "2024-05-12T11:30:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 450 },
+        { id: "did-13", number: "918408001113", provider: "Tata Tele", department: null, status: "Available", assignedBy: "Tom Hardy", assignedOn: null, lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 50 },
+        { id: "did-14", number: "918408001114", provider: "Airtel", department: "Lending", status: "Assigned", assignedBy: "Hugh Grant", assignedOn: "2024-05-14T10:15:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 275 },
+        { id: "did-15", number: "918408001115", provider: "Tata Tele", department: "Support", status: "Assigned", assignedBy: "Daniel Craig", assignedOn: "2024-05-15T09:00:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 510 },
+        { id: "did-16", number: "918408001116", provider: "Airtel", department: "Lead", status: "Assigned", assignedBy: "Tom Hardy", assignedOn: "2024-05-16T12:45:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 330 },
+        { id: "did-17", number: "918408001117", provider: "Tata Tele", department: null, status: "Available", assignedBy: "Tom Hardy", assignedOn: null, lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 40 },
+        { id: "did-18", number: "918408001118", provider: "Airtel", department: "Collection", status: "On Cooldown", assignedBy: "Daniel Craig", assignedOn: "2024-05-18T10:00:00", lastReleasedOn: "2024-08-01T17:00:00", cooldownUntil: "2024-10-30T17:00:00", releasedFromDept: "Collection", totalCallsCount: 480 },
+        { id: "did-19", number: "918408001119", provider: "Tata Tele", department: "Lead", status: "Assigned", assignedBy: "Tom Hardy", assignedOn: "2024-05-19T11:15:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 360 },
+        { id: "did-20", number: "918408001120", provider: "Airtel", department: "Legal", status: "Assigned", assignedBy: "Hugh Grant", assignedOn: "2024-05-20T14:30:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 220 },
+        { id: "did-21", number: "918408001121", provider: "Tata Tele", department: "Collection", status: "Assigned", assignedBy: "Daniel Craig", assignedOn: "2024-05-21T09:30:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 590 },
+        { id: "did-22", number: "918408001122", provider: "Airtel", department: null, status: "Available", assignedBy: "Tom Hardy", assignedOn: null, lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 15 },
+        { id: "did-23", number: "918408001123", provider: "Tata Tele", department: "Lead", status: "Assigned", assignedBy: "Tom Hardy", assignedOn: "2024-05-23T15:00:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 305 },
+        { id: "did-24", number: "918408001124", provider: "Airtel", department: "Lending", status: "Assigned", assignedBy: "Hugh Grant", assignedOn: "2024-05-24T10:00:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 260 },
+        { id: "did-25", number: "918408001125", provider: "Tata Tele", department: "Collection", status: "Assigned", assignedBy: "Daniel Craig", assignedOn: "2024-05-25T11:45:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 630 },
+        { id: "did-26", number: "918408001126", provider: "Airtel", department: null, status: "Available", assignedBy: "Tom Hardy", assignedOn: null, lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 10 },
+        { id: "did-27", number: "918408001127", provider: "Tata Tele", department: "Support", status: "Assigned", assignedBy: "Tom Hardy", assignedOn: "2024-05-27T10:30:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 285 },
+        { id: "did-28", number: "918408001128", provider: "Airtel", department: "Collection", status: "Assigned", assignedBy: "Daniel Craig", assignedOn: "2024-05-28T09:15:00", lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 540 },
+        { id: "did-29", number: "918408001129", provider: "Tata Tele", department: null, status: "Available", assignedBy: "Tom Hardy", assignedOn: null, lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 25 },
+        { id: "did-30", number: "918408001130", provider: "Airtel", department: null, status: "Available", assignedBy: "Tom Hardy", assignedOn: null, lastReleasedOn: null, cooldownUntil: null, releasedFromDept: null, totalCallsCount: 5 }
       ],
       leads: [
-        { id: "LEAD-88421", customerName: "Alex Monk", phone: "+1 234 567 8900", loanType: "Personal Loan", amount: "$ 45,000", department: "Lead", assignedAgent: "Alinor High", leadStatus: "New Lead", lastCallStatus: "Not Called", createdDate: "2024-08-26 11:30 AM" },
-        { id: "LEAD-88422", customerName: "Arwin White", phone: "+1 234 567 8901", loanType: "Home Loan Top-Up", amount: "$ 150,000", department: "Lead", assignedAgent: "Alinor High", leadStatus: "Contact Attempted", lastCallStatus: "1600 Unanswered", createdDate: "2024-08-26 02:15 PM" },
-        { id: "LEAD-88423", customerName: "Allen Tusk", phone: "+1 234 567 8902", loanType: "Business SME Loan", amount: "$ 250,000", department: "Lending", assignedAgent: "Alex Monk", leadStatus: "Document Pending", lastCallStatus: "Connected via DID", createdDate: "2024-08-25 10:00 AM" },
-        { id: "COLL-55210", customerName: "Arwin White", phone: "+1 234 567 8904", loanType: "Personal Loan (Overdue)", amount: "$ 3,845 (DPD 45)", department: "Collection", assignedAgent: "Arwin White", leadStatus: "Overdue Stage 2", lastCallStatus: "1600 Failed", createdDate: "2024-08-26 09:30 AM" },
-        { id: "SUPP-10021", customerName: "Alinor High", phone: "+1 234 567 8905", loanType: "Customer Inquiry", amount: "N/A", department: "Support", assignedAgent: "Adam", leadStatus: "Open Ticket", lastCallStatus: "Not Called", createdDate: "2024-08-27 10:00 AM" },
-        { id: "LEG-30012", customerName: "Allen Tusk", phone: "+1 234 567 8906", loanType: "Contract Review", amount: "N/A", department: "Legal", assignedAgent: "Adam", leadStatus: "Notice Sent", lastCallStatus: "Connected via DID", createdDate: "2024-08-25 02:00 PM" }
+        { id: "LEAD-88421", customerName: "Colin Firth", phone: "+1 234 567 8900", loanType: "Personal Loan", amount: "$ 45,000", department: "Lead", assignedAgent: "Dwayne Johnson", leadStatus: "New Lead", lastCallStatus: "Not Called", createdDate: "2024-08-26 11:30 AM" },
+        { id: "LEAD-88422", customerName: "Daniel Craig", phone: "+1 234 567 8901", loanType: "Home Loan Top-Up", amount: "$ 150,000", department: "Lead", assignedAgent: "Dwayne Johnson", leadStatus: "Contact Attempted", lastCallStatus: "1600 Unanswered", createdDate: "2024-08-26 02:15 PM" },
+        { id: "LEAD-88423", customerName: "Hugh Grant", phone: "+1 234 567 8902", loanType: "Business SME Loan", amount: "$ 250,000", department: "Lending", assignedAgent: "Colin Firth", leadStatus: "Document Pending", lastCallStatus: "Connected via DID", createdDate: "2024-08-25 10:00 AM" },
+        { id: "COLL-55210", customerName: "Daniel Craig", phone: "+1 234 567 8904", loanType: "Personal Loan (Overdue)", amount: "$ 3,845 (DPD 45)", department: "Collection", assignedAgent: "Daniel Craig", leadStatus: "Overdue Stage 2", lastCallStatus: "1600 Failed", createdDate: "2024-08-26 09:30 AM" },
+        { id: "SUPP-10021", customerName: "Dwayne Johnson", phone: "+1 234 567 8905", loanType: "Customer Inquiry", amount: "N/A", department: "Support", assignedAgent: "Tom Hardy", leadStatus: "Open Ticket", lastCallStatus: "Not Called", createdDate: "2024-08-27 10:00 AM" },
+        { id: "LEG-30012", customerName: "Hugh Grant", phone: "+1 234 567 8906", loanType: "Contract Review", amount: "N/A", department: "Legal", assignedAgent: "Tom Hardy", leadStatus: "Notice Sent", lastCallStatus: "Connected via DID", createdDate: "2024-08-25 02:00 PM" }
       ]
     };
 
@@ -4642,17 +4717,17 @@
 
       selectRole(roleKey) {
         if (roleKey === "MANAGER") {
-          this.currentUser = { name: "Adam", role: "MANAGER", department: "Lead", avatar: "AD", id: "MGR-2041" };
+          this.currentUser = { name: "Tom Hardy", role: "MANAGER", department: "Lead", avatar: "AD", id: "MGR-2041" };
         } else if (roleKey === "AGENT_LEAD") {
-          this.currentUser = { name: "Alinor High", role: "AGENT_LEAD", department: "Lead", avatar: "AH", id: "AGT-101" };
+          this.currentUser = { name: "Dwayne Johnson", role: "AGENT_LEAD", department: "Lead", avatar: "AH", id: "AGT-101" };
         } else if (roleKey === "AGENT_LENDING") {
-          this.currentUser = { name: "Alex Monk", role: "AGENT_LENDING", department: "Lending", avatar: "AM", id: "AGT-102" };
+          this.currentUser = { name: "Colin Firth", role: "AGENT_LENDING", department: "Lending", avatar: "AM", id: "AGT-102" };
         } else if (roleKey === "AGENT_COLLECTION") {
-          this.currentUser = { name: "Arwin White", role: "AGENT_COLLECTION", department: "Collection", avatar: "AW", id: "AGT-103" };
+          this.currentUser = { name: "Daniel Craig", role: "AGENT_COLLECTION", department: "Collection", avatar: "AW", id: "AGT-103" };
         } else if (roleKey === "AGENT_SUPPORT") {
           this.currentUser = { name: "Sarah Connor", role: "AGENT_SUPPORT", department: "Support", avatar: "SC", id: "AGT-104" };
         } else if (roleKey === "AGENT_LEGAL") {
-          this.currentUser = { name: "Harvey Specter", role: "AGENT_LEGAL", department: "Legal", avatar: "HS", id: "AGT-105" };
+          this.currentUser = { name: "Morgan Freeman", role: "AGENT_LEGAL", department: "Legal", avatar: "HS", id: "AGT-105" };
         }
 
         this.updateRoleUI();
@@ -5307,39 +5382,39 @@
        COMPANY ASSET MANAGEMENT ENGINE
     ========================================================= */
     const INITIAL_COMPANY_ASSETS = [
-      { id: "ast-1", tag: "AST-LPT-101", model: "Dell Latitude 5440 (i7-1365U, 16GB, 512GB SSD)", category: "Laptop", serial: "DL-9948210-X", department: "Lead", assignee: "Alinor High", status: "Allocated", deployDate: "2024-05-01", condition: "Excellent", remarks: "Dell ProSupport warranty active until 2027" },
-      { id: "ast-2", tag: "AST-LPT-102", model: "Lenovo ThinkPad T14 Gen 4 (Ryzen 7 PRO, 16GB)", category: "Laptop", serial: "LN-4421908-T", department: "Lending", assignee: "Alex Monk", status: "Allocated", deployDate: "2024-05-02", condition: "Excellent", remarks: "3-year premier support" },
-      { id: "ast-3", tag: "AST-LPT-103", model: "HP EliteBook 840 G10 (i5-1345U, 16GB, 256GB)", category: "Laptop", serial: "HP-7712094-E", department: "Collection", assignee: "Arwin White", status: "Allocated", deployDate: "2024-05-03", condition: "Good", remarks: "Regular operational device" },
+      { id: "ast-1", tag: "AST-LPT-101", model: "Dell Latitude 5440 (i7-1365U, 16GB, 512GB SSD)", category: "Laptop", serial: "DL-9948210-X", department: "Lead", assignee: "Dwayne Johnson", status: "Allocated", deployDate: "2024-05-01", condition: "Excellent", remarks: "Dell ProSupport warranty active until 2027" },
+      { id: "ast-2", tag: "AST-LPT-102", model: "Lenovo ThinkPad T14 Gen 4 (Ryzen 7 PRO, 16GB)", category: "Laptop", serial: "LN-4421908-T", department: "Lending", assignee: "Colin Firth", status: "Allocated", deployDate: "2024-05-02", condition: "Excellent", remarks: "3-year premier support" },
+      { id: "ast-3", tag: "AST-LPT-103", model: "HP EliteBook 840 G10 (i5-1345U, 16GB, 256GB)", category: "Laptop", serial: "HP-7712094-E", department: "Collection", assignee: "Daniel Craig", status: "Allocated", deployDate: "2024-05-03", condition: "Good", remarks: "Regular operational device" },
       { id: "ast-4", tag: "AST-LPT-104", model: "Apple MacBook Pro 14\" M3 (16GB, 512GB SSD)", category: "Laptop", serial: "AP-8812409-M", department: "Lead", assignee: "Adam (Manager)", status: "Allocated", deployDate: "2024-05-01", condition: "Excellent", remarks: "Management tier machine" },
       { id: "ast-5", tag: "AST-LPT-105", model: "Dell Latitude 5440 (i5-1335U, 16GB, 512GB SSD)", category: "Laptop", serial: "DL-9948215-S", department: "Support", assignee: "Sunil Gavaskar", status: "Allocated", deployDate: "2024-05-08", condition: "Good", remarks: "Support desk assigned" },
-      { id: "ast-6", tag: "AST-LPT-106", model: "Lenovo ThinkPad L14 Gen 3 (i5, 16GB, 512GB SSD)", category: "Laptop", serial: "LN-3310928-L", department: "Legal", assignee: "Allen Tusk", status: "Allocated", deployDate: "2024-05-10", condition: "Good", remarks: "Legal department vault" },
+      { id: "ast-6", tag: "AST-LPT-106", model: "Lenovo ThinkPad L14 Gen 3 (i5, 16GB, 512GB SSD)", category: "Laptop", serial: "LN-3310928-L", department: "Legal", assignee: "Hugh Grant", status: "Allocated", deployDate: "2024-05-10", condition: "Good", remarks: "Legal department vault" },
       { id: "ast-7", tag: "AST-LPT-107", model: "Dell Inspiron 15 3520 (i5, 8GB, 256GB SSD)", category: "Laptop", serial: "DL-1102938-K", department: "IT & Ops", assignee: "Unassigned (In Stock)", status: "Available", deployDate: "2024-06-01", condition: "Brand New (Boxed)", remarks: "Stock ready for new hires" },
       { id: "ast-8", tag: "AST-LPT-108", model: "HP ProBook 440 G9 (i5, 8GB, 256GB SSD)", category: "Laptop", serial: "HP-9938201-B", department: "IT & Ops", assignee: "Unassigned (In Stock)", status: "Available", deployDate: "2024-06-15", condition: "Brand New (Boxed)", remarks: "Spare buffer unit" },
       { id: "ast-9", tag: "AST-LPT-109", model: "Dell Latitude 7420 (i7, 16GB, 512GB SSD)", category: "Laptop", serial: "DL-8829104-M", department: "IT & Ops", assignee: "Unassigned (Service)", status: "Maintenance", deployDate: "2023-11-10", condition: "Under Repair", remarks: "Battery replacement pending" },
 
-      { id: "ast-10", tag: "AST-HDS-201", model: "Jabra Evolve 65 MS Stereo (Bluetooth + Link 370)", category: "Headset", serial: "JB-6582019-B", department: "Lead", assignee: "Alinor High", status: "Allocated", deployDate: "2024-05-01", condition: "Good", remarks: "Noise-cancelling boom mic" },
-      { id: "ast-11", tag: "AST-HDS-202", model: "Jabra Evolve2 40 USB-C Wired Stereo Headset", category: "Headset", serial: "JB-4029104-U", department: "Collection", assignee: "Arwin White", status: "Allocated", deployDate: "2024-05-03", condition: "Good", remarks: "Dialer certified device" },
+      { id: "ast-10", tag: "AST-HDS-201", model: "Jabra Evolve 65 MS Stereo (Bluetooth + Link 370)", category: "Headset", serial: "JB-6582019-B", department: "Lead", assignee: "Dwayne Johnson", status: "Allocated", deployDate: "2024-05-01", condition: "Good", remarks: "Noise-cancelling boom mic" },
+      { id: "ast-11", tag: "AST-HDS-202", model: "Jabra Evolve2 40 USB-C Wired Stereo Headset", category: "Headset", serial: "JB-4029104-U", department: "Collection", assignee: "Daniel Craig", status: "Allocated", deployDate: "2024-05-03", condition: "Good", remarks: "Dialer certified device" },
       { id: "ast-12", tag: "AST-HDS-203", model: "Poly Voyager Focus 2 UC Headset (ANC Wireless)", category: "Headset", serial: "PL-9920148-V", department: "Support", assignee: "Sunil Gavaskar", status: "Allocated", deployDate: "2024-05-08", condition: "Good", remarks: "High volume calls desk" },
-      { id: "ast-13", tag: "AST-HDS-204", model: "Jabra Biz 2400 II Duo Call Center Headset", category: "Headset", serial: "JB-2401928-D", department: "Lending", assignee: "Alex Monk", status: "Allocated", deployDate: "2024-05-02", condition: "Good", remarks: "Acoustic shock protection" },
+      { id: "ast-13", tag: "AST-HDS-204", model: "Jabra Biz 2400 II Duo Call Center Headset", category: "Headset", serial: "JB-2401928-D", department: "Lending", assignee: "Colin Firth", status: "Allocated", deployDate: "2024-05-02", condition: "Good", remarks: "Acoustic shock protection" },
       { id: "ast-14", tag: "AST-HDS-205", model: "Sennheiser SC 660 ANC USB Premium Calling Headset", category: "Headset", serial: "SN-6601920-A", department: "Lead", assignee: "Adam (Manager)", status: "Allocated", deployDate: "2024-05-01", condition: "Excellent", remarks: "Manager desk audio" },
       { id: "ast-15", tag: "AST-HDS-206", model: "Plantronics Blackwire 5220 Stereo USB Headset", category: "Headset", serial: "PL-5220918-B", department: "IT & Ops", assignee: "Unassigned (In Stock)", status: "Available", deployDate: "2024-06-01", condition: "Brand New (Boxed)", remarks: "New buffer headsets" },
       { id: "ast-16", tag: "AST-HDS-207", model: "Jabra Evolve 20 USB Mono Calling Headset", category: "Headset", serial: "JB-2091823-C", department: "IT & Ops", assignee: "Unassigned (Service)", status: "Maintenance", deployDate: "2024-01-12", condition: "Under Repair", remarks: "Mic connector loose wire" },
 
-      { id: "ast-17", tag: "AST-MOB-301", model: "Samsung Galaxy A34 5G (Enterprise 128GB)", category: "Mobile", serial: "IMEI 864201920491823", department: "Lead", assignee: "Alinor High", status: "Allocated", deployDate: "2024-05-01", condition: "Good", remarks: "Equipped with Knox security" },
-      { id: "ast-18", tag: "AST-MOB-302", model: "Samsung Galaxy A14 5G (64GB Enterprise)", category: "Mobile", serial: "IMEI 861293049182740", department: "Collection", assignee: "Arwin White", status: "Allocated", deployDate: "2024-05-03", condition: "Good", remarks: "Recovery executive device" },
-      { id: "ast-19", tag: "AST-MOB-303", model: "OnePlus Nord CE 3 Lite 5G (128GB)", category: "Mobile", serial: "IMEI 869910283746192", department: "Lending", assignee: "Alex Monk", status: "Allocated", deployDate: "2024-05-02", condition: "Good", remarks: "Loan inspection device" },
-      { id: "ast-20", tag: "AST-SIM-304", model: "Airtel Corporate 5G Postpaid SIM (Unlimited Calling)", category: "Mobile", serial: "SIM-8991020491820", department: "Lead", assignee: "Alinor High", status: "Allocated", deployDate: "2024-05-01", condition: "Active", remarks: "Linked to DID 918408001101" },
-      { id: "ast-21", tag: "AST-SIM-305", model: "Jio Corporate Calling SIM (Pooled CUG)", category: "Mobile", serial: "SIM-8991039481203", department: "Collection", assignee: "Arwin White", status: "Allocated", deployDate: "2024-05-03", condition: "Active", remarks: "Linked to DID 918408001106" },
+      { id: "ast-17", tag: "AST-MOB-301", model: "Samsung Galaxy A34 5G (Enterprise 128GB)", category: "Mobile", serial: "IMEI 864201920491823", department: "Lead", assignee: "Dwayne Johnson", status: "Allocated", deployDate: "2024-05-01", condition: "Good", remarks: "Equipped with Knox security" },
+      { id: "ast-18", tag: "AST-MOB-302", model: "Samsung Galaxy A14 5G (64GB Enterprise)", category: "Mobile", serial: "IMEI 861293049182740", department: "Collection", assignee: "Daniel Craig", status: "Allocated", deployDate: "2024-05-03", condition: "Good", remarks: "Recovery executive device" },
+      { id: "ast-19", tag: "AST-MOB-303", model: "OnePlus Nord CE 3 Lite 5G (128GB)", category: "Mobile", serial: "IMEI 869910283746192", department: "Lending", assignee: "Colin Firth", status: "Allocated", deployDate: "2024-05-02", condition: "Good", remarks: "Loan inspection device" },
+      { id: "ast-20", tag: "AST-SIM-304", model: "Airtel Corporate 5G Postpaid SIM (Unlimited Calling)", category: "Mobile", serial: "SIM-8991020491820", department: "Lead", assignee: "Dwayne Johnson", status: "Allocated", deployDate: "2024-05-01", condition: "Active", remarks: "Linked to DID 918408001101" },
+      { id: "ast-21", tag: "AST-SIM-305", model: "Jio Corporate Calling SIM (Pooled CUG)", category: "Mobile", serial: "SIM-8991039481203", department: "Collection", assignee: "Daniel Craig", status: "Allocated", deployDate: "2024-05-03", condition: "Active", remarks: "Linked to DID 918408001106" },
       { id: "ast-22", tag: "AST-MOB-306", model: "Samsung Galaxy A14 5G (Spare)", category: "Mobile", serial: "IMEI 860019283746102", department: "IT & Ops", assignee: "Unassigned (In Stock)", status: "Available", deployDate: "2024-06-10", condition: "Brand New (Boxed)", remarks: "Emergency standby phone" },
       { id: "ast-23", tag: "AST-MOB-307", model: "Redmi Note 12 5G (Screen Cracked)", category: "Mobile", serial: "IMEI 865510293847192", department: "IT & Ops", assignee: "Unassigned (Service)", status: "Maintenance", deployDate: "2023-12-05", condition: "Under Repair", remarks: "Glass cracked during site visit" },
 
-      { id: "ast-24", tag: "AST-MON-401", model: "Dell 24\" FHD IPS Dual Monitor Set (P2422H)", category: "Monitor", serial: "DL-MN-4910293", department: "Collection", assignee: "Arwin White", status: "Allocated", deployDate: "2024-05-03", condition: "Good", remarks: "Dual arm mount installed" },
+      { id: "ast-24", tag: "AST-MON-401", model: "Dell 24\" FHD IPS Dual Monitor Set (P2422H)", category: "Monitor", serial: "DL-MN-4910293", department: "Collection", assignee: "Daniel Craig", status: "Allocated", deployDate: "2024-05-03", condition: "Good", remarks: "Dual arm mount installed" },
       { id: "ast-25", tag: "AST-MON-402", model: "Dell 27\" 4K USB-C Hub Monitor (U2723QE)", category: "Monitor", serial: "DL-MN-8849102", department: "Lead", assignee: "Adam (Manager)", status: "Allocated", deployDate: "2024-05-01", condition: "Excellent", remarks: "90W power delivery dock" },
       { id: "ast-26", tag: "AST-MON-403", model: "LG 24\" Borderless IPS FHD Monitor (24MP400)", category: "Monitor", serial: "LG-MN-3301928", department: "Support", assignee: "Sunil Gavaskar", status: "Allocated", deployDate: "2024-05-08", condition: "Good", remarks: "Desk 14 workstation" },
       { id: "ast-27", tag: "AST-MON-404", model: "Samsung 24\" FHD Essential Monitor (S31C)", category: "Monitor", serial: "SM-MN-9910283", department: "IT & Ops", assignee: "Unassigned (In Stock)", status: "Available", deployDate: "2024-05-25", condition: "Brand New (Boxed)", remarks: "Buffer monitor" },
 
       { id: "ast-28", tag: "AST-SEC-501", model: "YubiKey 5 NFC Hardware 2FA Security Key", category: "Security", serial: "YK-55910293", department: "Lead", assignee: "Adam (Manager)", status: "Allocated", deployDate: "2024-05-01", condition: "Active", remarks: "Admin security token" },
-      { id: "ast-29", tag: "AST-SEC-502", model: "YubiKey 5C NFC FIPS Hardware Key", category: "Security", serial: "YK-55910294", department: "Lead", assignee: "Alinor High", status: "Allocated", deployDate: "2024-05-01", condition: "Active", remarks: "Lead supervisor token" }
+      { id: "ast-29", tag: "AST-SEC-502", model: "YubiKey 5C NFC FIPS Hardware Key", category: "Security", serial: "YK-55910294", department: "Lead", assignee: "Dwayne Johnson", status: "Allocated", deployDate: "2024-05-01", condition: "Active", remarks: "Lead supervisor token" }
     ];
 
     class CompanyAssetApp {
@@ -6226,7 +6301,7 @@
 
     function rowHtml(t) {
       // 1. Ticket info
-      const creationPillText = (t.creatorName || (t.creationType === 'manual' ? 'AKHIL SHAH' : 'SYSTEM')).toUpperCase();
+      const creationPillText = (t.creatorName || (t.creationType === 'manual' ? 'HUGH JACKMAN' : 'SYSTEM')).toUpperCase();
       const ticketIdFormatted = (t.id || 'TCK-000').replace('TCK-10', 'TCK-');
 
       // 2. Customer info
@@ -6826,7 +6901,7 @@
 
       let list = CUSTOMERS.filter(c => {
         const tix = TICKETS.filter(t => t.customer === c.name);
-        const closedAgent = c.closedBy || 'Riya Sen';
+        const closedAgent = c.closedBy || 'Natalie Portman';
         const dept = getAgentDepartment(closedAgent);
         const feedbackReceived = typeof c.starRating === 'number';
 
@@ -6877,7 +6952,7 @@
         sortArray(list, sort.field, sort.asc, (c, field) => {
           const tix = TICKETS.filter(t => t.customer === c.name);
           const latestTicket = tix.length ? tix[0] : { id: '', channel: '', department: '', assignee: '' };
-          const closedAgent = c.closedBy || 'Riya Sen';
+          const closedAgent = c.closedBy || 'Natalie Portman';
           const feedbackReceived = typeof c.starRating === 'number';
           const feedbackLinkShared = tix.some(t => t.thread.some(msg => msg.text && msg.text.includes('feedback.lenditt.com/rate')));
 
@@ -6928,7 +7003,7 @@
       ${list.map(c => {
         const tix = TICKETS.filter(t => t.customer === c.name);
         const latestTicket = tix.length ? tix[0] : { id: 'TCK-10231', channel: 'WhatsApp', department: 'Support', assignee: 'a1' };
-        const closedAgent = c.closedBy || 'Riya Sen';
+        const closedAgent = c.closedBy || 'Natalie Portman';
         const dept = getAgentDepartment(closedAgent);
         const assignedAgent = agentName(latestTicket.assignee || 'a1');
         const loanStage = c.loanStage || 'EMI active';
@@ -7088,7 +7163,7 @@
       if (compView) compView.style.display = 'none';
 
       document.querySelectorAll('.left-rail .rail-item').forEach(item => item.classList.remove('active'));
-      const chatRail = document.querySelector('.left-rail .rail-item[data-target="chat"]');
+      const chatRail = document.getElementById('railItemConversations');
       if (chatRail) chatRail.classList.add('active');
 
       document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
@@ -7138,13 +7213,13 @@
               dir: 'out',
               chan: 'Email',
               time: 'Shortly after',
-              text: `Dear ${custName},\n\nWe have received your insurance cancellation request for Loan #${loanId} (${insType}). Our Grievance & Compliance department has logged ticket ${id} and initiated the verification process with the insurance company.\n\nWe will update you within the standard turnaround time.\n\nWarm regards,\nHarvey Specter\nGrievance Officer\nChinmay Finlease Limited`
+              text: `Dear ${custName},\n\nWe have received your insurance cancellation request for Loan #${loanId} (${insType}). Our Grievance & Compliance department has logged ticket ${id} and initiated the verification process with the insurance company.\n\nWe will update you within the standard turnaround time.\n\nWarm regards,\nMorgan Freeman\nGrievance Officer\nChinmay Finlease Limited`
             }
           ],
           activity: [
             `Ticket ${id} initiated via Customer Support / Grievance`,
             `Linked to Loan #${loanId} (${insType})`,
-            `Assigned to Harvey Specter (Grievance Team)`
+            `Assigned to Morgan Freeman (Grievance Team)`
           ]
         };
         TICKETS.unshift(t);
@@ -11502,11 +11577,11 @@
 
       // Inbound Calls
       const inboundCallAgents = [
-        { name: 'Kiran Shah', total: 38, answered: 34, missed: 4, aht: '4m 12s' },
-        { name: 'Pushpa Singh', total: 32, answered: 28, missed: 4, aht: '3m 48s' },
-        { name: 'Mitesh Panchal', total: 28, answered: 24, missed: 4, aht: '3m 35s' },
-        { name: 'Sujoy Banerjee', total: 24, answered: 22, missed: 2, aht: '4m 05s' },
-        { name: 'Shreya Chhetri', total: 20, answered: 16, missed: 4, aht: '3m 22s' }
+        { name: 'Johnny Depp', total: 38, answered: 34, missed: 4, aht: '4m 12s' },
+        { name: 'Viola Davis', total: 32, answered: 28, missed: 4, aht: '3m 48s' },
+        { name: 'George Clooney', total: 28, answered: 24, missed: 4, aht: '3m 35s' },
+        { name: 'Andrew Garfield', total: 24, answered: 22, missed: 2, aht: '4m 05s' },
+        { name: 'Cate Blanchett', total: 20, answered: 16, missed: 4, aht: '3m 22s' }
       ];
 
       let totalInboundCalls = 0;
@@ -11932,10 +12007,10 @@
           headers = `<tr><th>Agent Name</th><th>Assigned Cases</th><th>Average FRT</th><th>CSAT Rating</th></tr>`;
 
           const frtData = [
-            { name: 'Asma Vohra', cases: 14, frt: 0.63, csat: 4.4 },
-            { name: 'Thor Odinson', cases: 11, frt: 0.62, csat: 4.5 },
-            { name: 'Loki Odinson', cases: 9, frt: 0.21, csat: 4.9 },
-            { name: 'jahnvi Darji', cases: 16, frt: 2.12, csat: 4.1 }
+            { name: 'Charlize Theron', cases: 14, frt: 0.63, csat: 4.4 },
+            { name: 'Chris Hemsworth', cases: 11, frt: 0.62, csat: 4.5 },
+            { name: 'Tom Hiddleston', cases: 9, frt: 0.21, csat: 4.9 },
+            { name: 'Florence Pugh', cases: 16, frt: 2.12, csat: 4.1 }
           ];
           rows = frtData.map(d => `
         <tr>
@@ -12050,9 +12125,9 @@
           headers = `<tr><th>Ticket ID</th><th>Customer</th><th>Channel</th><th>NPS Rating</th><th>NPS Classification</th></tr>`;
 
           const emailFeedbacks = [
-            { id: 'TCK-10219', customer: 'Sunita Rao', channel: 'Email', rating: 2, class: 'Detractor (0-6)' },
+            { id: 'TCK-10219', customer: 'Deepika Padukone', channel: 'Email', rating: 2, class: 'Detractor (0-6)' },
             { id: 'TCK-10225', customer: 'Vikram Singh', channel: 'Email', rating: 8, class: 'Passive (7-8)' },
-            { id: 'TCK-10232', customer: 'Neha Gupta', channel: 'Email', rating: 9, class: 'Promoter (9-10)' }
+            { id: 'TCK-10232', customer: 'Rani Mukerji', channel: 'Email', rating: 9, class: 'Promoter (9-10)' }
           ];
           rows = emailFeedbacks.map(f => `
         <tr>
@@ -12213,9 +12288,9 @@
     const LMS_LOANS = [
       {
         loanId: '884101',
-        customerName: 'Rohan Verma',
+        customerName: 'Salman Khan',
         phone: '+91 98201 44512',
-        email: 'rohan.verma@gmail.com',
+        email: 'salman.khan@gmail.com',
         loanAmount: 150000,
         disbursalDate: '2026-09-12',
         policies: [
@@ -12226,21 +12301,21 @@
       },
       {
         loanId: '102312',
-        customerName: 'Amul Roy',
+        customerName: 'Aamir Khan',
         phone: '+1 416 555 0101',
-        email: 'amul.roy@gmail.com',
+        email: 'aamir.khan@gmail.com',
         loanAmount: 180000,
         disbursalDate: '2026-09-15',
         policies: [
-          { key: 'care', company: 'Care', type: 'Health & Emi Insurance(Care)', policyNumber: 'CARE-HL-10231-12', premium: 3600, eligible: true },
-          { key: 'acko', company: 'Acko', type: 'Loss of job Insurance(Acko)', policyNumber: 'ACK-LP-10231-11', premium: 5400, eligible: true }
+          { key: 'care', company: 'Care', type: 'Health & Emi Insurance(Care)', policyNumber: 'CARE-HL-10231-12', premium: 3600, eligible: true, policyStatus: 'Active' },
+          { key: 'acko', company: 'Acko', type: 'Loss of job Insurance(Acko)', policyNumber: 'ACK-LP-10231-11', premium: 5400, eligible: false, policyStatus: 'Cancelled', cancelReason: 'Already cancelled in LMS on 19-11-2026' }
         ]
       },
       {
         loanId: '992301',
-        customerName: 'Sunita Patil',
+        customerName: 'Kajol Devgn',
         phone: '+91 98334 11209',
-        email: 'sunita.patil@yahoo.com',
+        email: 'kajol.devgn@yahoo.com',
         loanAmount: 220000,
         disbursalDate: '2026-09-14',
         policies: [
@@ -12250,7 +12325,7 @@
       },
       {
         loanId: '771209',
-        customerName: 'Amit Deshmukh',
+        customerName: 'Vicky Kaushal',
         phone: '+91 97655 88321',
         email: 'amit.d@outlook.com',
         loanAmount: 80000,
@@ -12261,19 +12336,19 @@
       },
       {
         loanId: '663412',
-        customerName: 'Kavita Iyer',
+        customerName: 'Katrina Kaif',
         phone: '+91 98112 33490',
         email: 'kavita.i@gmail.com',
         loanAmount: 310000,
         disbursalDate: '2026-09-08',
         policies: [
-          { key: 'care', company: 'Care', type: 'Health & Emi Insurance(Care)', policyNumber: 'CARE-HL-6634-12', premium: 3600, eligible: true },
-          { key: 'acko', company: 'Acko', type: 'Loss of job Insurance(Acko)', policyNumber: 'ACK-LP-6634-11', premium: 5400, eligible: true }
+          { key: 'care', company: 'Care', type: 'Health & Emi Insurance(Care)', policyNumber: 'CARE-HL-6634-12', premium: 3600, eligible: true, policyStatus: 'Active' },
+          { key: 'acko', company: 'Acko', type: 'Loss of job Insurance(Acko)', policyNumber: 'ACK-LP-6634-11', premium: 5400, eligible: false, policyStatus: 'Cancelled', cancelReason: 'Already cancelled earlier (Refund Settled)' }
         ]
       },
       {
         loanId: '552104',
-        customerName: 'Deepak Joshi',
+        customerName: 'Ayushmann Khurrana',
         phone: '+91 99200 77123',
         email: 'deepak.joshi@gmail.com',
         loanAmount: 95000,
@@ -12295,9 +12370,9 @@
       },
       {
         loanId: '330902',
-        customerName: 'Manish Malhotra',
+        customerName: 'Sanjay Dutt',
         phone: '+91 98210 99401',
-        email: 'manish.m@gmail.com',
+        email: 'sanjay.dutt@gmail.com',
         loanAmount: 250000,
         disbursalDate: '2026-09-05',
         policies: [
@@ -12306,9 +12381,9 @@
       },
       {
         loanId: '229007',
-        customerName: 'Sneha Kulkarni',
+        customerName: 'Alia Bhatt',
         phone: '+91 98700 12345',
-        email: 'sneha.k@gmail.com',
+        email: 'alia.b@gmail.com',
         loanAmount: 120000,
         disbursalDate: '2026-09-19',
         policies: [
@@ -12318,9 +12393,9 @@
       },
       {
         loanId: '114408',
-        customerName: 'Aditya Verma',
+        customerName: 'Ranveer Singh',
         phone: '+91 98190 33412',
-        email: 'aditya.verma@gmail.com',
+        email: 'ranveer.singh@gmail.com',
         loanAmount: 140000,
         disbursalDate: '2026-09-22',
         policies: [
@@ -12329,9 +12404,9 @@
       },
       {
         loanId: '993309',
-        customerName: 'Vikram Sethi',
+        customerName: 'Sidharth Malhotra',
         phone: '+91 98200 44881',
-        email: 'vikram.sethi@gmail.com',
+        email: 'sidharth.m@gmail.com',
         loanAmount: 210000,
         disbursalDate: '2026-09-15',
         policies: [
@@ -12352,9 +12427,9 @@
       },
       {
         loanId: '554411',
-        customerName: 'Sunita Rao',
+        customerName: 'Deepika Padukone',
         phone: '+91 98330 99882',
-        email: 'sunita.rao@gmail.com',
+        email: 'deepika.p@gmail.com',
         loanAmount: 175000,
         disbursalDate: '2026-09-20',
         policies: [
@@ -12363,9 +12438,9 @@
       },
       {
         loanId: '667712',
-        customerName: 'Karan Singhania',
+        customerName: 'Kartik Aaryan',
         phone: '+91 98111 55678',
-        email: 'karan.singhania@gmail.com',
+        email: 'kartik.aaryan@gmail.com',
         loanAmount: 190000,
         disbursalDate: '2026-09-17',
         policies: [
@@ -12397,13 +12472,39 @@
       },
       {
         loanId: '883315',
-        customerName: 'Manish Gupta',
+        customerName: 'Varun Dhawan',
         phone: '+91 97690 11456',
-        email: 'manish.gupta@gmail.com',
+        email: 'varun.dhawan@gmail.com',
         loanAmount: 200000,
         disbursalDate: '2026-09-15',
         policies: [
           { key: 'acko', company: 'Acko', type: 'Loss of job Insurance(Acko)', policyNumber: 'ACK-LP-8833-15', premium: 4200, eligible: true }
+        ]
+      },
+      {
+        loanId: '992341',
+        customerName: 'Alia Bhatt',
+        phone: '+91 98700 12345',
+        email: 'alia.b@gmail.com',
+        loanAmount: 195000,
+        disbursalDate: '2026-09-18',
+        policies: [
+          { key: 'care', company: 'Care', type: 'Health & Emi Insurance(Care)', policyNumber: 'CARE-HL-9923-41', premium: 2900, eligible: true },
+          { key: 'acko', company: 'Acko', type: 'Loss of job Insurance(Acko)', policyNumber: 'ACK-LP-9923-41', premium: 3500, eligible: true },
+          { key: 'opd', company: 'Wellness', type: 'OPD & Wellness', policyNumber: 'OPD-WEL-9923-41', premium: 1200, eligible: true }
+        ]
+      },
+      {
+        loanId: '2372573',
+        customerName: 'Salman Khan',
+        phone: '+91 98201 44512',
+        email: 'salman.khan@gmail.com',
+        loanAmount: 240000,
+        disbursalDate: '2026-09-20',
+        policies: [
+          { key: 'care', company: 'Care', type: 'Health & Emi Insurance(Care)', policyNumber: 'CARE-HL-2372-01', premium: 2800, eligible: true },
+          { key: 'acko', company: 'Acko', type: 'Loss of job Insurance(Acko)', policyNumber: 'ACK-LP-8841-01', premium: 3500, eligible: true },
+          { key: 'opd', company: 'Wellness', type: 'OPD & Wellness', policyNumber: 'OPD-WEL-2372-02', premium: 1500, eligible: true }
         ]
       }
     ];
@@ -12414,17 +12515,17 @@
         id: 'INS-REQ-1009',
         loanId: '114408',
         ticketId: 'TCK-10228',
-        customerName: 'Aditya Verma',
+        customerName: 'Ranveer Singh',
         customerPhone: '9819033412',
-        customerEmail: 'aditya.verma@gmail.com',
+        customerEmail: 'ranveer.singh@gmail.com',
         company: 'Acko',
         type: 'Loan Protector',
         policyNumber: 'ACK-LP-1144-08',
         amount: 3500,
-        raisedBy: 'Harvey Specter (Grievance)',
-        verifiedBy: 'Satvinder Sir',
-        approvedBy: 'Satvinder Sir',
-        refundedBy: 'Anjali Divecha',
+        raisedBy: 'Morgan Freeman (Grievance)',
+        verifiedBy: 'Robert Downey Jr.',
+        approvedBy: 'Robert Downey Jr.',
+        refundedBy: 'Scarlett Johansson',
         status: 'Refunded',
         customerRequestDate: '24 Sep 2026, 09:40 AM',
         requestDate: '2026-09-24 10:00',
@@ -12440,8 +12541,8 @@
         ifscCode: 'ICIC0006677',
         accountNumber: '109283746501',
         activityLog: [
-          { time: '2026-09-24 09:40', actor: 'Harvey Specter (Grievance)', action: 'Request created', desc: 'Care health policy cancellation raised.' },
-          { time: '2026-09-24 14:00', actor: 'Satvinder Sir (Management)', action: 'Management Approved', desc: 'Approved' },
+          { time: '2026-09-24 09:40', actor: 'Morgan Freeman (Grievance)', action: 'Request created', desc: 'Care health policy cancellation raised.' },
+          { time: '2026-09-24 14:00', actor: 'Robert Downey Jr. (Management)', action: 'Management Approved', desc: 'Approved' },
           { time: '2026-09-25 11:30', actor: 'Priya (Grievance)', action: 'Refund Confirmation Dispatched', desc: 'Customer refund confirmation notice dispatched to aditya.verma@gmail.com.' },
           { time: '2026-09-25 11:35', actor: 'System', action: 'Confirmation Mail Send', desc: 'Mail sent by system' }
         ]
@@ -12450,17 +12551,17 @@
         id: 'INS-REQ-1019',
         loanId: '554411',
         ticketId: 'TCK-10229',
-        customerName: 'Sunita Rao',
+        customerName: 'Deepika Padukone',
         customerPhone: '9820044512',
-        customerEmail: 'sunita.rao@gmail.com',
+        customerEmail: 'deepika.p@gmail.com',
         company: 'Care',
         type: 'Health & Emi Insurance',
         policyNumber: 'ACK-LP-1144-08',
         amount: 3500,
-        raisedBy: 'Harvey Specter (Grievance)',
-        verifiedBy: 'Satvinder Sir',
-        approvedBy: 'Satvinder Sir',
-        refundedBy: 'Anjali Divecha',
+        raisedBy: 'Morgan Freeman (Grievance)',
+        verifiedBy: 'Robert Downey Jr.',
+        approvedBy: 'Robert Downey Jr.',
+        refundedBy: 'Scarlett Johansson',
         status: 'Refunded',
         customerRequestDate: '23 Sep 2026, 10:15 AM',
         requestDate: '2026-09-23 10:30',
@@ -12477,7 +12578,7 @@
         accountNumber: '50100492837482',
         activityLog: [
           { time: '2026-09-23 10:15', actor: 'Priya (Grievance)', action: 'Request created', desc: 'Care health policy cancellation raised.' },
-          { time: '2026-09-23 15:00', actor: 'Satvinder Sir (Management)', action: 'Management Approved', desc: 'Approved' },
+          { time: '2026-09-23 15:00', actor: 'Robert Downey Jr. (Management)', action: 'Management Approved', desc: 'Approved' },
           { time: '2026-09-24 12:15', actor: 'Priya (Grievance)', action: 'Refund Confirmation Dispatched', desc: 'Customer refund confirmation notice dispatched to sunita.rao@gmail.com.' },
           { time: '2026-09-24 12:20', actor: 'System', action: 'Confirmation Mail Send', desc: 'Mail sent by system' }
         ]
@@ -12493,10 +12594,10 @@
         type: 'Health & Emi Insurance',
         policyNumber: 'ACK-LP-1144-08',
         amount: 3500,
-        raisedBy: 'Harvey Specter (Grievance)',
-        verifiedBy: 'Satvinder Sir',
-        approvedBy: 'Satvinder Sir',
-        refundedBy: 'Anjali Divecha',
+        raisedBy: 'Morgan Freeman (Grievance)',
+        verifiedBy: 'Robert Downey Jr.',
+        approvedBy: 'Robert Downey Jr.',
+        refundedBy: 'Scarlett Johansson',
         status: 'Refunded',
         customerRequestDate: '22 Sep 2026, 11:20 AM',
         requestDate: '2026-09-22 11:45',
@@ -12513,7 +12614,7 @@
         accountNumber: '91802004829103',
         activityLog: [
           { time: '2026-09-22 11:20', actor: 'Priya (Grievance)', action: 'Request created', desc: 'Care health policy cancellation raised.' },
-          { time: '2026-09-22 16:30', actor: 'Satvinder Sir (Management)', action: 'Management Approved', desc: 'Approved' },
+          { time: '2026-09-22 16:30', actor: 'Robert Downey Jr. (Management)', action: 'Management Approved', desc: 'Approved' },
           { time: '2026-09-23 14:00', actor: 'Priya (Grievance)', action: 'Refund Confirmation Dispatched', desc: 'Customer refund confirmation notice dispatched to rajesh.khanna@gmail.com.' },
           { time: '2026-09-23 14:05', actor: 'System', action: 'Confirmation Mail Send', desc: 'Mail sent by system' }
         ]
@@ -12522,17 +12623,17 @@
         id: 'INS-REQ-1008',
         loanId: '992341',
         ticketId: 'TCK-10231',
-        customerName: 'Sneha Kulkarni',
+        customerName: 'Alia Bhatt',
         customerPhone: '9870012345',
-        customerEmail: 'sneha.k@gmail.com',
+        customerEmail: 'alia.b@gmail.com',
         company: 'Acko',
         type: 'Loss of job Insurance',
         policyNumber: 'ACK-LP-1144-08',
         amount: 3500,
-        raisedBy: 'Harvey Specter (Grievance)',
-        verifiedBy: 'Satvinder Sir',
-        approvedBy: 'Satvinder Sir',
-        refundedBy: 'Anjali Divecha',
+        raisedBy: 'Morgan Freeman (Grievance)',
+        verifiedBy: 'Robert Downey Jr.',
+        approvedBy: 'Robert Downey Jr.',
+        refundedBy: 'Scarlett Johansson',
         status: 'Refunded',
         customerRequestDate: '21 Sep 2026, 09:30 AM',
         requestDate: '2026-09-21 10:00',
@@ -12549,7 +12650,7 @@
         accountNumber: '40928174920',
         activityLog: [
           { time: '2026-09-21 09:30', actor: 'Priya (Grievance)', action: 'Request created', desc: 'Acko loan protector cancellation raised.' },
-          { time: '2026-09-21 15:10', actor: 'Satvinder Sir (Management)', action: 'Management Approved', desc: 'Approved' },
+          { time: '2026-09-21 15:10', actor: 'Robert Downey Jr. (Management)', action: 'Management Approved', desc: 'Approved' },
           { time: '2026-09-22 11:30', actor: 'Priya (Grievance)', action: 'Refund Confirmation Dispatched', desc: 'Customer refund confirmation notice dispatched to sneha.k@gmail.com.' },
           { time: '2026-09-22 11:35', actor: 'System', action: 'Confirmation Mail Send', desc: 'Mail sent by system' }
         ]
@@ -12558,17 +12659,17 @@
         id: 'INS-REQ-1020',
         loanId: '883315',
         ticketId: 'TCK-10232',
-        customerName: 'Manish Gupta',
+        customerName: 'Varun Dhawan',
         customerPhone: '9811988231',
-        customerEmail: 'manish.g@gmail.com',
+        customerEmail: 'varun.d@gmail.com',
         company: 'Acko',
         type: 'Loss of job Insurance',
         policyNumber: 'ACK-LP-1144-08',
         amount: 3500,
-        raisedBy: 'Harvey Specter (Grievance)',
-        verifiedBy: 'Satvinder Sir',
-        approvedBy: 'Satvinder Sir',
-        refundedBy: 'Anjali Divecha',
+        raisedBy: 'Morgan Freeman (Grievance)',
+        verifiedBy: 'Robert Downey Jr.',
+        approvedBy: 'Robert Downey Jr.',
+        refundedBy: 'Scarlett Johansson',
         status: 'Refunded',
         customerRequestDate: '20 Sep 2026, 11:00 AM',
         requestDate: '2026-09-20 11:30',
@@ -12585,7 +12686,7 @@
         accountNumber: '7482910482',
         activityLog: [
           { time: '2026-09-20 11:00', actor: 'Priya (Grievance)', action: 'Request created', desc: 'Care health policy cancellation raised.' },
-          { time: '2026-09-20 16:00', actor: 'Satvinder Sir (Management)', action: 'Management Approved', desc: 'Approved' },
+          { time: '2026-09-20 16:00', actor: 'Robert Downey Jr. (Management)', action: 'Management Approved', desc: 'Approved' },
           { time: '2026-09-21 13:45', actor: 'Priya (Grievance)', action: 'Refund Confirmation Dispatched', desc: 'Customer refund confirmation notice dispatched to manish.g@gmail.com.' },
           { time: '2026-09-21 13:50', actor: 'System', action: 'Confirmation Mail Send', desc: 'Mail sent by system' }
         ]
@@ -12594,17 +12695,17 @@
         id: 'INS-REQ-1001',
         loanId: '2372573',
         ticketId: 'TCK-10221',
-        customerName: 'Rohan Verma',
+        customerName: 'Salman Khan',
         customerPhone: '9820144512',
-        customerEmail: 'rohan.verma@gmail.com',
+        customerEmail: 'salman.khan@gmail.com',
         company: 'Acko',
         type: 'Loan Protector',
         policyNumber: 'ACK-LP-8841-01',
         amount: 3500,
         raisedBy: 'Priya (Grievance)',
-        verifiedBy: 'Satvinder Sir',
-        approvedBy: 'Satvinder Sir',
-        refundedBy: 'Anjali Divecha',
+        verifiedBy: 'Robert Downey Jr.',
+        approvedBy: 'Robert Downey Jr.',
+        refundedBy: 'Scarlett Johansson',
         status: 'Refunded',
         customerRequestDate: '18 Sep 2026, 10:15 AM',
         requestDate: '2026-09-18 10:30',
@@ -12621,7 +12722,7 @@
         accountNumber: '50100492837482',
         activityLog: [
           { time: '2026-09-18 10:15', actor: 'Priya (Grievance)', action: 'Request created', desc: 'Care health policy cancellation raised.' },
-          { time: '2026-09-19 11:20', actor: 'Satvinder Sir (Management)', action: 'Management Approved', desc: 'Approved' },
+          { time: '2026-09-19 11:20', actor: 'Robert Downey Jr. (Management)', action: 'Management Approved', desc: 'Approved' },
           { time: '2026-09-20 14:15', actor: 'Priya (Grievance)', action: 'Refund Confirmation Dispatched', desc: 'Customer refund confirmation notice dispatched to rohan.verma@gmail.com.' },
           { time: '2026-09-20 14:20', actor: 'System', action: 'Confirmation Mail Send', desc: 'Mail sent by system' }
         ]
@@ -12639,9 +12740,9 @@
         type: 'Health & Emi Insurance',
         policyNumber: 'CARE-HL-3388-13',
         amount: 3600,
-        raisedBy: 'Harvey Specter (Grievance)',
-        verifiedBy: 'Satvinder Sir',
-        approvedBy: 'Satvinder Sir',
+        raisedBy: 'Morgan Freeman (Grievance)',
+        verifiedBy: 'Robert Downey Jr.',
+        approvedBy: 'Robert Downey Jr.',
         refundedBy: '—',
         status: 'Pending Refund',
         customerRequestDate: '22 Sep 2026, 16:00',
@@ -12658,24 +12759,24 @@
         ifscCode: 'HDFC0003388',
         accountNumber: '50100492837482',
         activityLog: [
-          { time: '2026-09-22 16:30', actor: 'Harvey Specter (Grievance)', action: 'Request created', desc: 'Care health and OPD cancellation submitted.' },
-          { time: '2026-09-23 14:15', actor: 'Satvinder Sir (Management)', action: 'Management Approved', desc: 'Approved.' }
+          { time: '2026-09-22 16:30', actor: 'Morgan Freeman (Grievance)', action: 'Request created', desc: 'Care health and OPD cancellation submitted.' },
+          { time: '2026-09-23 14:15', actor: 'Robert Downey Jr. (Management)', action: 'Management Approved', desc: 'Approved.' }
         ]
       },
       {
         id: 'INS-REQ-1013',
         loanId: '667712',
         ticketId: 'TCK-10232',
-        customerName: 'Karan Singhania',
+        customerName: 'Kartik Aaryan',
         customerPhone: '9811155678',
-        customerEmail: 'karan.singhania@gmail.com',
+        customerEmail: 'kartik.aaryan@gmail.com',
         company: 'Acko',
         type: 'Loan Protector',
         policyNumber: 'ACK-LP-6677-12',
         amount: 4200,
         raisedBy: 'Priya (Grievance)',
-        verifiedBy: 'Satvinder Sir',
-        approvedBy: 'Satvinder Sir',
+        verifiedBy: 'Robert Downey Jr.',
+        approvedBy: 'Robert Downey Jr.',
         refundedBy: '—',
         status: 'Pending Refund',
         customerRequestDate: '22 Sep 2026, 14:45',
@@ -12683,7 +12784,7 @@
         approvedDate: '2026-09-23 11:00',
         refundDate: '—',
         paymentRef: '—',
-        remarks: 'Approved by Satvinder Sir. Queued for Accounts bank settlement.',
+        remarks: 'Approved by Robert Downey Jr.. Queued for Accounts bank settlement.',
         managerRemarks: 'Approved for full refund (within Free-Look period)',
         accountsRemarks: 'Bank IFSC & A/c verified with ICICI Bank. Ready for UTR disbursement.',
         proofDoc: 'acko_endorsement_6677.pdf',
@@ -12693,14 +12794,14 @@
         accountNumber: '109283746501',
         activityLog: [
           { time: '2026-09-22 15:00', actor: 'Priya (Grievance)', action: 'Request created', desc: 'Acko loan protector cancellation submitted.' },
-          { time: '2026-09-23 11:00', actor: 'Satvinder Sir (Management)', action: 'Management Approved', desc: 'Approved for full refund.' }
+          { time: '2026-09-23 11:00', actor: 'Robert Downey Jr. (Management)', action: 'Management Approved', desc: 'Approved for full refund.' }
         ]
       },
       {
         id: 'INS-REQ-1003',
         loanId: '771288',
         ticketId: 'TCK-10223',
-        customerName: 'Amit Deshmukh',
+        customerName: 'Vicky Kaushal',
         customerPhone: '9765588321',
         customerEmail: 'amit.d@outlook.com',
         company: 'Acko',
@@ -12708,8 +12809,8 @@
         policyNumber: 'ACK-LP-7712-09',
         amount: 2100,
         raisedBy: 'Priya (Grievance)',
-        verifiedBy: 'Satvinder Sir',
-        approvedBy: 'Satvinder Sir',
+        verifiedBy: 'Robert Downey Jr.',
+        approvedBy: 'Robert Downey Jr.',
         refundedBy: '—',
         status: 'Pending Refund',
         customerRequestDate: '21 Sep 2026, 13:40',
@@ -12717,7 +12818,7 @@
         approvedDate: '2026-09-22 09:30',
         refundDate: '—',
         paymentRef: '—',
-        remarks: 'Approved by Satvinder Sir. Pending Accounts refund processing.',
+        remarks: 'Approved by Robert Downey Jr.. Pending Accounts refund processing.',
         managerRemarks: 'Approved for full refund (within Free-Look period)',
         accountsRemarks: 'Queued for Accounts IMPS transfer.',
         proofDoc: 'acko_endorsement_7712.pdf',
@@ -12727,23 +12828,23 @@
         accountNumber: '5010083920194',
         activityLog: [
           { time: '2026-09-21 14:00', actor: 'Priya (Grievance)', action: 'Request created', desc: 'Submitted for management review.' },
-          { time: '2026-09-22 09:30', actor: 'Satvinder Sir (Management)', action: 'Management Approved', desc: 'Approved. Forwarded to Accounts for payment refund.' }
+          { time: '2026-09-22 09:30', actor: 'Robert Downey Jr. (Management)', action: 'Management Approved', desc: 'Approved. Forwarded to Accounts for payment refund.' }
         ]
       },
       {
         id: 'INS-REQ-1016',
         loanId: '552140',
         ticketId: 'TCK-10224',
-        customerName: 'Deepak Joshi',
+        customerName: 'Ayushmann Khurrana',
         customerPhone: '9920077123',
         customerEmail: 'deepak.joshi@gmail.com',
         company: 'Care',
         type: 'Health & Emi Insurance',
         policyNumber: 'CARE-HL-5521-04',
         amount: 1950,
-        raisedBy: 'Harvey Specter (Grievance)',
-        verifiedBy: 'Satvinder Sir',
-        approvedBy: 'Satvinder Sir',
+        raisedBy: 'Morgan Freeman (Grievance)',
+        verifiedBy: 'Robert Downey Jr.',
+        approvedBy: 'Robert Downey Jr.',
         refundedBy: '—',
         status: 'Pending Refund',
         customerRequestDate: '21 Sep 2026, 11:30',
@@ -12760,8 +12861,8 @@
         ifscCode: 'KKBK0005521',
         accountNumber: '7482910482',
         activityLog: [
-          { time: '2026-09-21 12:00', actor: 'Harvey Specter (Grievance)', action: 'Request created', desc: 'Care health cancellation request submitted.' },
-          { time: '2026-09-21 15:45', actor: 'Satvinder Sir (Management)', action: 'Management Approved', desc: 'Approved for payout processing.' }
+          { time: '2026-09-21 12:00', actor: 'Morgan Freeman (Grievance)', action: 'Request created', desc: 'Care health cancellation request submitted.' },
+          { time: '2026-09-21 15:45', actor: 'Robert Downey Jr. (Management)', action: 'Management Approved', desc: 'Approved for payout processing.' }
         ]
       },
 
@@ -12770,7 +12871,7 @@
         id: 'INS-REQ-1004',
         loanId: '663419',
         ticketId: 'TCK-2026-9841',
-        customerName: 'Kavita Iyer',
+        customerName: 'Katrina Kaif',
         customerPhone: '9811233490',
         customerEmail: 'kavita.i@gmail.com',
         company: 'Acko',
@@ -12778,7 +12879,7 @@
         policyNumber: 'ACK-LP-6634-11',
         amount: 5400,
         raisedBy: 'Arwin (Grievance)',
-        verifiedBy: 'Satvinder Sir',
+        verifiedBy: 'Robert Downey Jr.',
         approvedBy: '—',
         refundedBy: '—',
         status: 'Declined',
@@ -12797,7 +12898,7 @@
         accountNumber: '50100492837482',
         activityLog: [
           { time: '2026-09-20 16:30', actor: 'Arwin (Grievance)', action: 'Request created', desc: 'Request submitted with customer letter.' },
-          { time: '2026-09-21 10:15', actor: 'Satvinder Sir (Management)', action: 'Management Declined', desc: 'Free-Look period elapsed. Declined.' }
+          { time: '2026-09-21 10:15', actor: 'Robert Downey Jr. (Management)', action: 'Management Declined', desc: 'Free-Look period elapsed. Declined.' }
         ]
       },
       {
@@ -12811,8 +12912,8 @@
         type: 'Health & Emi Insurance',
         policyNumber: 'CARE-HL-8821-90',
         amount: 2400,
-        raisedBy: 'Harvey Specter (Grievance)',
-        verifiedBy: 'Satvinder Sir',
+        raisedBy: 'Morgan Freeman (Grievance)',
+        verifiedBy: 'Robert Downey Jr.',
         approvedBy: '—',
         refundedBy: '—',
         status: 'Declined',
@@ -12830,8 +12931,8 @@
         ifscCode: 'UTIB0007822',
         accountNumber: '91802004829103',
         activityLog: [
-          { time: '2026-09-19 11:30', actor: 'Harvey Specter (Grievance)', action: 'Request created', desc: 'Submitted for approval.' },
-          { time: '2026-09-20 09:40', actor: 'Satvinder Sir (Management)', action: 'Management Declined', desc: 'Declined due to document mismatch.' }
+          { time: '2026-09-19 11:30', actor: 'Morgan Freeman (Grievance)', action: 'Request created', desc: 'Submitted for approval.' },
+          { time: '2026-09-20 09:40', actor: 'Robert Downey Jr. (Management)', action: 'Management Declined', desc: 'Declined due to document mismatch.' }
         ]
       },
 
@@ -12840,9 +12941,9 @@
         id: 'INS-REQ-1002',
         loanId: '992342',
         ticketId: 'TCK-10222',
-        customerName: 'Sunita Patil',
+        customerName: 'Kajol Devgn',
         customerPhone: '9833411209',
-        customerEmail: 'sunita.patil@yahoo.com',
+        customerEmail: 'kajol.devgn@yahoo.com',
         company: 'Care',
         type: 'Health & Emi Insurance',
         policyNumber: 'CARE-HL-9923-01',
@@ -12913,7 +13014,7 @@
         type: 'Health & Emi Insurance',
         policyNumber: 'CARE-HL-2290-07',
         amount: 3600,
-        raisedBy: 'Harvey Specter (Grievance)',
+        raisedBy: 'Morgan Freeman (Grievance)',
         verifiedBy: '—',
         approvedBy: '—',
         refundedBy: '—',
@@ -12932,7 +13033,7 @@
         ifscCode: 'ICIC0002290',
         accountNumber: '002301594832',
         activityLog: [
-          { time: '2026-09-23 09:30', actor: 'Harvey Specter (Grievance)', action: 'Request created', desc: 'Submitted for Management approval.' }
+          { time: '2026-09-23 09:30', actor: 'Morgan Freeman (Grievance)', action: 'Request created', desc: 'Submitted for Management approval.' }
         ]
       },
       {
@@ -12979,7 +13080,7 @@
         type: 'Health & Emi Insurance',
         policyNumber: 'CARE-HL-4418-05',
         amount: 2400,
-        raisedBy: 'Harvey Specter (Grievance)',
+        raisedBy: 'Morgan Freeman (Grievance)',
         verifiedBy: '—',
         approvedBy: '—',
         refundedBy: '—',
@@ -12998,16 +13099,16 @@
         ifscCode: 'UTIB0007822',
         accountNumber: '91802004829103',
         activityLog: [
-          { time: '2026-09-24 09:45', actor: 'Harvey Specter (Grievance)', action: 'Request created', desc: 'Submitted for approval.' }
+          { time: '2026-09-24 09:45', actor: 'Morgan Freeman (Grievance)', action: 'Request created', desc: 'Submitted for approval.' }
         ]
       },
       {
         id: 'INS-REQ-1018',
         loanId: '108492',
         ticketId: 'TCK-10244',
-        customerName: 'Manish Malhotra',
+        customerName: 'Sanjay Dutt',
         customerPhone: '9821099401',
-        customerEmail: 'manish.m@gmail.com',
+        customerEmail: 'sanjay.dutt@gmail.com',
         company: 'Acko',
         type: 'Loan Protector',
         policyNumber: 'ACK-LP-3309-02',
@@ -13038,9 +13139,9 @@
         id: 'INS-REQ-1025',
         loanId: '782194',
         ticketId: 'TCK-10245',
-        customerName: 'Vikram Malhotra',
+        customerName: 'Ranbir Kapoor',
         customerPhone: '9820199482',
-        customerEmail: 'vikram.m@gmail.com',
+        customerEmail: 'ranbir.k@gmail.com',
         company: 'Acko, Care',
         type: 'Health & EMI, Loan Protector',
         policyNumber: 'CARE-HL-7821-01, ACK-LP-7821-02',
@@ -13098,7 +13199,7 @@
         type: 'Health & EMI, OPD & Wellness',
         policyNumber: 'CARE-HL-6543-01, OPD-WEL-6543-02',
         amount: 5900,
-        raisedBy: 'Harvey Specter (Grievance)',
+        raisedBy: 'Morgan Freeman (Grievance)',
         verifiedBy: '—',
         approvedBy: '—',
         refundedBy: '—',
@@ -13137,7 +13238,7 @@
           }
         ],
         activityLog: [
-          { time: '2026-09-24 10:20', actor: 'Harvey Specter (Grievance)', action: 'Request created', desc: 'Care and OPD multi-policy refund request submitted.' }
+          { time: '2026-09-24 10:20', actor: 'Morgan Freeman (Grievance)', action: 'Request created', desc: 'Care and OPD multi-policy refund request submitted.' }
         ]
       },
       {
@@ -13197,9 +13298,9 @@
         id: 'INS-REQ-1028',
         loanId: '567890',
         ticketId: 'TCK-10248',
-        customerName: 'Neha Singhal',
+        customerName: 'Anushka Sharma',
         customerPhone: '9833214567',
-        customerEmail: 'neha.singhal@yahoo.com',
+        customerEmail: 'anushka.sharma@yahoo.com',
         company: 'Acko, Care, OPD',
         type: 'Health & EMI, Loan Protector, OPD & Wellness',
         policyNumber: 'CARE-HL-5678-01, ACK-LP-5678-02, OPD-WEL-5678-03',
@@ -13725,19 +13826,194 @@
       }
     }
 
+    function updateInsRowStatusBadge(key, state, extraTitle) {
+      const el = document.getElementById('insRowStatus_' + key);
+      if (!el) return;
+      if (state === 'included') {
+        el.textContent = 'Active · Included in request';
+        el.style.color = '#15803D';
+        el.removeAttribute('title');
+      } else if (state === 'excluded') {
+        el.textContent = 'Active · Excluded (Unchecked)';
+        el.style.color = '#64748B';
+        el.removeAttribute('title');
+      } else if (state === 'already-canceled') {
+        el.textContent = '⚠ Flagged: Already Canceled';
+        el.style.color = '#DC2626';
+        el.title = extraTitle || 'This policy is already canceled or settled';
+      } else if (state === 'not-enrolled') {
+        el.textContent = 'Not enrolled on loan';
+        el.style.color = '#94A3B8';
+        el.removeAttribute('title');
+      } else {
+        el.textContent = '';
+        el.removeAttribute('title');
+      }
+    }
+
+    function clearInsuranceModalAutofilledFields() {
+      const nameInput = document.getElementById('insFormCustomerName');
+      if (nameInput) nameInput.value = '';
+      const phoneInput = document.getElementById('insFormCustomerPhone');
+      if (phoneInput) phoneInput.value = '';
+      const dateInput = document.getElementById('insFormCustomerRequestDate');
+      if (dateInput) dateInput.value = '';
+      const infoBar = document.getElementById('insLoanFetchInfoBar');
+      if (infoBar) infoBar.style.display = 'none';
+      ['care', 'acko', 'opd'].forEach(k => {
+        const row = document.getElementById('insGridRow_' + k);
+        const checkEl = document.getElementById('insCheck_' + k);
+        const policyEl = document.getElementById('insPolicy_' + k);
+        const premiumEl = document.getElementById('insPremium_' + k);
+        const refundEl = document.getElementById('insRefund_' + k);
+        const remarksEl = document.getElementById('insRemarks_' + k);
+        if (row) {
+          row.dataset.enrolled = 'false';
+          row.dataset.alreadyCanceled = 'false';
+          row.dataset.cancelReason = '';
+          row.dataset.premium = '';
+          row.style.background = '#FFFFFF';
+        }
+        const docMeta = document.getElementById('insPolicyDocMeta_' + k);
+        if (docMeta) docMeta.style.display = 'none';
+        if (checkEl) { checkEl.checked = false; checkEl.disabled = true; }
+        if (policyEl) { policyEl.value = ''; policyEl.placeholder = 'Auto-fetched on Loan ID'; policyEl.disabled = true; }
+        if (premiumEl) { premiumEl.value = ''; premiumEl.disabled = true; }
+        if (refundEl) { refundEl.value = ''; refundEl.disabled = true; }
+        if (remarksEl) { remarksEl.value = ''; remarksEl.disabled = true; }
+        removeGridRowFile(k);
+        toggleInsuranceGridRow(k, false);
+        updateInsRowStatusBadge(k, 'blank');
+        updatePolicyDocEyeBtn(k);
+      });
+      calculateGridTotalRefund();
+    }
+
+    function resolveInsuranceLoanRecord(cleanVal) {
+      if (!cleanVal) return null;
+      const exact = LMS_LOANS.find(l => l.loanId === cleanVal);
+      if (exact) return exact;
+
+      const existingReqs = (typeof INSURANCE_REQUESTS !== 'undefined' && Array.isArray(INSURANCE_REQUESTS))
+        ? INSURANCE_REQUESTS.filter(r => r.loanId === cleanVal)
+        : [];
+      if (existingReqs.length > 0) {
+        const head = existingReqs[0];
+        const policies = [];
+        existingReqs.forEach(r => {
+          if (Array.isArray(r.policies) && r.policies.length > 0) {
+            r.policies.forEach(p => {
+              const comp = (p.company || '').toLowerCase();
+              const typ = (p.type || '').toLowerCase();
+              const key = p.key || ((comp.includes('acko') || typ.includes('job') || typ.includes('protector')) ? 'acko' : (typ.includes('opd') || typ.includes('wellness')) ? 'opd' : 'care');
+              policies.push({ key, company: p.company || 'Care', type: p.type, policyNumber: p.policyNumber || p.policy || r.policyNumber, premium: Number(p.premium || p.prem || p.amount || 2500), eligible: true });
+            });
+          } else {
+            const comp = (r.company || '').toLowerCase();
+            const typ = (r.type || '').toLowerCase();
+            const key = (comp.includes('acko') || typ.includes('job') || typ.includes('protector')) ? 'acko' : (typ.includes('opd') || typ.includes('wellness')) ? 'opd' : 'care';
+            policies.push({ key, company: r.company || 'Care', type: r.type, policyNumber: r.policyNumber, premium: Number(r.premiumAmount || r.amount || 2500), eligible: true });
+          }
+        });
+        return {
+          loanId: cleanVal,
+          customerName: head.customerName || 'Shah Rukh Khan',
+          phone: head.customerPhone || '+91 98200 11223',
+          email: head.customerEmail || 'customer@lenditt.com',
+          policies
+        };
+      }
+
+      // Deterministic fallback for manually entered or copy-pasted 6+ digit Loan IDs
+      if (cleanVal.length >= 6 && !LMS_LOANS.some(l => l.loanId.startsWith(cleanVal) && l.loanId !== cleanVal)) {
+        const bollywoodNames = [
+          { name: 'Shah Rukh Khan', phone: '+91 98201 11402', email: 'srk@gmail.com' },
+          { name: 'Hrithik Roshan', phone: '+91 98202 22503', email: 'hrithik.r@gmail.com' },
+          { name: 'Kareena Kapoor', phone: '+91 98203 33604', email: 'kareena.k@gmail.com' },
+          { name: 'Akshay Kumar', phone: '+91 98204 44705', email: 'akshay.k@gmail.com' },
+          { name: 'Madhuri Dixit', phone: '+91 98205 55806', email: 'madhuri.d@gmail.com' },
+          { name: 'Ananya Panday', phone: '+91 98206 66907', email: 'ananya.p@gmail.com' }
+        ];
+        const seed = parseInt(cleanVal.slice(-4), 10) || 0;
+        const cust = bollywoodNames[seed % bollywoodNames.length];
+        const tag = cleanVal.slice(0, 4);
+        const policies = [
+          { key: 'care', company: 'Care', type: 'Health & Emi Insurance(Care)', policyNumber: `CARE-HL-${tag}-01`, premium: 2400 + (seed % 4) * 300, eligible: true },
+          { key: 'acko', company: 'Acko', type: 'Loss of job Insurance(Acko)', policyNumber: `ACK-LP-${tag}-02`, premium: 3200 + (seed % 3) * 400, eligible: true }
+        ];
+        if (seed % 2 === 0) {
+          policies.push({ key: 'opd', company: 'Wellness', type: 'OPD & Wellness', policyNumber: `OPD-WEL-${tag}-03`, premium: 1200 + (seed % 3) * 200, eligible: true });
+        }
+        return { loanId: cleanVal, customerName: cust.name, phone: cust.phone, email: cust.email, policies };
+      }
+
+      return null;
+    }
+
+    function updatePolicyDocEyeBtn(key) {
+      const btn = document.getElementById('insPolicyDocBtn_' + key);
+      const polEl = document.getElementById('insPolicy_' + key);
+      if (!btn) return;
+      const hasPolicy = !!(polEl && polEl.value && polEl.value.trim());
+      btn.disabled = !hasPolicy;
+      btn.style.opacity = hasPolicy ? '1' : '0.4';
+      btn.style.cursor = hasPolicy ? 'pointer' : 'not-allowed';
+    }
+
+    function previewPolicyDocumentRow(key) {
+      const loanId = document.getElementById('insFormLoanId')?.value?.trim() || '—';
+      const custName = document.getElementById('insFormCustomerName')?.value?.trim() || 'Customer';
+      const polNo = document.getElementById('insPolicy_' + key)?.value?.trim();
+      const premVal = document.getElementById('insPremium_' + key)?.value || '0';
+      if (!polNo) {
+        if (typeof showToast === 'function') showToast('Enter a valid Loan ID first to load the policy document attachment.', 'info');
+        return;
+      }
+      const typeLabel = key === 'care' ? 'Health & EMI Insurance (Care)' : key === 'acko' ? 'Loss of Job Insurance (Acko)' : 'OPD & Wellness';
+      const fileName = `${polNo.replace(/[^A-Za-z0-9_-]/g, '_')}_Policy_Document.pdf`;
+      updateProofViewerUI(
+        fileName,
+        `Policy Document Attachment — ${polNo}`,
+        `${typeLabel} · Loan ID ${loanId}`,
+        `Attached Insurance Policy Certificate for ${custName} (Loan #${loanId}). Policy No: ${polNo} · Insurance Premium Amount: ₹${Number(premVal || 0).toLocaleString('en-IN')}.`,
+        `Customer: ${custName} • Policy No: ${polNo} • Premium: ₹${Number(premVal || 0).toLocaleString('en-IN')}`
+      );
+      document.getElementById('modalInsuranceProofViewer').classList.add('active');
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function previewMainPolicyDocument(id) {
+      const req = INSURANCE_REQUESTS.find(r => r.id === id);
+      if (!req) return;
+      const polNo = req.policyNumber || 'POLICY-DOC';
+      const premAmt = req.premiumAmount || req.amount || 0;
+      const fileName = `${polNo.replace(/[^A-Za-z0-9_-]/g, '_')}_Policy_Document.pdf`;
+      updateProofViewerUI(
+        fileName,
+        `Policy Document Attachment — ${polNo}`,
+        `${req.type || 'Insurance Policy'} · Loan ID ${req.loanId}`,
+        `Attached Insurance Policy Certificate for ${req.customerName} (${req.company || 'Insurer'}). Policy No: ${polNo} · Insurance Premium Amount: ₹${Number(premAmt).toLocaleString('en-IN')}.`,
+        `Loan ID: ${req.loanId} • Customer: ${req.customerName} • Premium: ₹${Number(premAmt).toLocaleString('en-IN')}`
+      );
+      document.getElementById('modalInsuranceProofViewer').classList.add('active');
+      if (window.lucide) window.lucide.createIcons();
+    }
+
     function onManualLoanIdChange(val) {
-      if (!val) return;
-      const cleanVal = val.replace(/[^0-9]/g, '');
+      const cleanVal = (val || '').replace(/[^0-9]/g, '');
       const input = document.getElementById('insFormLoanId');
       if (input && input.value !== cleanVal) input.value = cleanVal;
 
-      const loan = LMS_LOANS.find(l => l.loanId === cleanVal);
+      if (!cleanVal) {
+        clearInsuranceModalAutofilledFields();
+        return;
+      }
+
+      const loan = resolveInsuranceLoanRecord(cleanVal);
       if (loan) {
-        const nameInput = document.getElementById('insFormCustomerName');
-        const phoneInput = document.getElementById('insFormCustomerPhone');
-        if (nameInput) nameInput.value = loan.customerName;
-        if (phoneInput) phoneInput.value = loan.phone;
         onInsuranceLoanIdChange(loan);
+      } else {
+        clearInsuranceModalAutofilledFields();
       }
     }
 
@@ -13765,26 +14041,8 @@
         };
       }
 
-      // Field 2: 6 to 7 Digit Numeric Loan ID (editable)
       const loanInput = document.getElementById('insFormLoanId');
       if (loanInput) loanInput.value = loan.loanId;
-
-      // Field 3: Customer Name (separate)
-      const nameInput = document.getElementById('insFormCustomerName');
-      if (nameInput) nameInput.value = loan.customerName;
-
-      // Field 4: Phone Number (separate)
-      const phoneInput = document.getElementById('insFormCustomerPhone');
-      if (phoneInput) phoneInput.value = formatInsPhone(loan.phone);
-
-      if (loan && loan.email) {
-        insToEmailsList = [loan.email];
-        renderEmailChips('to');
-      } else if (ticket && ticket.email) {
-        insToEmailsList = [ticket.email];
-        renderEmailChips('to');
-      }
-
       onInsuranceLoanIdChange(loan);
     }
 
@@ -13818,7 +14076,6 @@
     });
 
     function initInsuranceModule() {
-      populateLmsLoanDropdown();
       updateInsuranceKPIs();
       renderInsuranceTable();
       updatePersonaUI();
@@ -13828,18 +14085,38 @@
     }
 
     function populateLmsLoanDropdown() {
-      const select = document.getElementById('insFormLoanId');
-      if (!select || select.tagName !== 'SELECT') return;
-      select.innerHTML = '<option value="">Select or search Loan ID...</option>' +
-        LMS_LOANS.map(l => `<option value="${l.loanId}">${l.loanId} — ${l.customerName} (${l.phone})</option>`).join('');
+      // Loan ID uses free manual/paste text input (no dropdown box)
     }
 
-    function onInsuranceLoanIdChange(loanOrId) {
+    function isPolicyAlreadyCanceledForLoan(loanId, policyObj) {
+      if (!policyObj) return { canceled: false, reason: '' };
+      const st = (policyObj.policyStatus || policyObj.status || '').toLowerCase();
+      if (st === 'cancelled' || st === 'canceled' || policyObj.eligible === false) {
+        return { canceled: true, reason: policyObj.cancelReason || 'Policy already marked Canceled on loan record' };
+      }
+      const polNo = (policyObj.policyNumber || policyObj.policy || '').trim().toLowerCase();
+      if (polNo && typeof INSURANCE_REQUESTS !== 'undefined' && Array.isArray(INSURANCE_REQUESTS)) {
+        const prior = INSURANCE_REQUESTS.find(r => {
+          const sameLoan = String(r.loanId || '').trim() === String(loanId || '').trim();
+          const polStr = String(r.policyNumber || '').toLowerCase();
+          const samePol = polStr.includes(polNo);
+          const rSt = (r.status || '').toLowerCase();
+          return sameLoan && samePol && (rSt === 'cancelled' || rSt === 'canceled' || rSt === 'refunded' || rSt === 'complete');
+        });
+        if (prior) {
+          return { canceled: true, reason: `Already ${prior.status} (${prior.id})` };
+        }
+      }
+      return { canceled: false, reason: '' };
+    }
+
+    function onInsuranceLoanIdChange(loanOrId, options) {
+      const preserveSelection = !!(options && options.preserveSelection);
       let loan = null;
       if (typeof loanOrId === 'object' && loanOrId !== null) {
         loan = loanOrId;
       } else {
-        loan = LMS_LOANS.find(l => l.loanId === loanOrId);
+        loan = resolveInsuranceLoanRecord(String(loanOrId || '').replace(/[^0-9]/g, ''));
       }
 
       if (loan) {
@@ -13854,15 +14131,23 @@
         const phoneInput = document.getElementById('insFormCustomerPhone');
         if (phoneInput) phoneInput.value = formatInsPhone(loan.phone);
 
+        const custReqDateEl = document.getElementById('insFormCustomerRequestDate');
+        if (custReqDateEl && !custReqDateEl.value) {
+          custReqDateEl.value = loan.cancellationRequestDate || new Date().toISOString().split('T')[0];
+        }
+
         if (loan.email) {
           insToEmailsList = [loan.email];
         }
         renderEmailChips('to');
         renderEmailChips('cc');
 
-        // Populate the 3 rows from Screenshot 1
+        let activeCount = 0;
+        let canceledCount = 0;
+
         ['care', 'acko', 'opd'].forEach(k => {
-          const matchingPolicy = loan.policies.find(p => p.key === k || (k === 'care' && p.company === 'Care') || (k === 'acko' && p.company === 'Acko') || (k === 'opd' && p.type.includes('OPD')));
+          const matchingPolicy = loan.policies.find(p => p.key === k || (k === 'care' && p.company === 'Care') || (k === 'acko' && p.company === 'Acko') || (k === 'opd' && (p.type || '').includes('OPD')));
+          const row = document.getElementById('insGridRow_' + k);
           const checkEl = document.getElementById('insCheck_' + k);
           const policyEl = document.getElementById('insPolicy_' + k);
           const refundEl = document.getElementById('insRefund_' + k);
@@ -13870,23 +14155,65 @@
           const remarksEl = document.getElementById('insRemarks_' + k);
 
           if (matchingPolicy) {
-            if (checkEl) checkEl.checked = true;
-            if (policyEl) { policyEl.value = matchingPolicy.policyNumber; policyEl.disabled = false; }
-            if (premiumEl) { premiumEl.value = matchingPolicy.premium; premiumEl.disabled = false; }
-            if (refundEl) { refundEl.value = matchingPolicy.premium; refundEl.disabled = false; }
-            if (remarksEl) { remarksEl.value = 'Free-Look cancellation requested'; remarksEl.disabled = false; }
-            toggleInsuranceGridRow(k, true);
+            const cancelInfo = isPolicyAlreadyCanceledForLoan(loan.loanId, matchingPolicy);
+            if (cancelInfo.canceled) {
+              canceledCount++;
+              if (row) {
+                row.dataset.enrolled = 'false';
+                row.dataset.alreadyCanceled = 'true';
+                row.dataset.cancelReason = cancelInfo.reason;
+                row.dataset.premium = String(matchingPolicy.premium || 0);
+              }
+              if (checkEl) { checkEl.checked = false; checkEl.disabled = true; }
+              if (policyEl) { policyEl.value = matchingPolicy.policyNumber; policyEl.disabled = false; policyEl.placeholder = 'Auto-fetched on Loan ID'; }
+              if (premiumEl) { premiumEl.value = matchingPolicy.premium; premiumEl.disabled = false; }
+              if (refundEl) { refundEl.value = ''; refundEl.disabled = true; }
+              if (remarksEl) { remarksEl.value = cancelInfo.reason; remarksEl.disabled = true; }
+              toggleInsuranceGridRow(k, false);
+            } else {
+              activeCount++;
+              if (row) {
+                row.dataset.enrolled = 'true';
+                row.dataset.alreadyCanceled = 'false';
+                row.dataset.cancelReason = '';
+                row.dataset.premium = String(matchingPolicy.premium || 0);
+              }
+              if (checkEl) checkEl.disabled = false;
+              if (policyEl) { policyEl.value = matchingPolicy.policyNumber; policyEl.disabled = false; policyEl.placeholder = 'Auto-fetched on Loan ID'; }
+              if (premiumEl) { premiumEl.value = matchingPolicy.premium; premiumEl.disabled = false; }
+              if (!preserveSelection) {
+                if (checkEl) checkEl.checked = false;
+                if (refundEl) refundEl.value = '';
+                if (remarksEl) remarksEl.value = '';
+                toggleInsuranceGridRow(k, false);
+              }
+            }
           } else {
-            if (checkEl) checkEl.checked = false;
-            if (policyEl) { policyEl.value = ''; policyEl.disabled = true; }
+            if (row) {
+              row.dataset.enrolled = 'false';
+              row.dataset.alreadyCanceled = 'false';
+              row.dataset.cancelReason = '';
+              row.dataset.premium = '';
+            }
+            if (checkEl) { checkEl.checked = false; checkEl.disabled = true; }
+            if (policyEl) { policyEl.value = ''; policyEl.placeholder = 'Not enrolled on loan'; policyEl.disabled = true; }
             if (premiumEl) { premiumEl.value = ''; premiumEl.disabled = true; }
             if (refundEl) { refundEl.value = ''; refundEl.disabled = true; }
             if (remarksEl) { remarksEl.value = ''; remarksEl.disabled = true; }
             toggleInsuranceGridRow(k, false);
           }
+          updatePolicyDocEyeBtn(k);
         });
+
+        const infoBar = document.getElementById('insLoanFetchInfoBar');
+        const infoText = document.getElementById('insLoanFetchInfoText');
+        if (infoBar) infoBar.style.display = 'flex';
+        if (infoText) {
+          const canceledMsg = canceledCount > 0 ? ` · <span style="color:#DC2626; font-weight:700;">${canceledCount} Already Canceled (flagged)</span>` : '';
+          infoText.innerHTML = `<span>Auto-fetched <strong>${loan.policies.length} policy(ies)</strong> for Loan <strong>#${escapeHTML(loan.loanId)}</strong> (${escapeHTML(loan.customerName)}) — <strong>${activeCount} Active</strong>${canceledMsg}. Check <strong>only</strong> active policy(ies) to request refund.</span>`;
+        }
       } else {
-        ['care', 'acko', 'opd'].forEach(k => toggleInsuranceGridRow(k, false));
+        clearInsuranceModalAutofilledFields();
       }
 
       calculateGridTotalRefund();
@@ -13895,30 +14222,75 @@
     function toggleInsuranceGridRow(key, isChecked) {
       const row = document.getElementById('insGridRow_' + key);
       const check = document.getElementById('insCheck_' + key);
-      const policy = document.getElementById('insPolicy_' + key);
+      const policyEl = document.getElementById('insPolicy_' + key);
+      const premiumEl = document.getElementById('insPremium_' + key);
       const refund = document.getElementById('insRefund_' + key);
-      const premium = document.getElementById('insPremium_' + key);
       const remarks = document.getElementById('insRemarks_' + key);
       const uploadBtn = document.getElementById('insUploadBtn_' + key);
       const badge = document.getElementById('insFileBadge_' + key);
+      const docMeta = document.getElementById('insPolicyDocMeta_' + key);
+      const docNameEl = document.getElementById('insPolicyDocName_' + key);
+      const alreadyCanceled = row && row.dataset.alreadyCanceled === 'true';
+      const enrolled = row && row.dataset.enrolled === 'true' && !alreadyCanceled;
+      const active = !!(isChecked && enrolled);
 
-      if (check) check.checked = isChecked;
+      if (check) check.checked = active;
 
-      if (isChecked) {
-        if (row) { row.classList.remove('row-disabled'); row.classList.add('row-active'); }
-        if (policy) policy.disabled = false;
-        if (refund) refund.disabled = false;
-        if (premium) premium.disabled = false;
+      if (active) {
+        if (row) {
+          row.classList.remove('row-disabled');
+          row.classList.add('row-active');
+          row.style.background = '#F0FDF4';
+          Array.from(row.children).forEach((td) => { td.style.opacity = '1'; });
+        }
+        if (premiumEl && !premiumEl.value && row.dataset.premium) {
+          premiumEl.value = row.dataset.premium;
+        }
+        if (docMeta) {
+          const polNo = (policyEl && policyEl.value) ? policyEl.value.trim() : '';
+          if (polNo) {
+            if (docNameEl) docNameEl.textContent = `${polNo.replace(/[^A-Za-z0-9_-]/g, '_')}_Policy_Doc.pdf`;
+            docMeta.style.display = 'inline-flex';
+          } else {
+            docMeta.style.display = 'none';
+          }
+        }
+        if (refund) {
+          refund.disabled = false;
+          refund.style.borderColor = '#E2E8F0';
+        }
         if (remarks) remarks.disabled = false;
         if (uploadBtn && !insGridRowFiles[key]) uploadBtn.style.display = 'inline-flex';
+        if (badge && insGridRowFiles[key]) badge.style.display = 'flex';
+        updateInsRowStatusBadge(key, 'included');
       } else {
-        if (row) { row.classList.remove('row-active'); row.classList.add('row-disabled'); }
-        if (policy) policy.disabled = true;
-        if (refund) refund.disabled = true;
-        if (premium) premium.disabled = true;
-        if (remarks) remarks.disabled = true;
+        if (docMeta) docMeta.style.display = 'none';
+        if (row) {
+          row.classList.remove('row-active');
+          if (alreadyCanceled) {
+            row.classList.remove('row-disabled');
+            row.style.background = '#FEF2F2';
+            Array.from(row.children).forEach((td, idx) => { td.style.opacity = idx >= 3 ? '0.55' : '1'; });
+          } else if (enrolled) {
+            row.classList.remove('row-disabled');
+            row.style.background = '#FFFFFF';
+            Array.from(row.children).forEach((td, idx) => { td.style.opacity = idx >= 3 ? '0.45' : '1'; });
+          } else {
+            row.classList.add('row-disabled');
+            row.style.background = '#FFFFFF';
+            Array.from(row.children).forEach((td) => { td.style.opacity = ''; });
+          }
+        }
+        if (refund) { refund.disabled = true; refund.value = ''; }
+        if (remarks) { remarks.disabled = true; }
         if (uploadBtn) uploadBtn.style.display = 'none';
-        if (badge && !insGridRowFiles[key]) badge.style.display = 'none';
+        if (badge) badge.style.display = 'none';
+        const loanEntered = !!(document.getElementById('insFormLoanId')?.value?.trim() && document.getElementById('insFormCustomerName')?.value?.trim());
+        if (alreadyCanceled) {
+          updateInsRowStatusBadge(key, 'already-canceled', row.dataset.cancelReason || '');
+        } else {
+          updateInsRowStatusBadge(key, enrolled ? 'excluded' : (loanEntered ? 'not-enrolled' : 'blank'));
+        }
       }
 
       calculateGridTotalRefund();
@@ -13938,51 +14310,6 @@
 
       const typeLabel = key === 'care' ? 'Health & EMI (Care)' : key === 'acko' ? 'Loss of Job (Acko)' : 'OPD & Wellness';
       if (window.lucide) window.lucide.createIcons();
-
-      // Intelligent Policy OCR for Insurance Grid Rows
-      try {
-        let extracted = '';
-        if (file.type === 'application/pdf' || file.name.toLowerCase().endsWith('.pdf')) {
-          extracted = await extractTextFromPDFFile(file);
-        } else {
-          extracted = await extractTextFromImageFile(file);
-        }
-        const text = (extracted || '') + ' ' + file.name;
-
-        // Match Policy Number
-        let policyNum = '';
-        if (key === 'acko') {
-          const m = text.match(/ACK-LP-[0-9]{4,6}-[0-9]{2}/i) || text.match(/ACK[A-Z0-9-]+/i);
-          if (m) policyNum = m[0].toUpperCase();
-        } else if (key === 'care') {
-          const m = text.match(/CARE-HL-[0-9]{4,6}-[0-9]{2}/i) || text.match(/CARE[A-Z0-9-]+/i);
-          if (m) policyNum = m[0].toUpperCase();
-        } else if (key === 'opd') {
-          const m = text.match(/OPD-WEL-[0-9]{4,6}-[0-9]{2}/i) || text.match(/OPD[A-Z0-9-]+/i);
-          if (m) policyNum = m[0].toUpperCase();
-        }
-
-        const policyInput = document.getElementById('insPolicy_' + key);
-        if (policyInput && policyNum) {
-          policyInput.value = policyNum;
-          triggerFieldOcrPulse(policyInput);
-          updateInsSubmitButtonState();
-        }
-
-        // Match Refund / Premium Amount
-        const refundInput = document.getElementById('insRefund_' + key);
-        const amtMatch = text.match(/(?:₹|Rs\.?|INR|Amount|Premium|Refund)[\s:₹]*([0-9]{1,3}(?:,[0-9]{2,3})*(?:\.[0-9]{2})?|[0-9]{3,6})/i);
-        if (amtMatch && refundInput && (!refundInput.value || refundInput.value == '0')) {
-          const val = parseFloat(amtMatch[1].replace(/,/g, ''));
-          if (val > 0) {
-            refundInput.value = val;
-            triggerFieldOcrPulse(refundInput);
-            calculateGridTotalRefund();
-          }
-        }
-      } catch (e) {
-        console.warn('Grid file OCR parse notice:', e);
-      }
 
       showToast(`✓ Attached refund proof for ${typeLabel}: ${file.name}`);
     }
@@ -14020,19 +14347,26 @@
     function calculateGridTotalRefund() {
       let total = 0;
       let count = 0;
+      let excluded = 0;
       ['care', 'acko', 'opd'].forEach(k => {
+        const row = document.getElementById('insGridRow_' + k);
+        const enrolled = row && row.dataset.enrolled === 'true';
         const check = document.getElementById('insCheck_' + k);
         const refundInput = document.getElementById('insRefund_' + k);
-        if (check && check.checked) {
+        if (enrolled && check && check.checked) {
           count++;
           const val = parseFloat(refundInput?.value) || 0;
           total += val;
+        } else if (enrolled) {
+          excluded++;
         }
       });
 
       const countEl = document.getElementById('insGridSelectedCount');
       const totalEl = document.getElementById('insGridTotalRefundDisplay');
-      if (countEl) countEl.textContent = `${count} Selected`;
+      if (countEl) {
+        countEl.textContent = excluded > 0 ? `${count} Selected (${excluded} Excluded)` : `${count} Selected`;
+      }
       if (totalEl) totalEl.textContent = total.toLocaleString('en-IN');
       updateInsSubmitButtonState();
     }
@@ -14060,7 +14394,7 @@
         const pol = document.getElementById('insPolicy_' + k);
         if (pol) { pol.value = ''; pol.style.borderColor = '#E2E8F0'; }
         const ref = document.getElementById('insRefund_' + k);
-        if (ref) { ref.value = '0'; ref.style.borderColor = '#E2E8F0'; }
+        if (ref) { ref.value = ''; ref.style.borderColor = '#E2E8F0'; }
         const rem = document.getElementById('insRemarks_' + k);
         if (rem) rem.value = '';
         toggleInsuranceGridRow(k, false);
@@ -14085,15 +14419,11 @@
       const listEl = document.getElementById('insTicketSuggestionsList');
       if (listEl) listEl.style.display = 'none';
 
-      // Populate default inputs from Figma Image 2
+      // Ensure ALL fields start blank until a valid Loan ID is entered
+      populateLmsLoanDropdown();
       const loanInput = document.getElementById('insFormLoanId');
-      if (loanInput) loanInput.value = '123456789';
-      const nameInput = document.getElementById('insFormCustomerName');
-      if (nameInput) nameInput.value = 'Babu Maniya';
-      const phoneInput = document.getElementById('insFormCustomerPhone');
-      if (phoneInput) phoneInput.value = '9898256986';
-      const custReqDateEl = document.getElementById('insFormCustomerRequestDate');
-      if (custReqDateEl) custReqDateEl.value = '2026-10-09';
+      if (loanInput) loanInput.value = '';
+      clearInsuranceModalAutofilledFields();
 
       calculateGridTotalRefund();
       updateInsSubmitButtonState();
@@ -14145,7 +14475,7 @@
       if (phoneInput) phoneInput.value = formatInsPhone(req.customerPhone);
 
       const raisedEl = document.getElementById('insFormRaisedByDisplay');
-      if (raisedEl) raisedEl.textContent = 'Harvey Specter (Grievance)';
+      if (raisedEl) raisedEl.textContent = 'Morgan Freeman (Grievance)';
 
       // Customer Request Date
       const custReqDateEl = document.getElementById('insFormCustomerRequestDate');
@@ -14173,12 +14503,12 @@
         if (ccBtn) ccBtn.textContent = '+ Add Cc';
       }
 
-      // Reset grid files and rows first
+      // Auto-fetch enrolled loan policies while preserving only the resubmitted selection
       insGridRowFiles = { care: null, acko: null, opd: null };
-      ['care', 'acko', 'opd'].forEach(k => {
-        toggleInsuranceGridRow(k, false);
-        removeGridRowFile(k);
-      });
+      if (req.loanId) {
+        const fetchedLoan = resolveInsuranceLoanRecord(req.loanId);
+        if (fetchedLoan) onInsuranceLoanIdChange(fetchedLoan, { preserveSelection: false });
+      }
 
       // Populate Grid Rows
       const policies = getRequestApprovedPolicies(req);
@@ -14193,6 +14523,9 @@
             else if (typ.includes('opd') || typ.includes('wellness')) k = 'opd';
             else k = 'care';
           }
+          const rEl = document.getElementById('insGridRow_' + k); if (rEl) { rEl.dataset.enrolled = 'true'; rEl.dataset.premium = String(p.premium || p.prem || req.premiumAmount || p.amount || req.amount || 0); }
+          const pEl = document.getElementById('insPremium_' + k); if (pEl && !pEl.value) pEl.value = rEl.dataset.premium;
+          const cEl = document.getElementById('insCheck_' + k); if (cEl) cEl.disabled = false;
           toggleInsuranceGridRow(k, true);
           const chk = document.getElementById('insCheck_' + k);
           if (chk) chk.checked = true;
@@ -14226,6 +14559,9 @@
         else if (comp.includes('care') || typ.includes('health') || typ.includes('emi')) k = 'care';
         else if (typ.includes('opd') || typ.includes('wellness')) k = 'opd';
 
+        const rEl = document.getElementById('insGridRow_' + k); if (rEl) { rEl.dataset.enrolled = 'true'; rEl.dataset.premium = String(req.premiumAmount || req.amount || 0); }
+        const pEl = document.getElementById('insPremium_' + k); if (pEl && !pEl.value) pEl.value = rEl.dataset.premium;
+        const cEl = document.getElementById('insCheck_' + k); if (cEl) cEl.disabled = false;
         toggleInsuranceGridRow(k, true);
         const chk = document.getElementById('insCheck_' + k);
         if (chk) chk.checked = true;
@@ -14279,14 +14615,15 @@
       const custName = document.getElementById('insFormCustomerName')?.value?.trim() || 'Customer';
       const custPhone = document.getElementById('insFormCustomerPhone')?.value?.trim() || '+91 98000 00000';
 
-      if (!loanId || !/^[0-9]{6,7}$/.test(loanId)) {
-        showToast('Please enter a valid 6 to 7 digit numeric Loan ID.');
+      if (!loanId || !/^[0-9]{6,9}$/.test(loanId)) {
+        showToast('Please enter a valid numeric Loan ID (6 to 9 digits).');
         return;
       }
 
       const activeKeys = ['care', 'acko', 'opd'].filter(k => {
+        const row = document.getElementById('insGridRow_' + k);
         const check = document.getElementById('insCheck_' + k);
-        return check && check.checked;
+        return row && row.dataset.enrolled === 'true' && check && check.checked;
       });
 
       if (activeKeys.length === 0) {
@@ -14309,10 +14646,15 @@
           polVal = defaultPolMap[k];
           if (policyInput) policyInput.value = polVal;
         }
-        let refVal = parseFloat(refundInput?.value);
-        if (isNaN(refVal) || refVal < 0) {
-          refVal = 0;
-          if (refundInput) refundInput.value = '0';
+        const refVal = parseFloat(refundInput?.value);
+        if (isNaN(refVal) || refVal <= 0) {
+          if (refundInput) {
+            refundInput.style.borderColor = '#EF4444';
+            refundInput.focus();
+          }
+          showToast('⚠️ Please manually enter the Refund Amount for all selected insurance policies.');
+          updateInsSubmitButtonState();
+          return;
         }
       }
 
@@ -14375,7 +14717,7 @@
         if (!origReq.activityLog) origReq.activityLog = [];
         origReq.activityLog.push({
           time: initiatedDate,
-          actor: 'Harvey Specter (Grievance)',
+          actor: 'Morgan Freeman (Grievance)',
           action: 'Request Modified & Resubmitted',
           desc: `Grievance modified request ${origReq.id} with updated proof: "${proofDocName}". Amount: ₹${refundAmt.toLocaleString('en-IN')}, Policy: ${policyNo}, Remarks: "${remarks}". Status set to Pending Approval.`
         });
@@ -14418,7 +14760,16 @@
 
         insCurrentPage = 1;
         renderInsuranceTable();
-        showToast(`✓ Request ${origReq.id} updated & resubmitted! Added to Pending Approval queue.`);
+        if (typeof addLmsNotification === 'function') {
+          addLmsNotification({
+            targetRole: 'Manager',
+            title: 'Insurance Refund Request Resubmitted',
+            message: `${origReq.id} · Loan #${loanId} (${custName}) · ${metaMap[k].type} (${policyNo}) · ₹${refundAmt.toLocaleString('en-IN')} awaiting Manager approval.`,
+            reqId: origReq.id,
+            loanId: loanId
+          });
+        }
+        showToast(`✓ Request ${origReq.id} updated & resubmitted! Manager notified in LMS Notification Center.`);
         return;
       }
 
@@ -14426,8 +14777,10 @@
       for (const k of activeKeys) {
         const defaultPol = defaultPolMap[k];
         const policyNo = document.getElementById('insPolicy_' + k)?.value?.trim() || defaultPol;
+        const premAmtVal = parseFloat(document.getElementById('insPremium_' + k)?.value);
         const refundAmtVal = parseFloat(document.getElementById('insRefund_' + k)?.value);
         const refundAmt = (isNaN(refundAmtVal) || refundAmtVal < 0) ? 0 : refundAmtVal;
+        const premiumAmt = (isNaN(premAmtVal) || premAmtVal <= 0) ? refundAmt : premAmtVal;
         const remarks = document.getElementById('insRemarks_' + k)?.value?.trim() || 'Free-Look cancellation request';
         const file = insGridRowFiles[k];
 
@@ -14435,8 +14788,8 @@
         const newId = `INS-REQ-${1000 + INSURANCE_REQUESTS.length + 1}`;
 
         const actLog = [
-          { time: initiatedDate, actor: 'Harvey Specter (Grievance Team)', action: 'LMS Record Created', desc: `Customer requested on ${custReqDate}. Refund process initiated in LMS for Loan ID ${loanId} (${metaMap[k].type}: ${policyNo}, Ticket: ${ticketId}). Proof: ${proofDocName}. Status: Pending Approval.` },
-          { time: initiatedDate, actor: 'System (Notification Engine)', action: 'Confirmation Email Dispatched', desc: `Dispatched creation notice & confirmation to [${notifyEmailsStr}]: "Grievance team has created insurance refund request for Loan ID ${loanId} (${metaMap[k].type}: ${policyNo}, Amount: ₹${refundAmt.toLocaleString('en-IN')}). Customer Request Date: ${custReqDate}. Pending Management Approval."` }
+          { time: initiatedDate, actor: 'Morgan Freeman (Grievance Team)', action: 'LMS Record Created', desc: `Customer requested on ${custReqDate}. Refund process initiated in LMS for Loan ID ${loanId} (${metaMap[k].type}: ${policyNo}, Ticket: ${ticketId}). Proof: ${proofDocName}. Status: Pending Approval.` },
+          { time: initiatedDate, actor: 'System (Notification Engine)', action: 'Confirmation Email Dispatched', desc: `Dispatched creation notice & confirmation to [${notifyEmailsStr}]: "Grievance team has created insurance refund request for Loan ID ${loanId} (${metaMap[k].type}: ${policyNo}, Amount: ₹${refundAmt.toLocaleString('en-IN')}). Cancellation Request Date: ${custReqDate}. Pending Management Approval."` }
         ];
 
         const newReq = {
@@ -14449,8 +14802,9 @@
           company: metaMap[k].company,
           type: metaMap[k].type,
           policyNumber: policyNo,
+          premiumAmount: premiumAmt,
           amount: refundAmt,
-          raisedBy: 'Harvey Specter (Grievance)',
+          raisedBy: 'Morgan Freeman (Grievance)',
           verifiedBy: '—',
           approvedBy: '—',
           approvedDate: '—',
@@ -14482,13 +14836,22 @@
             dir: 'out',
             chan: 'Email',
             time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
-            text: `[Insurance Cancellation Request Created]\nDear ${custName},\n\nThis is to confirm that the Grievance Team has initiated an Insurance Cancellation & Refund Request for your account:\n• Loan ID: ${loanId}\n• Policy: ${metaMap[k].type} (${policyNo})\n• Refund Amount: ₹${refundAmt.toLocaleString('en-IN')}\n• Customer Request Date: ${custReqDate}\n• Process Initiated Date: ${initiatedDate}\n• Notified Parties: ${notifyEmailsStr}\n• Status: Pending Management Approval\n\nRegards,\nGrievance & Compliance Department\nChinmay Finlease Limited`
+            text: `[Insurance Cancellation Request Created]\nDear ${custName},\n\nThis is to confirm that the Grievance Team has initiated an Insurance Cancellation & Refund Request for your account:\n• Loan ID: ${loanId}\n• Policy: ${metaMap[k].type} (${policyNo})\n• Refund Amount: ₹${refundAmt.toLocaleString('en-IN')}\n• Cancellation Request Date: ${custReqDate}\n• Process Initiated Date: ${initiatedDate}\n• Notified Parties: ${notifyEmailsStr}\n• Status: Pending Management Approval\n\nRegards,\nGrievance & Compliance Department\nChinmay Finlease Limited`
           });
           if (!linkedTix.activity) linkedTix.activity = [];
           linkedTix.activity.unshift(`Insurance cancellation request created by Grievance (${metaMap[k].type}) — Customer requested: ${custReqDate}, Initiated: ${initiatedDate}, Notified: ${notifyEmailsStr}`);
         }
 
         INSURANCE_REQUESTS.unshift(newReq);
+        if (typeof addLmsNotification === 'function') {
+          addLmsNotification({
+            targetRole: 'Manager',
+            title: 'New Insurance Refund Request Generated',
+            message: `${newReq.id} · Loan #${loanId} (${custName}) · ${metaMap[k].type} (${policyNo}) · ₹${refundAmt.toLocaleString('en-IN')} awaiting Manager approval.`,
+            reqId: newReq.id,
+            loanId: loanId
+          });
+        }
         createdCount++;
       }
 
@@ -14519,12 +14882,109 @@
       showToast(`✓ Submitted ${createdCount} cancellation request(s) for Loan ID ${loanId}! Added to Pending Approval queue.`);
     }
 
+    function isInsuranceRequestCancellable(req) {
+      if (!req) return false;
+      const st = (req.status || '').trim();
+      return st !== 'Refunded' && st !== 'Complete' && st !== 'Cancelled';
+    }
+
+    function openCancelInsRequestModal(id) {
+      const req = INSURANCE_REQUESTS.find(r => r.id === id);
+      if (!req) return;
+      if (!isInsuranceRequestCancellable(req)) {
+        showToast(req.status === 'Cancelled' ? 'This cancellation request is already cancelled.' : 'Cannot cancel — refund has already been confirmed for this request.');
+        return;
+      }
+
+      const targetEl = document.getElementById('cancelInsReqTargetId');
+      if (targetEl) targetEl.value = req.id;
+
+      const sumEl = document.getElementById('cancelInsReqSummaryBox');
+      if (sumEl) {
+        sumEl.innerHTML = `
+          <div><strong>Request ID:</strong> ${escapeHTML(req.id)} &nbsp;|&nbsp; <strong>Loan ID:</strong> ${escapeHTML(req.loanId)}</div>
+          <div><strong>Customer:</strong> ${escapeHTML(req.customerName)} &nbsp;|&nbsp; <strong>Policy:</strong> ${escapeHTML(req.policyNumber || '—')} (${escapeHTML(req.type || '')})</div>
+          <div><strong>Current Stage:</strong> ${escapeHTML(req.status)} &nbsp;|&nbsp; <strong>Refund Amount:</strong> ₹${(parseFloat(req.amount) || 0).toLocaleString('en-IN')}</div>
+        `;
+      }
+
+      const reasonEl = document.getElementById('cancelInsReqReasonInput');
+      if (reasonEl) reasonEl.value = 'Customer reverted decision — retaining active insurance policy';
+
+      const modal = document.getElementById('modalCancelInsRequest');
+      if (modal) modal.classList.add('active');
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function confirmCancelInsRequest() {
+      const id = document.getElementById('cancelInsReqTargetId')?.value;
+      const req = INSURANCE_REQUESTS.find(r => r.id === id);
+      if (!req || !isInsuranceRequestCancellable(req)) return;
+
+      const reasonInput = document.getElementById('cancelInsReqReasonInput');
+      const reason = reasonInput?.value?.trim() || '';
+      if (!reason) {
+        if (reasonInput) { reasonInput.style.borderColor = '#EF4444'; reasonInput.focus(); }
+        showToast('Please enter a reason for cancelling the request.');
+        return;
+      }
+
+      const now = new Date();
+      const localIso = new Date(now.getTime() - now.getTimezoneOffset() * 60000).toISOString();
+      const nowStr = localIso.replace('T', ' ').substring(0, 16);
+      const prevStatus = req.status;
+
+      // Keep record in INSURANCE_REQUESTS (do NOT delete) so it stays in tabular summary
+      req.status = 'Cancelled';
+      req.cancelledBy = 'Morgan Freeman (Admin)';
+      req.cancelledDate = nowStr;
+      req.cancelReason = reason;
+      req.managerRemarks = `Cancelled (${prevStatus}): ${reason}`;
+      req.accountsRemarks = 'Refund stopped — customer reverted & kept policy';
+
+      if (!Array.isArray(req.activityLog)) req.activityLog = [];
+      req.activityLog.push({
+        time: nowStr,
+        actor: 'Morgan Freeman (Admin)',
+        action: 'Cancellation Request Cancelled (Policy Retained)',
+        desc: `Request moved from "${prevStatus}" to "Cancelled". Reason: ${reason}. Record retained in tabular summary.`
+      });
+
+      if (typeof TICKETS !== 'undefined' && Array.isArray(TICKETS) && req.ticketId) {
+        const linkedTix = TICKETS.find(t => t.id === req.ticketId);
+        if (linkedTix) {
+          if (!Array.isArray(linkedTix.activity)) linkedTix.activity = [];
+          linkedTix.activity.unshift(`Insurance cancellation request ${req.id} cancelled by Admin (from ${prevStatus}) — Customer retained policy. Reason: ${reason}`);
+        }
+      }
+
+      insSelectedRowIds.delete(req.id);
+      closeInsuranceModal('modalCancelInsRequest');
+      closeInsuranceModal('modalManagementReview');
+      closeInsuranceModal('modalAccountsRefund');
+
+      // Keep the record visible in the tabular summary immediately
+      insActiveStatusCard = 'ALL';
+      document.querySelectorAll('#compView-insurance .ins-kpi-card').forEach(c => c.classList.remove('selected'));
+      const statSelect = document.getElementById('insFilterStatus');
+      if (statSelect) statSelect.value = 'ALL';
+      insQuickFilter = 'ALL';
+      document.querySelectorAll('.ins-chip-btn').forEach(b => b.classList.remove('active'));
+      const allChip = document.getElementById('insChip-all');
+      if (allChip) allChip.classList.add('active');
+
+      updateInsuranceKPIs();
+      renderInsuranceTable();
+      showToast(`✓ Request ${req.id} marked as Cancelled (kept in summary table).`);
+    }
+
     function updateInsuranceKPIs() {
       const counts = {
         'Pending Approval': 0,
         'Declined': 0,
         'Pending Refund': 0,
-        'Refunded': 0
+        'Refunded': 0,
+        'Cancelled': 0
       };
 
       INSURANCE_REQUESTS.forEach(r => {
@@ -14536,6 +14996,8 @@
           counts['Pending Refund']++;
         } else if (r.status === 'Refunded' || r.status === 'Complete') {
           counts['Refunded']++;
+        } else if (r.status === 'Cancelled') {
+          counts['Cancelled']++;
         }
       });
 
@@ -14543,11 +15005,13 @@
       const elDec = document.getElementById('kpiCountDeclined');
       const elPendRef = document.getElementById('kpiCountPendingRefund');
       const elRef = document.getElementById('kpiCountRefunded');
+      const elCan = document.getElementById('kpiCountCancelled');
 
       if (elPendApp) elPendApp.textContent = counts['Pending Approval'];
       if (elDec) elDec.textContent = counts['Declined'];
       if (elPendRef) elPendRef.textContent = counts['Pending Refund'];
       if (elRef) elRef.textContent = counts['Refunded'];
+      if (elCan) elCan.textContent = counts['Cancelled'];
     }
 
     function selectInsuranceStatusCard(status) {
@@ -14564,7 +15028,8 @@
           'Pending Approval': 'insCard-PendingApproval',
           'Declined': 'insCard-Declined',
           'Pending Refund': 'insCard-PendingRefund',
-          'Refunded': 'insCard-Refunded'
+          'Refunded': 'insCard-Refunded',
+          'Cancelled': 'insCard-Cancelled'
         };
         const activeCard = document.getElementById(idMap[insActiveStatusCard]);
         if (activeCard) activeCard.classList.add('selected');
@@ -14711,19 +15176,28 @@
 
       insSelectedRowIds.forEach(id => {
         const req = INSURANCE_REQUESTS.find(r => r.id === id);
-        if (req) {
+        if (req && isInsuranceRequestCancellable(req)) {
           req.status = 'Approved';
-          req.approvedBy = 'Satvinder Sir (Manager)';
-          req.verifiedBy = 'Satvinder Sir';
+          req.approvedBy = 'Robert Downey Jr. (Manager)';
+          req.verifiedBy = 'Robert Downey Jr.';
           req.approvedDate = nowStr;
-          req.managerRemarks = (req.managerRemarks && req.managerRemarks !== '—') ? req.managerRemarks : 'Bulk Approved by Manager (Satvinder Sir)';
+          req.managerRemarks = (req.managerRemarks && req.managerRemarks !== '—') ? req.managerRemarks : 'Bulk Approved by Manager (Robert Downey Jr.)';
           if (!req.activityLog) req.activityLog = [];
           req.activityLog.push({
             time: nowStr,
-            actor: 'Satvinder Sir (Manager)',
+            actor: 'Robert Downey Jr. (Manager)',
             action: 'Bulk Management Approved',
             desc: 'Request bulk approved by Manager for accounts refund processing.'
           });
+          if (typeof addLmsNotification === 'function') {
+            addLmsNotification({
+              targetRole: 'Accounts Team',
+              title: 'Insurance Refund Request Approved',
+              message: `${req.id} · Loan #${req.loanId} (${req.customerName}) · Bulk approved ₹${Number(req.amount || 0).toLocaleString('en-IN')} — Ready for Accounts payout.`,
+              reqId: req.id,
+              loanId: req.loanId
+            });
+          }
           approvedCount++;
         }
       });
@@ -14749,7 +15223,7 @@
         const req = INSURANCE_REQUESTS.find(r => r.id === id);
         if (req) {
           req.status = 'Not Approved';
-          req.verifiedBy = 'Satvinder Sir (Not Approved)';
+          req.verifiedBy = 'Robert Downey Jr. (Not Approved)';
           req.approvedBy = '—';
           req.approvedDate = '—';
           req.remarks = reason || 'Not approved during bulk manager review. Returned to Grievance.';
@@ -14757,7 +15231,7 @@
           if (!req.activityLog) req.activityLog = [];
           req.activityLog.push({
             time: nowStr,
-            actor: 'Satvinder Sir (Manager)',
+            actor: 'Robert Downey Jr. (Manager)',
             action: 'Bulk Management Not Approved',
             desc: `Bulk marked as Not Approved. Reason: ${req.managerRemarks}`
           });
@@ -14771,13 +15245,22 @@
       showToast(`⚠️ Marked ${rejectedCount} request(s) as Not Approved and returned to Grievance.`);
     }
 
+    function maskConfidentialValue(val, visibleTail = 4) {
+      if (!val || val === '—' || val === '-') return val || '—';
+      const s = String(val).trim();
+      if (s.includes('*')) return s;
+      if (s.length <= visibleTail) return '*'.repeat(s.length);
+      return '*'.repeat(s.length - visibleTail) + s.slice(-visibleTail);
+    }
+
     function formatInsPhone(phone) {
-      if (!phone || phone === '—') return '—';
-      const digits = String(phone).replace(/\D/g, '');
+      if (!phone || phone === '—' || phone === '-') return phone || '—';
+      const s = String(phone).trim();
+      const digits = s.replace(/\D/g, '');
       if (digits.length >= 10) {
         return digits.slice(-10);
       }
-      return digits || phone;
+      return digits || s;
     }
 
     function renderInsuranceTable() {
@@ -14789,11 +15272,11 @@
       // 0. Active User Role Persona Queue (when no specific status card or quick filter is forced)
       if (insActiveStatusCard === 'ALL' && insQuickFilter === 'ALL') {
         if (insActivePersona === 'MANAGEMENT') {
-          // Manager queue: Pending Approval and Resubmitted requests
-          list = list.filter(r => r.status === 'Pending Approval' || r.status === 'Resubmitted');
+          // Manager queue: Pending Approval, Resubmitted, and Cancelled (retained in tabular summary)
+          list = list.filter(r => r.status === 'Pending Approval' || r.status === 'Resubmitted' || r.status === 'Cancelled');
         } else if (insActivePersona === 'ACCOUNTS') {
-          // Accounts queue: Pending Refund, Approved, Resubmitted
-          list = list.filter(r => r.status === 'Approved' || r.status === 'Pending Refund');
+          // Accounts queue: Pending Refund, Approved, and Cancelled (retained in tabular summary)
+          list = list.filter(r => r.status === 'Approved' || r.status === 'Pending Refund' || r.status === 'Cancelled');
         }
       }
 
@@ -14837,6 +15320,8 @@
           list = list.filter(r => r.status === 'Declined' || r.status === 'Not Approved' || r.status === 'Declined / Returned');
         } else if (filterStatus === 'Pending Refund') {
           list = list.filter(r => r.status === 'Pending Refund' || r.status === 'Approved');
+        } else if (filterStatus === 'Cancelled') {
+          list = list.filter(r => r.status === 'Cancelled');
         } else if (filterStatus === 'Refunded') {
           list = list.filter(r => r.status === 'Refunded' || r.status === 'Complete');
         } else {
@@ -14898,23 +15383,28 @@
           if (r.status === 'Approved' || r.status === 'Pending Refund') badgeClass = 'pending_refund';
           else if (r.status === 'Refunded' || r.status === 'Complete') badgeClass = 'refunded';
           else if (r.status === 'Declined' || r.status === 'Not Approved' || r.status === 'Declined / Returned') badgeClass = 'declined';
+          else if (r.status === 'Cancelled') badgeClass = 'cancelled';
 
           const isChecked = insSelectedRowIds.has(r.id);
           const approvedByDisplay = (r.approvedBy && r.approvedBy !== '—') ? r.approvedBy : ((r.verifiedBy && r.verifiedBy !== '—') ? r.verifiedBy : '—');
           const hasCflProof = r.refundProofDoc && r.refundProofDoc !== '—';
+          const canCancel = isInsuranceRequestCancellable(r);
 
           return `
-            <tr style="border-bottom: 1px solid #F1F5F9; transition: background 0.15s ease;">
+            <tr style="border-bottom: 1px solid #F1F5F9; transition: background 0.15s ease; ${r.status === 'Cancelled' ? 'background: #FAFAFA;' : ''}">
               <!-- 1. Checkbox Column (Figma Image 2) -->
               <td style="text-align: center; vertical-align: middle; padding: 12px 8px;">
                 <input type="checkbox" class="ins-row-checkbox" value="${r.id}" ${isChecked ? 'checked' : ''} onchange="toggleInsuranceRowSelect('${r.id}', this.checked)" style="width: 15px; height: 15px; cursor: pointer; accent-color: #1E293B;">
               </td>
 
-              <!-- 2. Actions: Edit Action Button (Figma Image 2 - Opens Popup) -->
-              <td style="text-align: center; vertical-align: middle; padding: 12px 8px;">
-                <button type="button" class="ins-action-edit-btn" onclick="openManagementReviewModal('${r.id}')" title="Edit / Update request ${r.id}" style="background: none; border: none; padding: 5px; cursor: pointer; color: #2563EB; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; transition: background 0.15s ease;" onmouseover="this.style.background='#EFF6FF'" onmouseout="this.style.background='none'">
-                  <i data-lucide="square-pen" style="width: 15px; height: 15px; color: #2563EB;"></i>
-                </button>
+              <!-- 2. Actions: Edit & Cancel Request (Allowed at all stages before Refund Confirmed) -->
+              <td style="text-align: center; vertical-align: middle; padding: 12px 8px; white-space: nowrap;">
+                <div style="display: inline-flex; align-items: center; gap: 4px;">
+                  <button type="button" class="ins-action-edit-btn" onclick="openManagementReviewModal('${r.id}')" title="Edit / Update request ${r.id}" style="background: none; border: none; padding: 5px; cursor: pointer; color: #2563EB; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; transition: background 0.15s ease;" onmouseover="this.style.background='#EFF6FF'" onmouseout="this.style.background='none'">
+                    <i data-lucide="square-pen" style="width: 15px; height: 15px; color: #2563EB;"></i>
+                  </button>
+                  ${canCancel ? `<button type="button" class="ins-action-cancel-btn" onclick="openCancelInsRequestModal('${r.id}')" title="Cancel cancellation request (Customer stays & keeps policy)" style="background: none; border: none; padding: 5px; cursor: pointer; color: #DC2626; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; transition: background 0.15s ease;" onmouseover="this.style.background='#FEF2F2'" onmouseout="this.style.background='none'"><i data-lucide="ban" style="width: 14px; height: 14px; color: #DC2626;"></i></button>` : ''}
+                </div>
               </td>
 
               <!-- 3. Loan Id -->
@@ -14942,9 +15432,12 @@
                 <span style="font-size: 12.5px; color: #334155; font-weight: 500;">${r.company || 'Care'}</span>
               </td>
 
-              <!-- 8. Policy Number -->
+              <!-- 8. Policy Number + Policy Attachment Eye Icon -->
               <td style="vertical-align: middle; padding: 12px 14px; white-space: nowrap;">
-                <span style="font-size: 12px; color: #334155; font-family: monospace;">${r.policyNumber || '—'}</span>
+                <div style="display: inline-flex; align-items: center; gap: 6px;">
+                  <span style="font-size: 12px; color: #334155; font-family: monospace;">${r.policyNumber || '—'}</span>
+                  ${r.policyNumber ? `<button type="button" onclick="previewMainPolicyDocument('${r.id}')" title="Open Policy Document Attachment" style="background: none; border: none; cursor: pointer; color: #2563EB; padding: 2px; display: inline-flex; align-items: center;"><i data-lucide="eye" style="width: 14px; height: 14px; color: #2563EB;"></i></button>` : ''}
+                </div>
               </td>
 
               <!-- 9. Refund Proof From Insurance Company -->
@@ -14959,6 +15452,11 @@
                 <span style="font-size: 12.5px; color: #475569;">${r.type || 'Health & EMI Insurance'}</span>
               </td>
 
+              <!-- 11a. Insurance Premium Amount -->
+              <td style="vertical-align: middle; padding: 12px 14px; white-space: nowrap;">
+                <span style="font-size: 12.5px; font-weight: 600; color: #334155;">₹${(parseFloat(r.premiumAmount || r.amount) || 0).toLocaleString('en-IN')}</span>
+              </td>
+
               <!-- 11. Refund Amount -->
               <td style="vertical-align: middle; padding: 12px 14px; white-space: nowrap;">
                 <span style="font-size: 13px; font-weight: 700; color: #0F172A;">₹${(parseFloat(r.amount) || 0).toLocaleString('en-IN')}</span>
@@ -14966,7 +15464,7 @@
 
               <!-- 12. Created By -->
               <td style="vertical-align: middle; padding: 12px 14px; white-space: nowrap;">
-                <span style="font-size: 12.5px; color: #475569;">${r.raisedBy ? r.raisedBy.split('(')[0].trim() : 'Harvey Specter'}</span>
+                <span style="font-size: 12.5px; color: #475569;">${r.raisedBy ? r.raisedBy.split('(')[0].trim() : 'Morgan Freeman'}</span>
               </td>
 
               <!-- 13. Customer Request Date -->
@@ -15111,18 +15609,27 @@
       INSURANCE_REQUESTS.forEach(req => {
         if (insSelectedRowIds.has(req.id) && (req.status === 'Pending Approval' || req.status === 'Resubmitted')) {
           req.status = 'Approved'; // moves to Pending Refund (Accounts queue)
-          req.approvedBy = 'Satvinder Sir (Manager)';
+          req.approvedBy = 'Robert Downey Jr. (Manager)';
           req.approvedDate = nowStr;
-          req.verifiedBy = 'Satvinder Sir (Bulk Approved)';
+          req.verifiedBy = 'Robert Downey Jr. (Bulk Approved)';
           req.managerRemarks = 'Auto bulk approved';
           req.remarks = 'Auto bulk approved';
           if (!req.activityLog) req.activityLog = [];
           req.activityLog.push({
             time: nowStr,
-            actor: 'Satvinder Sir (Manager)',
+            actor: 'Robert Downey Jr. (Manager)',
             action: 'Bulk Approval Granted',
             desc: 'Auto bulk approved by Manager.'
           });
+          if (typeof addLmsNotification === 'function') {
+            addLmsNotification({
+              targetRole: 'Accounts Team',
+              title: 'Insurance Refund Request Approved',
+              message: `${req.id} · Loan #${req.loanId} (${req.customerName}) · Bulk approved ₹${Number(req.amount || 0).toLocaleString('en-IN')} — Ready for Accounts payout.`,
+              reqId: req.id,
+              loanId: req.loanId
+            });
+          }
           approvedCount++;
         }
       });
@@ -15184,13 +15691,13 @@
         },
         {
           title: 'Management Approved',
-          meta: `Satvinder Sir (Management) 2025-07-03 | 02:22 PM`,
+          meta: `Robert Downey Jr. (Management) 2025-07-03 | 02:22 PM`,
           comment: 'Approved'
         },
         {
           title: 'Refund Confirmation Dispatched',
           meta: `Priya (Grievance) 2025-07-03 | 02:22 PM`,
-          comment: `Customer refund confirmation notice dispatched to ${req.customerEmail || 'vikram.sethi@gmail.com'}.`
+          comment: `Customer refund confirmation notice dispatched to ${req.customerEmail || 'sidharth.m@gmail.com'}.`
         },
         {
           title: 'Confirmation Mail Send',
@@ -15398,7 +15905,7 @@
       document.querySelectorAll('.ins-kpi-card').forEach(c => c.classList.remove('selected'));
       updatePersonaUI();
       renderInsuranceTable();
-      const roleName = role === 'LEGAL' ? 'Grievance' : role === 'MANAGEMENT' ? 'Manager (Satvinder Sir)' : role === 'ACCOUNTS' ? 'Accounts' : 'All Roles';
+      const roleName = role === 'LEGAL' ? 'Grievance' : role === 'MANAGEMENT' ? 'Manager (Robert Downey Jr.)' : role === 'ACCOUNTS' ? 'Accounts' : 'All Roles';
       showToast(`Switched active user role to: ${roleName}`);
     }
 
@@ -15453,23 +15960,23 @@
           badge.className = 'ins-role-tag ins-tag-legal';
         }
         if (topRoleIcon) topRoleIcon.textContent = '⚖️';
-        if (topRoleLabel) topRoleLabel.textContent = 'Grievance (Harvey Specter)';
+        if (topRoleLabel) topRoleLabel.textContent = 'Grievance (Morgan Freeman)';
         if (pills.LEGAL) pills.LEGAL.className = 'ins-persona-pill ins-pill-legal active';
         if (dropItems.LEGAL) dropItems.LEGAL.classList.add('active');
-        if (nameEl) nameEl.textContent = 'Harvey Specter';
+        if (nameEl) nameEl.textContent = 'Morgan Freeman';
         if (roleEl) roleEl.textContent = 'Grievance & Compliance Officer';
         if (avatarEl) avatarEl.textContent = 'HS';
         if (avatarWrap) avatarWrap.style.background = '#0F5C56';
       } else if (insActivePersona === 'MANAGEMENT') {
         if (badge) {
-          badge.textContent = '👔 Manager (Satvinder Sir)';
+          badge.textContent = '👔 Manager (Robert Downey Jr.)';
           badge.className = 'ins-role-tag ins-tag-mgr';
         }
         if (topRoleIcon) topRoleIcon.textContent = '👔';
-        if (topRoleLabel) topRoleLabel.textContent = 'Manager (Satvinder Sir)';
+        if (topRoleLabel) topRoleLabel.textContent = 'Manager (Robert Downey Jr.)';
         if (pills.MANAGEMENT) pills.MANAGEMENT.className = 'ins-persona-pill ins-pill-mgr active-mgr';
         if (dropItems.MANAGEMENT) dropItems.MANAGEMENT.classList.add('active');
-        if (nameEl) nameEl.textContent = 'Satvinder Sir';
+        if (nameEl) nameEl.textContent = 'Robert Downey Jr.';
         if (roleEl) roleEl.textContent = 'Management Approver';
         if (avatarEl) avatarEl.textContent = 'SS';
         if (avatarWrap) avatarWrap.style.background = '#7C3AED';
@@ -15479,10 +15986,10 @@
           badge.className = 'ins-role-tag ins-tag-acc';
         }
         if (topRoleIcon) topRoleIcon.textContent = '💳';
-        if (topRoleLabel) topRoleLabel.textContent = 'Accounts (Anjali Divecha)';
+        if (topRoleLabel) topRoleLabel.textContent = 'Accounts (Scarlett Johansson)';
         if (pills.ACCOUNTS) pills.ACCOUNTS.className = 'ins-persona-pill ins-pill-acc active-acc';
         if (dropItems.ACCOUNTS) dropItems.ACCOUNTS.classList.add('active');
-        if (nameEl) nameEl.textContent = 'Anjali Divecha';
+        if (nameEl) nameEl.textContent = 'Scarlett Johansson';
         if (roleEl) roleEl.textContent = 'Accounts & Disbursement Officer';
         if (avatarEl) avatarEl.textContent = 'AD';
         if (avatarWrap) avatarWrap.style.background = '#2563EB';
@@ -15658,7 +16165,7 @@
       if (topPhone) topPhone.value = formatInsPhone(req.customerPhone || '9819033412');
 
       const raisedEl = document.getElementById('mgrDetailRaisedBy');
-      if (raisedEl) raisedEl.value = req.raisedBy || 'Harvey Specter (Grievance)';
+      if (raisedEl) raisedEl.value = req.raisedBy || 'Morgan Freeman (Grievance)';
 
       const custReqDateEl = document.getElementById('mgrDetailCustReqDateTime');
       if (custReqDateEl) custReqDateEl.value = req.customerRequestDate || (req.requestDate ? req.requestDate : '24 Sep 2026, 09:40 AM');
@@ -15771,6 +16278,9 @@
       const remInput = document.getElementById('mgrRemarksInput');
       if (remInput) remInput.value = '';
 
+      const cancelMgrBtn = document.getElementById('btnMgrCancelInsReq');
+      if (cancelMgrBtn) cancelMgrBtn.style.display = isInsuranceRequestCancellable(req) ? 'inline-flex' : 'none';
+
       document.getElementById('modalManagementReview').classList.add('active');
       if (window.lucide) window.lucide.createIcons();
     }
@@ -15809,14 +16319,14 @@
       // If all active policies are declined
       if (!isApprovedButton || rejectedKeys.length === activeKeys.length) {
         req.status = 'Declined';
-        req.verifiedBy = 'Satvinder Sir (Declined)';
+        req.verifiedBy = 'Robert Downey Jr. (Declined)';
         req.approvedBy = '—';
         req.approvedDate = '—';
         req.remarks = remarks || 'Policy refund request declined by Management.';
         req.managerRemarks = req.remarks;
         req.activityLog.push({
           time: nowStr,
-          actor: 'Satvinder Sir (Management)',
+          actor: 'Robert Downey Jr. (Management)',
           action: 'Management Declined',
           desc: `Policy refund declined (${activeKeys.map(k => mgrTypeLabels[k]).join(', ')}). Reason: ${req.remarks}.`
         });
@@ -15846,14 +16356,14 @@
       const totalApprovedAmt = approvedKeys.reduce((sum, k) => sum + (mgrRowAmounts[k] || 0), 0);
       if (totalApprovedAmt > 0) req.amount = totalApprovedAmt;
       req.status = 'Pending Refund';
-      req.verifiedBy = 'Satvinder Sir (Approved)';
-      req.approvedBy = 'Satvinder Sir';
+      req.verifiedBy = 'Robert Downey Jr. (Approved)';
+      req.approvedBy = 'Robert Downey Jr.';
       req.approvedDate = nowStr;
       req.remarks = remarks || 'Approved for refund by Management';
       req.managerRemarks = req.remarks;
       req.activityLog.push({
         time: nowStr,
-        actor: 'Satvinder Sir (Management)',
+        actor: 'Robert Downey Jr. (Management)',
         action: 'Management Approval Granted',
         desc: `Approved refund of ₹${req.amount.toLocaleString('en-IN')} across policy line(s) [${approvedKeys.map(k => `${mgrTypeLabels[k]}: ₹${mgrRowAmounts[k]}`).join(', ')}]. Remarks: ${remarks || 'Approved'}. Forwarded to Accounts for payout.`
       });
@@ -15882,7 +16392,16 @@
 
       insCurrentPage = 1;
       renderInsuranceTable();
-      showToast(`Request ${req.ticketId || id} approved and moved to Pending Refund.`);
+      if (typeof addLmsNotification === 'function') {
+        addLmsNotification({
+          targetRole: 'Accounts Team',
+          title: 'Insurance Refund Request Approved',
+          message: `${req.id} · Loan #${req.loanId} (${req.customerName}) · Approved ₹${Number(req.amount || 0).toLocaleString('en-IN')} (${req.policyNumber || 'Policy'}) — Ready for Accounts payout.`,
+          reqId: req.id,
+          loanId: req.loanId
+        });
+      }
+      showToast(`Request ${req.ticketId || id} approved! Accounts Team notified in LMS Notification Center.`);
     }
 
     /* Policy item helper for multi-tier requests */
@@ -16131,6 +16650,8 @@
       if (!req) return;
 
       document.getElementById('accRefundRequestId').value = req.id;
+      const cancelAccBtn = document.getElementById('btnAccCancelInsReq');
+      if (cancelAccBtn) cancelAccBtn.style.display = isInsuranceRequestCancellable(req) ? 'inline-flex' : 'none';
 
       // Top Row 1: 4 Fields (LOAN ID, CUSTOMER NAME, PHONE NUMBER, RAISED BY)
       const loanEl = document.getElementById('accDetailLoanId');
@@ -16140,7 +16661,7 @@
       const phoneEl = document.getElementById('accDetailCustPhone');
       if (phoneEl) phoneEl.value = formatInsPhone(req.customerPhone || '9819033412');
       const raisedEl = document.getElementById('accDetailRaisedBy');
-      if (raisedEl) raisedEl.value = req.raisedBy || 'Harvey Specter (Grievance)';
+      if (raisedEl) raisedEl.value = req.raisedBy || 'Morgan Freeman (Grievance)';
 
       // Top Row 2: CUSTOMER REQUEST DATE
       const custReqDateEl = document.getElementById('accDetailCustReqDateTime');
@@ -16174,8 +16695,8 @@
         });
 
       if (bankNameEl) bankNameEl.value = bankInfo.bank;
-      if (ifscEl) ifscEl.value = bankInfo.ifsc;
-      if (accNoEl) accNoEl.value = bankInfo.acc;
+      if (ifscEl) ifscEl.value = maskConfidentialValue(bankInfo.ifsc, 4);
+      if (accNoEl) accNoEl.value = maskConfidentialValue(bankInfo.acc, 4);
 
       // Reset uploaded files for this session
       accPayoutFiles = {};
@@ -16210,7 +16731,13 @@
                 ${typeName}
               </td>
               <td style="padding: 10px 14px; font-size: 12px; color: #0F172A; font-family: monospace;">
-                ${polNo}
+                <div style="display: inline-flex; align-items: center; gap: 6px;">
+                  <span>${polNo}</span>
+                  <button type="button" onclick="viewPolicyDocByNumber('${escapeHTML(polNo)}', '${escapeHTML(typeName)}')" title="Open Policy Document"
+                    style="background: none; border: none; cursor: pointer; color: #2563EB; padding: 2px; display: inline-flex; align-items: center;">
+                    <i data-lucide="eye" style="width: 13px; height: 13px; color: #2563EB;"></i>
+                  </button>
+                </div>
               </td>
               <td style="padding: 10px 14px; font-size: 12.5px; font-weight: 600; color: #0F172A;">
                 ${amt}
@@ -16294,7 +16821,7 @@
           acc: `50100${cleanLoanId.replace(/[^0-9]/g, '') || '9284719203'}`
         });
       const bankTextEl = document.getElementById('recPayBankText');
-      if (bankTextEl) bankTextEl.innerHTML = `<strong>${bankInfo.bank}</strong> • A/c: ${bankInfo.acc} • IFSC: ${bankInfo.ifsc}`;
+      if (bankTextEl) bankTextEl.innerHTML = `<strong>${bankInfo.bank}</strong> • A/c: ${maskConfidentialValue(bankInfo.acc, 4)} • IFSC: ${maskConfidentialValue(bankInfo.ifsc, 4)}`;
 
       // Reset / populate inputs
       recPayReceiptFile = null;
@@ -16704,7 +17231,7 @@
 
       req.activityLog.push({
         time: nowStr,
-        actor: 'Anjali Divecha (Accounts)',
+        actor: 'Scarlett Johansson (Accounts)',
         action: 'Individual Payout Recorded',
         desc: `Recorded bank payout for [${policy.type} (${policy.policyNumber || policy.policy})]. Mode: ${mode}, UTR: ${utr}, Net: ${net.toLocaleString('en-IN')}, Receipt: ${receiptDocName}.`
       });
@@ -16784,15 +17311,15 @@
       req.status = 'Refunded';
       req.refundDate = nowStr;
       req.paymentRef = utrList.join(', ');
-      req.refundedBy = 'Anjali Divecha (Accounts)';
+      req.refundedBy = 'Scarlett Johansson (Accounts)';
       req.verifiedBy = 'Priya Khalas';
-      req.approvedBy = req.approvedBy && req.approvedBy !== '—' ? req.approvedBy : 'Satvinder Sir';
+      req.approvedBy = req.approvedBy && req.approvedBy !== '—' ? req.approvedBy : 'Robert Downey Jr.';
       req.accountsRemarks = accRemarks || `All individual refund payouts credited (Total: ${totalNet.toLocaleString('en-IN')}) via UTR: ${req.paymentRef}.`;
       req.refundProofDoc = policies[0]?.payment?.receiptDoc || 'cfl_bank_refund_utr_receipt.pdf';
 
       req.activityLog.push({
         time: nowStr,
-        actor: 'Anjali Divecha (Accounts)',
+        actor: 'Scarlett Johansson (Accounts)',
         action: 'All Payouts Settled & Confirmed',
         desc: `Completed settlement for all ${policies.length} insurance line(s). Total Net Payout: ${totalNet.toLocaleString('en-IN')}. UTRs: ${req.paymentRef}. Accounts Remarks: ${req.accountsRemarks}. Legal notified to send final confirmation.`
       });
@@ -16818,7 +17345,7 @@
       req.accountsRemarks = remarks;
       req.activityLog.push({
         time: nowStr,
-        actor: 'Anjali Divecha (Accounts)',
+        actor: 'Scarlett Johansson (Accounts)',
         action: 'Sent to Grievance Department',
         desc: `Request returned to Grievance Team for document/endorsement re-validation. Accounts Remarks: ${remarks}`
       });
@@ -16833,7 +17360,7 @@
       const id = document.getElementById('accRefundRequestId').value;
       const remarks = document.getElementById('accRemarksInput').value.trim();
       if (!remarks) {
-        showToast('⚠️ Mandatory: Please enter remarks explaining why request is being returned to Manager (Satvinder Sir).');
+        showToast('⚠️ Mandatory: Please enter remarks explaining why request is being returned to Manager (Robert Downey Jr.).');
         return;
       }
       const req = INSURANCE_REQUESTS.find(r => r.id === id);
@@ -16844,15 +17371,15 @@
       req.accountsRemarks = remarks;
       req.activityLog.push({
         time: nowStr,
-        actor: 'Anjali Divecha (Accounts)',
-        action: 'Sent to Management (Satvinder Sir)',
+        actor: 'Scarlett Johansson (Accounts)',
+        action: 'Sent to Management (Robert Downey Jr.)',
         desc: `Request returned to Manager for recalculation/re-approval. Accounts Remarks: ${remarks}`
       });
 
       closeInsuranceModal('modalAccountsRefund');
       updateInsuranceKPIs();
       renderInsuranceTable();
-      showToast(`✓ Request ${id} returned to Manager (Satvinder Sir) with remarks.`);
+      showToast(`✓ Request ${id} returned to Manager (Robert Downey Jr.) with remarks.`);
     }
 
     /* Grievance Final Confirmation (Story 1 & 4) */
@@ -17052,6 +17579,154 @@
       if (window.lucide) window.lucide.createIcons();
     }
 
+    /* =========================================================
+       LMS NOTIFICATION CENTER (Insurance Refund Request Alerts)
+    ========================================================= */
+    let LMS_NOTIFICATIONS = [
+      {
+        id: 'notif-seed-1',
+        targetRole: 'Manager',
+        title: 'Pending Insurance Refund Request',
+        message: 'INS-REQ-1028 · Loan #567890 (Anushka Sharma) · Bundle Care/Acko/OPD — ₹9,600 awaiting Manager approval.',
+        reqId: 'INS-REQ-1028',
+        loanId: '567890',
+        time: 'Today, 10:45 AM',
+        unread: true
+      },
+      {
+        id: 'notif-seed-2',
+        targetRole: 'Accounts Team',
+        title: 'Approved Refund Awaiting Payout',
+        message: 'INS-REQ-1012 · Loan #338813 (Priyanka Chopra) · Approved ₹2,400 — Ready for Accounts payout.',
+        reqId: 'INS-REQ-1012',
+        loanId: '338813',
+        time: 'Today, 09:30 AM',
+        unread: true
+      }
+    ];
+    let lmsNotifRoleFilter = 'ALL';
+
+    function addLmsNotification(opts) {
+      if (!opts) return;
+      const now = new Date();
+      const timeStr = now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+      LMS_NOTIFICATIONS.unshift({
+        id: 'notif-' + Date.now() + '-' + Math.floor(Math.random() * 1000),
+        targetRole: opts.targetRole || 'Manager',
+        title: opts.title || 'Insurance Update',
+        message: opts.message || '',
+        reqId: opts.reqId || '',
+        loanId: opts.loanId || '',
+        time: `Today, ${timeStr}`,
+        unread: true
+      });
+      renderLmsNotifications();
+    }
+
+    function toggleLmsNotificationCenter(e) {
+      if (e) e.stopPropagation();
+      const panel = document.getElementById('lmsNotificationPanel');
+      if (!panel) return;
+      const isOpen = (panel.style.display === 'flex');
+      panel.style.display = isOpen ? 'none' : 'flex';
+      if (!isOpen) renderLmsNotifications();
+    }
+
+    function setLmsNotifFilter(role) {
+      lmsNotifRoleFilter = role || 'ALL';
+      document.querySelectorAll('#lmsNotifRoleFilterBar .lms-notif-filter').forEach(btn => {
+        const active = btn.getAttribute('data-role') === lmsNotifRoleFilter;
+        btn.style.background = active ? '#0F172A' : '#FFFFFF';
+        btn.style.color = active ? '#FFFFFF' : '#475569';
+        btn.style.borderColor = active ? '#CBD5E1' : '#E2E8F0';
+      });
+      renderLmsNotifications();
+    }
+
+    function markAllLmsNotificationsRead() {
+      LMS_NOTIFICATIONS.forEach(n => { n.unread = false; });
+      renderLmsNotifications();
+      if (typeof showToast === 'function') showToast('All LMS notifications marked as read.');
+    }
+
+    function openInsuranceRequestFromNotif(reqId, notifId) {
+      const n = LMS_NOTIFICATIONS.find(x => x.id === notifId);
+      if (n) n.unread = false;
+      renderLmsNotifications();
+      const panel = document.getElementById('lmsNotificationPanel');
+      if (panel) panel.style.display = 'none';
+
+      const secBtn = document.getElementById('railItemSecurity');
+      if (secBtn && typeof switchRailItem === 'function') switchRailItem(secBtn, 'security');
+      const insTab = document.getElementById('compTab-insurance');
+      if (insTab) insTab.click();
+
+      const req = INSURANCE_REQUESTS.find(r => r.id === reqId);
+      if (!req) return;
+      if (req.status === 'Pending Refund' || req.status === 'Approved') {
+        openAccountsRefundModal(req.id);
+      } else {
+        openManagementReviewModal(req.id);
+      }
+    }
+
+    function renderLmsNotifications() {
+      const unreadCount = LMS_NOTIFICATIONS.filter(n => n.unread).length;
+      const badge = document.querySelector('#dashNotificationBtn .dash-icon-badge');
+      if (badge) {
+        badge.textContent = String(unreadCount);
+        badge.style.display = unreadCount > 0 ? 'inline-flex' : 'none';
+      }
+      const btn = document.getElementById('dashNotificationBtn');
+      if (btn) btn.title = `${unreadCount} unread notifications — LMS Notification Center`;
+
+      const pill = document.getElementById('lmsNotifPanelUnreadPill');
+      if (pill) pill.textContent = `${unreadCount} New`;
+
+      const listEl = document.getElementById('lmsNotificationList');
+      if (!listEl) return;
+
+      const items = LMS_NOTIFICATIONS.filter(n => lmsNotifRoleFilter === 'ALL' || n.targetRole === lmsNotifRoleFilter);
+      if (items.length === 0) {
+        listEl.innerHTML = `<div style="padding: 28px 16px; text-align: center; font-size: 12.5px; color: #64748B;">No notifications for this filter.</div>`;
+        return;
+      }
+
+      listEl.innerHTML = items.map(n => {
+        const roleBg = n.targetRole === 'Manager' ? '#FEF3C7' : '#F3E8FF';
+        const roleColor = n.targetRole === 'Manager' ? '#B45309' : '#7E22CE';
+        return `
+          <div onclick="openInsuranceRequestFromNotif('${escapeHTML(n.reqId)}', '${escapeHTML(n.id)}')"
+            style="padding: 12px 16px; border-bottom: 1px solid #F1F5F9; cursor: pointer; background: ${n.unread ? '#F8FAFF' : '#FFFFFF'}; transition: background 0.15s;"
+            onmouseover="this.style.background='#F1F5F9'" onmouseout="this.style.background='${n.unread ? '#F8FAFF' : '#FFFFFF'}'">
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 4px;">
+              <span style="font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 99px; background: ${roleBg}; color: ${roleColor};">For: ${escapeHTML(n.targetRole)}</span>
+              <span style="font-size: 11px; color: #94A3B8; display: inline-flex; align-items: center; gap: 5px;">
+                ${n.unread ? '<span style="width:7px;height:7px;border-radius:50%;background:#2563EB;display:inline-block;"></span>' : ''}
+                ${escapeHTML(n.time)}
+              </span>
+            </div>
+            <div style="font-size: 12.5px; font-weight: 700; color: #0F172A; margin-bottom: 2px;">${escapeHTML(n.title)}</div>
+            <div style="font-size: 12px; color: #475569; line-height: 1.4;">${escapeHTML(n.message)}</div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    document.addEventListener('click', function (e) {
+      const panel = document.getElementById('lmsNotificationPanel');
+      const btn = document.getElementById('dashNotificationBtn');
+      if (panel && panel.style.display === 'flex') {
+        if (!panel.contains(e.target) && (!btn || !btn.contains(e.target))) {
+          panel.style.display = 'none';
+        }
+      }
+    });
+
+    document.addEventListener('DOMContentLoaded', function () {
+      renderLmsNotifications();
+    });
+
     function viewPolicyDocByNumber(policyNo, companyName) {
       if (!policyNo || policyNo === '—' || policyNo.trim() === '') {
         showToast('⚠️ No active insurance policy number available for this row.');
@@ -17116,10 +17791,10 @@
       const reqId = data.id || 'INS-REQ-1009';
       const loanId = data.loanId || '102312';
       const ticketId = data.ticketId || 'TCK-10231';
-      const customerName = data.customerName || 'Amul Roy';
+      const customerName = data.customerName || 'Aamir Khan';
       const customerPhone = data.customerPhone || '+1 416 555 0101';
       const customerEmail = data.customerEmail || 'amul.roy@gmail.com';
-      const createdBy = data.raisedBy || 'Harvey Specter (Grievance)';
+      const createdBy = data.raisedBy || 'Morgan Freeman (Grievance)';
       const customerRequestDate = data.customerRequestDate || data.requestDate || new Date().toISOString().replace('T', ' ').substring(0, 16);
       const requestDate = data.requestDate || new Date().toISOString().replace('T', ' ').substring(0, 16);
       const intakeChannel = data.intakeChannel || 'insurance@chinmayfinlease.in';
@@ -17224,7 +17899,7 @@
                 </tr>
                 <tr>
                   <td colspan="2" style="padding:8px 8px 6px 8px; font-size:12px; color:#94A3B8; border-top:1px dashed #334155;">
-                    Customer Request Date: <strong style="color:#FFFFFF; font-family:monospace; display:inline-block; font-size:12px; margin-left:6px;">${customerRequestDate}</strong>
+                    Cancellation Request Date: <strong style="color:#FFFFFF; font-family:monospace; display:inline-block; font-size:12px; margin-left:6px;">${customerRequestDate}</strong>
                   </td>
                 </tr>
               </table>
@@ -17463,7 +18138,7 @@
       const refundDate = data.refundDate || new Date().toISOString().replace('T', ' ').substring(0, 16);
       const paymentRef = data.paymentRef && data.paymentRef !== '—' ? data.paymentRef : 'IMPSI626509486325';
       const bankName = data.bankName || 'HDFC Bank';
-      const accNo = data.accountNumber ? (data.accountNumber.startsWith('•') ? data.accountNumber : '••••' + data.accountNumber.slice(-4)) : '••••4719';
+      const accNo = data.accountNumber ? (data.accountNumber.includes('*') ? data.accountNumber : '****' + data.accountNumber.slice(-4)) : '****4719';
       const ifscCode = data.ifscCode || 'HDFC0001234';
       const totalAmount = data.totalAmount || data.amount || 3600;
       const refundProofDoc = data.refundProofDoc || 'cfl_bank_refund_utr_receipt.pdf';
@@ -17901,7 +18576,7 @@
         senderId: '1234',
         referenceId: '12324124',
         responseDateTime: '13-10-2026 00:01 AM',
-        responseBy: 'Rohan Verma',
+        responseBy: 'Robert Pattinson',
         department: 'Sales',
         updatedBy: '-',
         updatedAt: '14 Oct 2026 6:23 PM'
@@ -17918,9 +18593,9 @@
         senderId: '2344',
         referenceId: '456',
         responseDateTime: '12-10-2026 00:03 AM',
-        responseBy: 'Rohit Sharma',
+        responseBy: 'Mark Wahlberg',
         department: 'Sales',
-        updatedBy: 'Rohit Sharma',
+        updatedBy: 'Mark Wahlberg',
         updatedAt: '14 Oct 2026 5:14 PM'
       },
       {
@@ -17935,9 +18610,9 @@
         senderId: '6789',
         referenceId: '433',
         responseDateTime: '12-10-2026 00:03 AM',
-        responseBy: 'Rohit Sharma',
+        responseBy: 'Mark Wahlberg',
         department: 'Sales',
-        updatedBy: 'Rohit Sharma',
+        updatedBy: 'Mark Wahlberg',
         updatedAt: '14 Oct 2026 5:00 PM'
       },
       {
@@ -17952,7 +18627,7 @@
         senderId: '23445555',
         referenceId: 'ACK876878',
         responseDateTime: '13-10-2026 00:00 AM',
-        responseBy: 'Aarav Sharma',
+        responseBy: 'Ryan Gosling',
         department: 'Sales',
         updatedBy: '-',
         updatedAt: '15 Oct 2026 12:22 AM'
@@ -17969,9 +18644,9 @@
         senderId: '543',
         referenceId: '43',
         responseDateTime: '11-10-2026 00:02 AM',
-        responseBy: 'Vikram Malhotra',
+        responseBy: 'Liam Neeson',
         department: 'Sales',
-        updatedBy: 'Vikram Malhotra',
+        updatedBy: 'Liam Neeson',
         updatedAt: '14 Oct 2026 12:44 AM'
       },
       {
@@ -17986,9 +18661,9 @@
         senderId: '987',
         referenceId: '907',
         responseDateTime: '11-10-2026 00:01 AM',
-        responseBy: 'Sameer Joshi',
+        responseBy: 'Chris Pratt',
         department: 'Sales',
-        updatedBy: 'Sameer Joshi',
+        updatedBy: 'Chris Pratt',
         updatedAt: '14 Oct 2026 11:28 PM'
       },
       {
@@ -18003,7 +18678,7 @@
         senderId: '1243',
         referenceId: '5566677',
         responseDateTime: '13-10-2026 00:05 AM',
-        responseBy: 'Akhil Shah',
+        responseBy: 'Hugh Jackman',
         department: 'Sales',
         updatedBy: '-',
         updatedAt: '14 Oct 2026 7:17 PM'
@@ -18020,9 +18695,9 @@
         senderId: '8765',
         referenceId: '8765',
         responseDateTime: '07-10-2026 00:01 AM',
-        responseBy: 'Ayushi Patel',
+        responseBy: 'Emily Blunt',
         department: 'Sales',
-        updatedBy: 'Ayushi Patel',
+        updatedBy: 'Emily Blunt',
         updatedAt: '9 Oct 2026 12:20 AM'
       },
       {
@@ -18037,9 +18712,9 @@
         senderId: '87656',
         referenceId: '8767',
         responseDateTime: '07-10-2026 00:00 AM',
-        responseBy: 'Ayushi Patel',
+        responseBy: 'Emily Blunt',
         department: 'Sales',
-        updatedBy: 'Ayushi Patel',
+        updatedBy: 'Emily Blunt',
         updatedAt: '9 Oct 2026 10:48 PM'
       },
       {
@@ -18054,7 +18729,7 @@
         senderId: '4322434',
         referenceId: '433',
         responseDateTime: '07-10-2026 00:04 AM',
-        responseBy: 'Ayushi Patel',
+        responseBy: 'Emily Blunt',
         department: 'Sales',
         updatedBy: '-',
         updatedAt: '8 Oct 2026 11:07 PM'
@@ -18088,46 +18763,46 @@
         senderId: '9240221734',
         referenceId: 'A1009695851696137',
         responseDateTime: '01-10-2026 05:20 PM',
-        responseBy: 'Aarav Sharma',
+        responseBy: 'Ryan Gosling',
         department: 'Sales',
-        updatedBy: 'Aarav Sharma',
+        updatedBy: 'Ryan Gosling',
         updatedAt: '02 Oct 2026 10:15 AM'
       },
-      { receivedDateTime: '29-09-2026 11:15 AM', company: 'Chinmay', serviceProvider: 'MSG91', campaignType: 'SMS', complaintType: 'NDNC', channel: 'SMS', loanStage: 'REAPPLY', customerMobile: '918877665544', senderId: 'CP-CFLTD-S', referenceId: 'MSG-887766', responseDateTime: '30-09-2026 10:00 AM', responseBy: 'Rohan Verma', department: 'Sales', updatedBy: 'Rohan Verma', updatedAt: '30 Sep 2026 11:00 AM' },
-      { receivedDateTime: '28-09-2026 03:20 PM', company: 'Lenditt', serviceProvider: 'Exotel', campaignType: 'Dialer', complaintType: 'UCC', channel: 'Voice', loanStage: 'KYC PENDING', customerMobile: '919820012345', senderId: '6789', referenceId: 'EXO-98200', responseDateTime: '29-09-2026 04:00 PM', responseBy: 'Rohit Sharma', department: 'Collection', updatedBy: 'Rohit Sharma', updatedAt: '29 Sep 2026 04:30 PM' },
-      { receivedDateTime: '28-09-2026 01:10 PM', company: 'Chinmay', serviceProvider: 'tata Tele', campaignType: 'IVR', complaintType: 'NDNC', channel: 'Voice', loanStage: '-', customerMobile: '919712345678', senderId: '9240221734', referenceId: 'A100987654321', responseDateTime: '28-09-2026 05:00 PM', responseBy: 'Ayushi Patel', department: 'Operations', updatedBy: '-', updatedAt: '28 Sep 2026 05:15 PM' },
-      { receivedDateTime: '27-09-2026 10:45 AM', company: 'Lenditt', serviceProvider: 'MSG91', campaignType: 'SMS', complaintType: 'NDNC', channel: 'SMS', loanStage: 'DISBURSED', customerMobile: '919825098765', senderId: '2344', referenceId: 'ACK991122', responseDateTime: '27-09-2026 02:00 PM', responseBy: 'Sameer Joshi', department: 'Customer Support', updatedBy: 'Sameer Joshi', updatedAt: '27 Sep 2026 02:30 PM' },
-      { receivedDateTime: '26-09-2026 04:55 PM', company: 'Chinmay', serviceProvider: 'MSG91', campaignType: 'SMS', complaintType: 'UCC', channel: 'SMS', loanStage: 'BASIC DETAILS', customerMobile: '919879001122', senderId: 'CP-CFLTD-S', referenceId: 'MSG-987900', responseDateTime: '27-09-2026 11:00 AM', responseBy: 'Aarav Sharma', department: 'Sales', updatedBy: '-', updatedAt: '27 Sep 2026 11:30 AM' },
-      { receivedDateTime: '25-09-2026 09:30 AM', company: 'Lenditt', serviceProvider: 'tata Tele', campaignType: 'Dialer', complaintType: 'NDNC', channel: 'Voice', loanStage: 'REAPPLY', customerMobile: '919900112233', senderId: '543', referenceId: '4399', responseDateTime: '25-09-2026 01:15 PM', responseBy: 'Akhil Shah', department: 'Sales', updatedBy: 'Akhil Shah', updatedAt: '25 Sep 2026 01:45 PM' },
-      { receivedDateTime: '25-09-2026 12:00 PM', company: 'Chinmay', serviceProvider: 'Exotel', campaignType: 'Dialer', complaintType: 'UCC', channel: 'Voice', loanStage: '-', customerMobile: '919821234567', senderId: '1234', referenceId: 'EXO-98212', responseDateTime: '26-09-2026 09:30 AM', responseBy: 'Ayushi Patel', department: 'Sales', updatedBy: '-', updatedAt: '26 Sep 2026 10:00 AM' },
-      { receivedDateTime: '24-09-2026 02:15 PM', company: 'Lenditt', serviceProvider: 'MSG91', campaignType: 'IVR', complaintType: 'NDNC', channel: 'Voice', loanStage: 'BASIC DETAILS', customerMobile: '919833445566', senderId: '2344', referenceId: 'ACK778899', responseDateTime: '24-09-2026 05:40 PM', responseBy: 'Vikram Malhotra', department: 'Collection', updatedBy: 'Vikram Malhotra', updatedAt: '24 Sep 2026 06:00 PM' },
-      { receivedDateTime: '23-09-2026 11:00 AM', company: 'Chinmay', serviceProvider: 'tata Tele', campaignType: 'SMS', complaintType: 'NDNC', channel: 'SMS', loanStage: '-', customerMobile: '919766554433', senderId: 'CP-CFLTD-S', referenceId: 'TT-976655', responseDateTime: '23-09-2026 03:00 PM', responseBy: 'Rohan Verma', department: 'Sales', updatedBy: 'Rohan Verma', updatedAt: '23 Sep 2026 03:30 PM' },
-      { receivedDateTime: '22-09-2026 04:30 PM', company: 'Lenditt', serviceProvider: 'MSG91', campaignType: 'SMS', complaintType: 'UCC', channel: 'SMS', loanStage: 'REAPPLY', customerMobile: '919855667788', senderId: '2344', referenceId: 'MSG-985566', responseDateTime: '23-09-2026 10:00 AM', responseBy: 'Rohit Sharma', department: 'Sales', updatedBy: 'Rohit Sharma', updatedAt: '23 Sep 2026 10:30 AM' },
-      { receivedDateTime: '22-09-2026 01:20 PM', company: 'Chinmay', serviceProvider: 'Exotel', campaignType: 'Dialer', complaintType: 'NDNC', channel: 'Voice', loanStage: 'KYC PENDING', customerMobile: '919844332211', senderId: '1234', referenceId: 'EXO-98443', responseDateTime: '22-09-2026 04:00 PM', responseBy: 'Aarav Sharma', department: 'Operations', updatedBy: '-', updatedAt: '22 Sep 2026 04:20 PM' },
-      { receivedDateTime: '21-09-2026 10:15 AM', company: 'Lenditt', serviceProvider: 'tata Tele', campaignType: 'SMS', complaintType: 'NDNC', channel: 'SMS', loanStage: '-', customerMobile: '919933221100', senderId: '543', referenceId: '4388', responseDateTime: '21-09-2026 02:00 PM', responseBy: 'Sameer Joshi', department: 'Sales', updatedBy: 'Sameer Joshi', updatedAt: '21 Sep 2026 02:30 PM' },
-      { receivedDateTime: '20-09-2026 03:40 PM', company: 'Chinmay', serviceProvider: 'MSG91', campaignType: 'IVR', complaintType: 'UCC', channel: 'Voice', loanStage: 'BASIC DETAILS', customerMobile: '919811223344', senderId: 'CP-CFLTD-S', referenceId: 'MSG-981122', responseDateTime: '21-09-2026 11:30 AM', responseBy: 'Ayushi Patel', department: 'Customer Support', updatedBy: 'Ayushi Patel', updatedAt: '21 Sep 2026 12:00 PM' },
-      { receivedDateTime: '19-09-2026 09:50 AM', company: 'Lenditt', serviceProvider: 'Exotel', campaignType: 'Dialer', complaintType: 'NDNC', channel: 'Voice', loanStage: '-', customerMobile: '919866778899', senderId: '6789', referenceId: 'EXO-98667', responseDateTime: '19-09-2026 01:00 PM', responseBy: 'Akhil Shah', department: 'Sales', updatedBy: '-', updatedAt: '19 Sep 2026 01:30 PM' },
-      { receivedDateTime: '18-09-2026 02:00 PM', company: 'Chinmay', serviceProvider: 'tata Tele', campaignType: 'SMS', complaintType: 'NDNC', channel: 'SMS', loanStage: 'DISBURSED', customerMobile: '919877889900', senderId: '9240221734', referenceId: 'A100911223344', responseDateTime: '18-09-2026 05:00 PM', responseBy: 'Rohan Verma', department: 'Sales', updatedBy: 'Rohan Verma', updatedAt: '18 Sep 2026 05:30 PM' },
-      { receivedDateTime: '17-09-2026 11:30 AM', company: 'Lenditt', serviceProvider: 'MSG91', campaignType: 'SMS', complaintType: 'UCC', channel: 'SMS', loanStage: 'BASIC DETAILS', customerMobile: '919955443322', senderId: '2344', referenceId: 'MSG-995544', responseDateTime: '17-09-2026 03:15 PM', responseBy: 'Vikram Malhotra', department: 'Collection', updatedBy: 'Vikram Malhotra', updatedAt: '17 Sep 2026 03:45 PM' },
-      { receivedDateTime: '16-09-2026 04:10 PM', company: 'Chinmay', serviceProvider: 'MSG91', campaignType: 'IVR', complaintType: 'NDNC', channel: 'Voice', loanStage: '-', customerMobile: '919844556677', senderId: 'CP-CFLTD-S', referenceId: 'ACK665544', responseDateTime: '17-09-2026 10:00 AM', responseBy: 'Aarav Sharma', department: 'Sales', updatedBy: '-', updatedAt: '17 Sep 2026 10:30 AM' },
-      { receivedDateTime: '15-09-2026 10:00 AM', company: 'Lenditt', serviceProvider: 'tata Tele', campaignType: 'Dialer', complaintType: 'NDNC', channel: 'Voice', loanStage: 'REAPPLY', customerMobile: '919722334455', senderId: '543', referenceId: '4377', responseDateTime: '15-09-2026 02:00 PM', responseBy: 'Rohit Sharma', department: 'Sales', updatedBy: 'Rohit Sharma', updatedAt: '15 Sep 2026 02:30 PM' },
-      { receivedDateTime: '14-09-2026 03:15 PM', company: 'Chinmay', serviceProvider: 'Exotel', campaignType: 'SMS', complaintType: 'UCC', channel: 'SMS', loanStage: 'KYC PENDING', customerMobile: '919833221100', senderId: '1234', referenceId: 'EXO-98332', responseDateTime: '14-09-2026 06:00 PM', responseBy: 'Ayushi Patel', department: 'Operations', updatedBy: 'Ayushi Patel', updatedAt: '14 Sep 2026 06:30 PM' },
-      { receivedDateTime: '13-09-2026 09:20 AM', company: 'Lenditt', serviceProvider: 'MSG91', campaignType: 'SMS', complaintType: 'NDNC', channel: 'SMS', loanStage: '-', customerMobile: '919911223344', senderId: '2344', referenceId: 'MSG-991122', responseDateTime: '13-09-2026 01:00 PM', responseBy: 'Sameer Joshi', department: 'Sales', updatedBy: 'Sameer Joshi', updatedAt: '13 Sep 2026 01:30 PM' },
-      { receivedDateTime: '12-09-2026 02:40 PM', company: 'Chinmay', serviceProvider: 'tata Tele', campaignType: 'IVR', complaintType: 'NDNC', channel: 'Voice', loanStage: 'BASIC DETAILS', customerMobile: '919855443322', senderId: '9240221734', referenceId: 'A100899887766', responseDateTime: '12-09-2026 05:30 PM', responseBy: 'Akhil Shah', department: 'Customer Support', updatedBy: '-', updatedAt: '12 Sep 2026 06:00 PM' },
-      { receivedDateTime: '11-09-2026 11:10 AM', company: 'Lenditt', serviceProvider: 'Exotel', campaignType: 'Dialer', complaintType: 'UCC', channel: 'Voice', loanStage: '-', customerMobile: '919866554433', senderId: '6789', referenceId: 'EXO-98665', responseDateTime: '11-09-2026 03:00 PM', responseBy: 'Rohan Verma', department: 'Sales', updatedBy: 'Rohan Verma', updatedAt: '11 Sep 2026 03:30 PM' },
-      { receivedDateTime: '10-09-2026 04:00 PM', company: 'Chinmay', serviceProvider: 'MSG91', campaignType: 'SMS', complaintType: 'NDNC', channel: 'SMS', loanStage: 'REAPPLY', customerMobile: '919777889900', senderId: 'CP-CFLTD-S', referenceId: 'MSG-977788', responseDateTime: '11-09-2026 10:30 AM', responseBy: 'Vikram Malhotra', department: 'Sales', updatedBy: 'Vikram Malhotra', updatedAt: '11 Sep 2026 11:00 AM' },
-      { receivedDateTime: '09-09-2026 10:25 AM', company: 'Lenditt', serviceProvider: 'tata Tele', campaignType: 'SMS', complaintType: 'NDNC', channel: 'SMS', loanStage: 'DISBURSED', customerMobile: '919888990011', senderId: '543', referenceId: '4366', responseDateTime: '09-09-2026 02:00 PM', responseBy: 'Aarav Sharma', department: 'Collection', updatedBy: '-', updatedAt: '09 Sep 2026 02:30 PM' },
-      { receivedDateTime: '08-09-2026 03:30 PM', company: 'Chinmay', serviceProvider: 'Exotel', campaignType: 'Dialer', complaintType: 'UCC', channel: 'Voice', loanStage: 'BASIC DETAILS', customerMobile: '919922334455', senderId: '1234', referenceId: 'EXO-99223', responseDateTime: '08-09-2026 06:00 PM', responseBy: 'Rohit Sharma', department: 'Sales', updatedBy: 'Rohit Sharma', updatedAt: '08 Sep 2026 06:30 PM' },
-      { receivedDateTime: '07-09-2026 09:40 AM', company: 'Lenditt', serviceProvider: 'MSG91', campaignType: 'IVR', complaintType: 'NDNC', channel: 'Voice', loanStage: '-', customerMobile: '919844221100', senderId: '2344', referenceId: 'ACK554433', responseDateTime: '07-09-2026 01:15 PM', responseBy: 'Ayushi Patel', department: 'Operations', updatedBy: 'Ayushi Patel', updatedAt: '07 Sep 2026 01:45 PM' },
-      { receivedDateTime: '06-09-2026 02:10 PM', company: 'Chinmay', serviceProvider: 'tata Tele', campaignType: 'SMS', complaintType: 'NDNC', channel: 'SMS', loanStage: 'KYC PENDING', customerMobile: '919833110022', senderId: '9240221734', referenceId: 'A100877665544', responseDateTime: '06-09-2026 05:00 PM', responseBy: 'Sameer Joshi', department: 'Sales', updatedBy: 'Sameer Joshi', updatedAt: '06 Sep 2026 05:30 PM' },
-      { receivedDateTime: '05-09-2026 11:45 AM', company: 'Lenditt', serviceProvider: 'MSG91', campaignType: 'SMS', complaintType: 'UCC', channel: 'SMS', loanStage: '-', customerMobile: '919766442200', senderId: '2344', referenceId: 'MSG-976644', responseDateTime: '05-09-2026 03:00 PM', responseBy: 'Akhil Shah', department: 'Customer Support', updatedBy: '-', updatedAt: '05 Sep 2026 03:30 PM' },
-      { receivedDateTime: '04-09-2026 04:20 PM', company: 'Chinmay', serviceProvider: 'Exotel', campaignType: 'Dialer', complaintType: 'NDNC', channel: 'Voice', loanStage: 'BASIC DETAILS', customerMobile: '919899001122', senderId: '1234', referenceId: 'EXO-98990', responseDateTime: '05-09-2026 10:00 AM', responseBy: 'Rohan Verma', department: 'Sales', updatedBy: 'Rohan Verma', updatedAt: '05 Sep 2026 10:30 AM' },
-      { receivedDateTime: '03-09-2026 10:15 AM', company: 'Lenditt', serviceProvider: 'tata Tele', campaignType: 'SMS', complaintType: 'NDNC', channel: 'SMS', loanStage: 'REAPPLY', customerMobile: '919822110099', senderId: '543', referenceId: '4355', responseDateTime: '03-09-2026 02:30 PM', responseBy: 'Vikram Malhotra', department: 'Sales', updatedBy: 'Vikram Malhotra', updatedAt: '03 Sep 2026 03:00 PM' },
-      { receivedDateTime: '02-09-2026 01:50 PM', company: 'Chinmay', serviceProvider: 'MSG91', campaignType: 'IVR', complaintType: 'UCC', channel: 'Voice', loanStage: '-', customerMobile: '919811009988', senderId: 'CP-CFLTD-S', referenceId: 'MSG-981100', responseDateTime: '02-09-2026 05:00 PM', responseBy: 'Aarav Sharma', department: 'Collection', updatedBy: '-', updatedAt: '02 Sep 2026 05:30 PM' },
-      { receivedDateTime: '01-09-2026 11:00 AM', company: 'Lenditt', serviceProvider: 'Exotel', campaignType: 'Dialer', complaintType: 'NDNC', channel: 'Voice', loanStage: 'BASIC DETAILS', customerMobile: '919877665544', senderId: '6789', referenceId: 'EXO-98776', responseDateTime: '01-09-2026 03:00 PM', responseBy: 'Rohit Sharma', department: 'Sales', updatedBy: 'Rohit Sharma', updatedAt: '01 Sep 2026 03:30 PM' },
-      { receivedDateTime: '31-08-2026 03:30 PM', company: 'Chinmay', serviceProvider: 'tata Tele', campaignType: 'SMS', complaintType: 'NDNC', channel: 'SMS', loanStage: 'DISBURSED', customerMobile: '919855331100', senderId: '9240221734', referenceId: 'A100866554433', responseDateTime: '31-08-2026 06:00 PM', responseBy: 'Ayushi Patel', department: 'Operations', updatedBy: 'Ayushi Patel', updatedAt: '31 Aug 2026 06:30 PM' },
-      { receivedDateTime: '30-08-2026 10:00 AM', company: 'Lenditt', serviceProvider: 'MSG91', campaignType: 'SMS', complaintType: 'UCC', channel: 'SMS', loanStage: '-', customerMobile: '919744220088', senderId: '2344', referenceId: 'MSG-974422', responseDateTime: '30-08-2026 01:30 PM', responseBy: 'Sameer Joshi', department: 'Sales', updatedBy: 'Sameer Joshi', updatedAt: '30 Aug 2026 02:00 PM' },
-      { receivedDateTime: '29-08-2026 02:15 PM', company: 'Chinmay', serviceProvider: 'MSG91', campaignType: 'IVR', complaintType: 'NDNC', channel: 'Voice', loanStage: 'BASIC DETAILS', customerMobile: '919866330011', senderId: 'CP-CFLTD-S', referenceId: 'ACK443322', responseDateTime: '29-08-2026 05:00 PM', responseBy: 'Akhil Shah', department: 'Customer Support', updatedBy: '-', updatedAt: '29 Aug 2026 05:30 PM' }
+      { receivedDateTime: '29-09-2026 11:15 AM', company: 'Chinmay', serviceProvider: 'MSG91', campaignType: 'SMS', complaintType: 'NDNC', channel: 'SMS', loanStage: 'REAPPLY', customerMobile: '918877665544', senderId: 'CP-CFLTD-S', referenceId: 'MSG-887766', responseDateTime: '30-09-2026 10:00 AM', responseBy: 'Robert Pattinson', department: 'Sales', updatedBy: 'Robert Pattinson', updatedAt: '30 Sep 2026 11:00 AM' },
+      { receivedDateTime: '28-09-2026 03:20 PM', company: 'Lenditt', serviceProvider: 'Exotel', campaignType: 'Dialer', complaintType: 'UCC', channel: 'Voice', loanStage: 'KYC PENDING', customerMobile: '919820012345', senderId: '6789', referenceId: 'EXO-98200', responseDateTime: '29-09-2026 04:00 PM', responseBy: 'Mark Wahlberg', department: 'Collection', updatedBy: 'Mark Wahlberg', updatedAt: '29 Sep 2026 04:30 PM' },
+      { receivedDateTime: '28-09-2026 01:10 PM', company: 'Chinmay', serviceProvider: 'tata Tele', campaignType: 'IVR', complaintType: 'NDNC', channel: 'Voice', loanStage: '-', customerMobile: '919712345678', senderId: '9240221734', referenceId: 'A100987654321', responseDateTime: '28-09-2026 05:00 PM', responseBy: 'Emily Blunt', department: 'Operations', updatedBy: '-', updatedAt: '28 Sep 2026 05:15 PM' },
+      { receivedDateTime: '27-09-2026 10:45 AM', company: 'Lenditt', serviceProvider: 'MSG91', campaignType: 'SMS', complaintType: 'NDNC', channel: 'SMS', loanStage: 'DISBURSED', customerMobile: '919825098765', senderId: '2344', referenceId: 'ACK991122', responseDateTime: '27-09-2026 02:00 PM', responseBy: 'Chris Pratt', department: 'Customer Support', updatedBy: 'Chris Pratt', updatedAt: '27 Sep 2026 02:30 PM' },
+      { receivedDateTime: '26-09-2026 04:55 PM', company: 'Chinmay', serviceProvider: 'MSG91', campaignType: 'SMS', complaintType: 'UCC', channel: 'SMS', loanStage: 'BASIC DETAILS', customerMobile: '919879001122', senderId: 'CP-CFLTD-S', referenceId: 'MSG-987900', responseDateTime: '27-09-2026 11:00 AM', responseBy: 'Ryan Gosling', department: 'Sales', updatedBy: '-', updatedAt: '27 Sep 2026 11:30 AM' },
+      { receivedDateTime: '25-09-2026 09:30 AM', company: 'Lenditt', serviceProvider: 'tata Tele', campaignType: 'Dialer', complaintType: 'NDNC', channel: 'Voice', loanStage: 'REAPPLY', customerMobile: '919900112233', senderId: '543', referenceId: '4399', responseDateTime: '25-09-2026 01:15 PM', responseBy: 'Hugh Jackman', department: 'Sales', updatedBy: 'Hugh Jackman', updatedAt: '25 Sep 2026 01:45 PM' },
+      { receivedDateTime: '25-09-2026 12:00 PM', company: 'Chinmay', serviceProvider: 'Exotel', campaignType: 'Dialer', complaintType: 'UCC', channel: 'Voice', loanStage: '-', customerMobile: '919821234567', senderId: '1234', referenceId: 'EXO-98212', responseDateTime: '26-09-2026 09:30 AM', responseBy: 'Emily Blunt', department: 'Sales', updatedBy: '-', updatedAt: '26 Sep 2026 10:00 AM' },
+      { receivedDateTime: '24-09-2026 02:15 PM', company: 'Lenditt', serviceProvider: 'MSG91', campaignType: 'IVR', complaintType: 'NDNC', channel: 'Voice', loanStage: 'BASIC DETAILS', customerMobile: '919833445566', senderId: '2344', referenceId: 'ACK778899', responseDateTime: '24-09-2026 05:40 PM', responseBy: 'Liam Neeson', department: 'Collection', updatedBy: 'Liam Neeson', updatedAt: '24 Sep 2026 06:00 PM' },
+      { receivedDateTime: '23-09-2026 11:00 AM', company: 'Chinmay', serviceProvider: 'tata Tele', campaignType: 'SMS', complaintType: 'NDNC', channel: 'SMS', loanStage: '-', customerMobile: '919766554433', senderId: 'CP-CFLTD-S', referenceId: 'TT-976655', responseDateTime: '23-09-2026 03:00 PM', responseBy: 'Robert Pattinson', department: 'Sales', updatedBy: 'Robert Pattinson', updatedAt: '23 Sep 2026 03:30 PM' },
+      { receivedDateTime: '22-09-2026 04:30 PM', company: 'Lenditt', serviceProvider: 'MSG91', campaignType: 'SMS', complaintType: 'UCC', channel: 'SMS', loanStage: 'REAPPLY', customerMobile: '919855667788', senderId: '2344', referenceId: 'MSG-985566', responseDateTime: '23-09-2026 10:00 AM', responseBy: 'Mark Wahlberg', department: 'Sales', updatedBy: 'Mark Wahlberg', updatedAt: '23 Sep 2026 10:30 AM' },
+      { receivedDateTime: '22-09-2026 01:20 PM', company: 'Chinmay', serviceProvider: 'Exotel', campaignType: 'Dialer', complaintType: 'NDNC', channel: 'Voice', loanStage: 'KYC PENDING', customerMobile: '919844332211', senderId: '1234', referenceId: 'EXO-98443', responseDateTime: '22-09-2026 04:00 PM', responseBy: 'Ryan Gosling', department: 'Operations', updatedBy: '-', updatedAt: '22 Sep 2026 04:20 PM' },
+      { receivedDateTime: '21-09-2026 10:15 AM', company: 'Lenditt', serviceProvider: 'tata Tele', campaignType: 'SMS', complaintType: 'NDNC', channel: 'SMS', loanStage: '-', customerMobile: '919933221100', senderId: '543', referenceId: '4388', responseDateTime: '21-09-2026 02:00 PM', responseBy: 'Chris Pratt', department: 'Sales', updatedBy: 'Chris Pratt', updatedAt: '21 Sep 2026 02:30 PM' },
+      { receivedDateTime: '20-09-2026 03:40 PM', company: 'Chinmay', serviceProvider: 'MSG91', campaignType: 'IVR', complaintType: 'UCC', channel: 'Voice', loanStage: 'BASIC DETAILS', customerMobile: '919811223344', senderId: 'CP-CFLTD-S', referenceId: 'MSG-981122', responseDateTime: '21-09-2026 11:30 AM', responseBy: 'Emily Blunt', department: 'Customer Support', updatedBy: 'Emily Blunt', updatedAt: '21 Sep 2026 12:00 PM' },
+      { receivedDateTime: '19-09-2026 09:50 AM', company: 'Lenditt', serviceProvider: 'Exotel', campaignType: 'Dialer', complaintType: 'NDNC', channel: 'Voice', loanStage: '-', customerMobile: '919866778899', senderId: '6789', referenceId: 'EXO-98667', responseDateTime: '19-09-2026 01:00 PM', responseBy: 'Hugh Jackman', department: 'Sales', updatedBy: '-', updatedAt: '19 Sep 2026 01:30 PM' },
+      { receivedDateTime: '18-09-2026 02:00 PM', company: 'Chinmay', serviceProvider: 'tata Tele', campaignType: 'SMS', complaintType: 'NDNC', channel: 'SMS', loanStage: 'DISBURSED', customerMobile: '919877889900', senderId: '9240221734', referenceId: 'A100911223344', responseDateTime: '18-09-2026 05:00 PM', responseBy: 'Robert Pattinson', department: 'Sales', updatedBy: 'Robert Pattinson', updatedAt: '18 Sep 2026 05:30 PM' },
+      { receivedDateTime: '17-09-2026 11:30 AM', company: 'Lenditt', serviceProvider: 'MSG91', campaignType: 'SMS', complaintType: 'UCC', channel: 'SMS', loanStage: 'BASIC DETAILS', customerMobile: '919955443322', senderId: '2344', referenceId: 'MSG-995544', responseDateTime: '17-09-2026 03:15 PM', responseBy: 'Liam Neeson', department: 'Collection', updatedBy: 'Liam Neeson', updatedAt: '17 Sep 2026 03:45 PM' },
+      { receivedDateTime: '16-09-2026 04:10 PM', company: 'Chinmay', serviceProvider: 'MSG91', campaignType: 'IVR', complaintType: 'NDNC', channel: 'Voice', loanStage: '-', customerMobile: '919844556677', senderId: 'CP-CFLTD-S', referenceId: 'ACK665544', responseDateTime: '17-09-2026 10:00 AM', responseBy: 'Ryan Gosling', department: 'Sales', updatedBy: '-', updatedAt: '17 Sep 2026 10:30 AM' },
+      { receivedDateTime: '15-09-2026 10:00 AM', company: 'Lenditt', serviceProvider: 'tata Tele', campaignType: 'Dialer', complaintType: 'NDNC', channel: 'Voice', loanStage: 'REAPPLY', customerMobile: '919722334455', senderId: '543', referenceId: '4377', responseDateTime: '15-09-2026 02:00 PM', responseBy: 'Mark Wahlberg', department: 'Sales', updatedBy: 'Mark Wahlberg', updatedAt: '15 Sep 2026 02:30 PM' },
+      { receivedDateTime: '14-09-2026 03:15 PM', company: 'Chinmay', serviceProvider: 'Exotel', campaignType: 'SMS', complaintType: 'UCC', channel: 'SMS', loanStage: 'KYC PENDING', customerMobile: '919833221100', senderId: '1234', referenceId: 'EXO-98332', responseDateTime: '14-09-2026 06:00 PM', responseBy: 'Emily Blunt', department: 'Operations', updatedBy: 'Emily Blunt', updatedAt: '14 Sep 2026 06:30 PM' },
+      { receivedDateTime: '13-09-2026 09:20 AM', company: 'Lenditt', serviceProvider: 'MSG91', campaignType: 'SMS', complaintType: 'NDNC', channel: 'SMS', loanStage: '-', customerMobile: '919911223344', senderId: '2344', referenceId: 'MSG-991122', responseDateTime: '13-09-2026 01:00 PM', responseBy: 'Chris Pratt', department: 'Sales', updatedBy: 'Chris Pratt', updatedAt: '13 Sep 2026 01:30 PM' },
+      { receivedDateTime: '12-09-2026 02:40 PM', company: 'Chinmay', serviceProvider: 'tata Tele', campaignType: 'IVR', complaintType: 'NDNC', channel: 'Voice', loanStage: 'BASIC DETAILS', customerMobile: '919855443322', senderId: '9240221734', referenceId: 'A100899887766', responseDateTime: '12-09-2026 05:30 PM', responseBy: 'Hugh Jackman', department: 'Customer Support', updatedBy: '-', updatedAt: '12 Sep 2026 06:00 PM' },
+      { receivedDateTime: '11-09-2026 11:10 AM', company: 'Lenditt', serviceProvider: 'Exotel', campaignType: 'Dialer', complaintType: 'UCC', channel: 'Voice', loanStage: '-', customerMobile: '919866554433', senderId: '6789', referenceId: 'EXO-98665', responseDateTime: '11-09-2026 03:00 PM', responseBy: 'Robert Pattinson', department: 'Sales', updatedBy: 'Robert Pattinson', updatedAt: '11 Sep 2026 03:30 PM' },
+      { receivedDateTime: '10-09-2026 04:00 PM', company: 'Chinmay', serviceProvider: 'MSG91', campaignType: 'SMS', complaintType: 'NDNC', channel: 'SMS', loanStage: 'REAPPLY', customerMobile: '919777889900', senderId: 'CP-CFLTD-S', referenceId: 'MSG-977788', responseDateTime: '11-09-2026 10:30 AM', responseBy: 'Liam Neeson', department: 'Sales', updatedBy: 'Liam Neeson', updatedAt: '11 Sep 2026 11:00 AM' },
+      { receivedDateTime: '09-09-2026 10:25 AM', company: 'Lenditt', serviceProvider: 'tata Tele', campaignType: 'SMS', complaintType: 'NDNC', channel: 'SMS', loanStage: 'DISBURSED', customerMobile: '919888990011', senderId: '543', referenceId: '4366', responseDateTime: '09-09-2026 02:00 PM', responseBy: 'Ryan Gosling', department: 'Collection', updatedBy: '-', updatedAt: '09 Sep 2026 02:30 PM' },
+      { receivedDateTime: '08-09-2026 03:30 PM', company: 'Chinmay', serviceProvider: 'Exotel', campaignType: 'Dialer', complaintType: 'UCC', channel: 'Voice', loanStage: 'BASIC DETAILS', customerMobile: '919922334455', senderId: '1234', referenceId: 'EXO-99223', responseDateTime: '08-09-2026 06:00 PM', responseBy: 'Mark Wahlberg', department: 'Sales', updatedBy: 'Mark Wahlberg', updatedAt: '08 Sep 2026 06:30 PM' },
+      { receivedDateTime: '07-09-2026 09:40 AM', company: 'Lenditt', serviceProvider: 'MSG91', campaignType: 'IVR', complaintType: 'NDNC', channel: 'Voice', loanStage: '-', customerMobile: '919844221100', senderId: '2344', referenceId: 'ACK554433', responseDateTime: '07-09-2026 01:15 PM', responseBy: 'Emily Blunt', department: 'Operations', updatedBy: 'Emily Blunt', updatedAt: '07 Sep 2026 01:45 PM' },
+      { receivedDateTime: '06-09-2026 02:10 PM', company: 'Chinmay', serviceProvider: 'tata Tele', campaignType: 'SMS', complaintType: 'NDNC', channel: 'SMS', loanStage: 'KYC PENDING', customerMobile: '919833110022', senderId: '9240221734', referenceId: 'A100877665544', responseDateTime: '06-09-2026 05:00 PM', responseBy: 'Chris Pratt', department: 'Sales', updatedBy: 'Chris Pratt', updatedAt: '06 Sep 2026 05:30 PM' },
+      { receivedDateTime: '05-09-2026 11:45 AM', company: 'Lenditt', serviceProvider: 'MSG91', campaignType: 'SMS', complaintType: 'UCC', channel: 'SMS', loanStage: '-', customerMobile: '919766442200', senderId: '2344', referenceId: 'MSG-976644', responseDateTime: '05-09-2026 03:00 PM', responseBy: 'Hugh Jackman', department: 'Customer Support', updatedBy: '-', updatedAt: '05 Sep 2026 03:30 PM' },
+      { receivedDateTime: '04-09-2026 04:20 PM', company: 'Chinmay', serviceProvider: 'Exotel', campaignType: 'Dialer', complaintType: 'NDNC', channel: 'Voice', loanStage: 'BASIC DETAILS', customerMobile: '919899001122', senderId: '1234', referenceId: 'EXO-98990', responseDateTime: '05-09-2026 10:00 AM', responseBy: 'Robert Pattinson', department: 'Sales', updatedBy: 'Robert Pattinson', updatedAt: '05 Sep 2026 10:30 AM' },
+      { receivedDateTime: '03-09-2026 10:15 AM', company: 'Lenditt', serviceProvider: 'tata Tele', campaignType: 'SMS', complaintType: 'NDNC', channel: 'SMS', loanStage: 'REAPPLY', customerMobile: '919822110099', senderId: '543', referenceId: '4355', responseDateTime: '03-09-2026 02:30 PM', responseBy: 'Liam Neeson', department: 'Sales', updatedBy: 'Liam Neeson', updatedAt: '03 Sep 2026 03:00 PM' },
+      { receivedDateTime: '02-09-2026 01:50 PM', company: 'Chinmay', serviceProvider: 'MSG91', campaignType: 'IVR', complaintType: 'UCC', channel: 'Voice', loanStage: '-', customerMobile: '919811009988', senderId: 'CP-CFLTD-S', referenceId: 'MSG-981100', responseDateTime: '02-09-2026 05:00 PM', responseBy: 'Ryan Gosling', department: 'Collection', updatedBy: '-', updatedAt: '02 Sep 2026 05:30 PM' },
+      { receivedDateTime: '01-09-2026 11:00 AM', company: 'Lenditt', serviceProvider: 'Exotel', campaignType: 'Dialer', complaintType: 'NDNC', channel: 'Voice', loanStage: 'BASIC DETAILS', customerMobile: '919877665544', senderId: '6789', referenceId: 'EXO-98776', responseDateTime: '01-09-2026 03:00 PM', responseBy: 'Mark Wahlberg', department: 'Sales', updatedBy: 'Mark Wahlberg', updatedAt: '01 Sep 2026 03:30 PM' },
+      { receivedDateTime: '31-08-2026 03:30 PM', company: 'Chinmay', serviceProvider: 'tata Tele', campaignType: 'SMS', complaintType: 'NDNC', channel: 'SMS', loanStage: 'DISBURSED', customerMobile: '919855331100', senderId: '9240221734', referenceId: 'A100866554433', responseDateTime: '31-08-2026 06:00 PM', responseBy: 'Emily Blunt', department: 'Operations', updatedBy: 'Emily Blunt', updatedAt: '31 Aug 2026 06:30 PM' },
+      { receivedDateTime: '30-08-2026 10:00 AM', company: 'Lenditt', serviceProvider: 'MSG91', campaignType: 'SMS', complaintType: 'UCC', channel: 'SMS', loanStage: '-', customerMobile: '919744220088', senderId: '2344', referenceId: 'MSG-974422', responseDateTime: '30-08-2026 01:30 PM', responseBy: 'Chris Pratt', department: 'Sales', updatedBy: 'Chris Pratt', updatedAt: '30 Aug 2026 02:00 PM' },
+      { receivedDateTime: '29-08-2026 02:15 PM', company: 'Chinmay', serviceProvider: 'MSG91', campaignType: 'IVR', complaintType: 'NDNC', channel: 'Voice', loanStage: 'BASIC DETAILS', customerMobile: '919866330011', senderId: 'CP-CFLTD-S', referenceId: 'ACK443322', responseDateTime: '29-08-2026 05:00 PM', responseBy: 'Hugh Jackman', department: 'Customer Support', updatedBy: '-', updatedAt: '29 Aug 2026 05:30 PM' }
     ];
 
     let ndncCurrentPage = 1;
@@ -18200,7 +18875,7 @@
               <td>${escapeHTML(row.complaintType || '-')}</td>
               <td>${escapeHTML(row.channel || '-')}</td>
               <td>${escapeHTML(row.loanStage || '-')}</td>
-              <td style="font-family: inherit; font-weight: 500;">${escapeHTML(row.customerMobile || '-')}</td>
+              <td style="font-family: inherit; font-weight: 500;">${escapeHTML(formatInsPhone(row.customerMobile || '-'))}</td>
               <td>${escapeHTML(row.senderId || '-')}</td>
               <td style="font-weight: 500; color: #0F172A;">${escapeHTML(row.referenceId || '-')}</td>
               <td>${escapeHTML(row.responseDateTime || '-')}</td>
@@ -18540,7 +19215,7 @@
       document.getElementById('ndncFormRespTime').value = '';
       document.getElementById('ndncFormDepartment').value = 'Sales';
       document.getElementById('ndncFormLoanStage').value = '-';
-      document.getElementById('ndncFormResponseBy').value = 'Aarav Sharma';
+      document.getElementById('ndncFormResponseBy').value = 'Ryan Gosling';
       document.getElementById('ndncFormRemarks').value = '';
 
       clearAllNdncErrors();
@@ -18589,7 +19264,7 @@
       document.getElementById('ndncFormRespTime').value = item.responseDateTime ? item.responseDateTime.split(' ').slice(1).join(' ') : '00:01 AM';
       document.getElementById('ndncFormDepartment').value = item.department || 'Sales';
       document.getElementById('ndncFormLoanStage').value = item.loanStage || '-';
-      document.getElementById('ndncFormResponseBy').value = item.responseBy || 'Aarav Sharma';
+      document.getElementById('ndncFormResponseBy').value = item.responseBy || 'Ryan Gosling';
       document.getElementById('ndncFormRemarks').value = item.remarks || '';
 
       clearAllNdncErrors();
@@ -18746,7 +19421,7 @@
         responseDateTime: responseDateTime,
         responseBy: document.getElementById('ndncFormResponseBy').value,
         department: document.getElementById('ndncFormDepartment').value || 'Sales',
-        updatedBy: 'Aarav Sharma',
+        updatedBy: 'Ryan Gosling',
         updatedAt: updatedAtStr,
         remarks: document.getElementById('ndncFormRemarks').value.trim()
       };
@@ -20112,21 +20787,21 @@ TRAI directive: Mandatory evidence within 5 days.`;
        VENDOR MANAGEMENT (INVOICES) CONTROLLER
     ========================================================= */
     const VENDOR_INVOICES_DATA = [
-      { id: 'INV-2026-8801', dept: 'IT', vendor: 'Apex Cloud Technologies', amount: '₹45,000', deductions: '₹0', net: '₹0', dueDate: '10/05/2026', raisedBy: 'Rohit Sharma', verifiedBy: '-', heldBy: '-', paidBy: '-', stage: 'M', deadline: 'Overdue', status: 'Pending' },
-      { id: 'INV-2026-8802', dept: 'IT', vendor: 'PrimeTech Network Services', amount: '₹1,28,500', deductions: '₹0', net: '₹0', dueDate: '10/05/2026', raisedBy: 'Rohit Sharma', verifiedBy: '-', heldBy: '-', paidBy: '-', stage: 'M', deadline: 'Overdue', status: 'Pending' },
-      { id: 'INV-2026-8803', dept: 'IT', vendor: 'PrimeTech Network Services', amount: '₹82,400', deductions: '₹0', net: '₹0', dueDate: '20/05/2026', raisedBy: 'Priya Patel', verifiedBy: '-', heldBy: '-', paidBy: '-', stage: 'M', deadline: 'Overdue', status: 'Pending' },
-      { id: 'INV-2026-8804', dept: 'IT', vendor: 'Apex Cloud Technologies', amount: '₹2,15,000', deductions: '₹0', net: '₹0', dueDate: '21/05/2026', raisedBy: 'Priya Patel', verifiedBy: '-', heldBy: '-', paidBy: '-', stage: 'M', deadline: 'Overdue', status: 'Pending' },
-      { id: 'INV-2026-8805', dept: 'IT', vendor: 'Apex Cloud Technologies', amount: '₹64,200', deductions: '₹0', net: '₹0', dueDate: '25/05/2026', raisedBy: 'Priya Patel', verifiedBy: '-', heldBy: '-', paidBy: '-', stage: 'M', deadline: 'Overdue', status: 'Pending' },
-      { id: 'INV-2026-8806', dept: 'IT', vendor: 'Apex Cloud Technologies', amount: '₹3,40,000', deductions: '₹0', net: '₹0', dueDate: '09/08/2026', raisedBy: 'Priya Patel', verifiedBy: '-', heldBy: '-', paidBy: '-', stage: 'M', deadline: 'Overdue', status: 'Pending' },
-      { id: 'INV-2026-8807', dept: 'IT', vendor: 'Apex Cloud Technologies', amount: '₹95,000', deductions: '₹0', net: '₹0', dueDate: '09/08/2026', raisedBy: 'Priya Patel', verifiedBy: '-', heldBy: '-', paidBy: '-', stage: 'M', deadline: 'Overdue', status: 'Pending' },
-      { id: 'INV-2026-8808', dept: 'IT', vendor: 'Apex Cloud Technologies', amount: '₹1,80,000', deductions: '₹0', net: '₹0', dueDate: '02/09/2026', raisedBy: 'Priya Patel', verifiedBy: '-', heldBy: '-', paidBy: '-', stage: 'M', deadline: 'Overdue', status: 'Pending' },
-      { id: 'INV-2026-8809', dept: 'IT', vendor: 'CyberTrust Security Systems', amount: '₹52,300', deductions: '₹0', net: '₹0', dueDate: '14/09/2026', raisedBy: 'Priya Patel', verifiedBy: '-', heldBy: '-', paidBy: '-', stage: 'M', deadline: 'Overdue', status: 'Pending' },
-      { id: 'INV-2026-8810', dept: 'IT', vendor: 'Apex Cloud Technologies', amount: '₹2,90,000', deductions: '₹0', net: '₹0', dueDate: '21/10/2026', raisedBy: 'Vikram Malhotra', verifiedBy: '-', heldBy: '-', paidBy: '-', stage: 'M', deadline: 'Overdue', status: 'Pending' },
-      { id: 'INV-2026-8811', dept: 'IT', vendor: 'Apex Cloud Technologies', amount: '₹1,12,000', deductions: '₹0', net: '₹0', dueDate: '05/11/2026', raisedBy: 'Rohit Sharma', verifiedBy: '-', heldBy: '-', paidBy: '-', stage: 'M', deadline: 'Overdue', status: 'Pending' },
-      { id: 'INV-2026-8812', dept: 'IT', vendor: 'CyberTrust Security Systems', amount: '₹76,500', deductions: '₹0', net: '₹0', dueDate: '12/11/2026', raisedBy: 'Priya Patel', verifiedBy: '-', heldBy: '-', paidBy: '-', stage: 'M', deadline: 'Overdue', status: 'Pending' },
-      { id: 'INV-2026-8813', dept: 'IT', vendor: 'Apex Cloud Technologies', amount: '₹48,900', deductions: '₹0', net: '₹0', dueDate: '18/11/2026', raisedBy: 'Priya Patel', verifiedBy: '-', heldBy: '-', paidBy: '-', stage: 'M', deadline: 'Overdue', status: 'Pending' },
-      { id: 'INV-2026-8814', dept: 'IT', vendor: 'PrimeTech Network Services', amount: '₹1,65,000', deductions: '₹0', net: '₹0', dueDate: '24/11/2026', raisedBy: 'Vikram Malhotra', verifiedBy: '-', heldBy: '-', paidBy: '-', stage: 'M', deadline: 'Overdue', status: 'Pending' },
-      { id: 'INV-2026-8815', dept: 'IT', vendor: 'Apex Cloud Technologies', amount: '₹89,100', deductions: '₹0', net: '₹89,100', dueDate: '28/11/2026', raisedBy: 'Rohit Sharma', verifiedBy: 'Auditor 1', heldBy: '-', paidBy: 'Accounts 1', stage: 'Paid', deadline: 'On-Time', status: 'Paid' }
+      { id: 'INV-2026-8801', dept: 'IT', vendor: 'Apex Cloud Technologies', amount: '₹45,000', deductions: '₹0', net: '₹0', dueDate: '10/05/2026', raisedBy: 'Mark Wahlberg', verifiedBy: '-', heldBy: '-', paidBy: '-', stage: 'M', deadline: 'Overdue', status: 'Pending' },
+      { id: 'INV-2026-8802', dept: 'IT', vendor: 'PrimeTech Network Services', amount: '₹1,28,500', deductions: '₹0', net: '₹0', dueDate: '10/05/2026', raisedBy: 'Mark Wahlberg', verifiedBy: '-', heldBy: '-', paidBy: '-', stage: 'M', deadline: 'Overdue', status: 'Pending' },
+      { id: 'INV-2026-8803', dept: 'IT', vendor: 'PrimeTech Network Services', amount: '₹82,400', deductions: '₹0', net: '₹0', dueDate: '20/05/2026', raisedBy: 'Natalie Dormer', verifiedBy: '-', heldBy: '-', paidBy: '-', stage: 'M', deadline: 'Overdue', status: 'Pending' },
+      { id: 'INV-2026-8804', dept: 'IT', vendor: 'Apex Cloud Technologies', amount: '₹2,15,000', deductions: '₹0', net: '₹0', dueDate: '21/05/2026', raisedBy: 'Natalie Dormer', verifiedBy: '-', heldBy: '-', paidBy: '-', stage: 'M', deadline: 'Overdue', status: 'Pending' },
+      { id: 'INV-2026-8805', dept: 'IT', vendor: 'Apex Cloud Technologies', amount: '₹64,200', deductions: '₹0', net: '₹0', dueDate: '25/05/2026', raisedBy: 'Natalie Dormer', verifiedBy: '-', heldBy: '-', paidBy: '-', stage: 'M', deadline: 'Overdue', status: 'Pending' },
+      { id: 'INV-2026-8806', dept: 'IT', vendor: 'Apex Cloud Technologies', amount: '₹3,40,000', deductions: '₹0', net: '₹0', dueDate: '09/08/2026', raisedBy: 'Natalie Dormer', verifiedBy: '-', heldBy: '-', paidBy: '-', stage: 'M', deadline: 'Overdue', status: 'Pending' },
+      { id: 'INV-2026-8807', dept: 'IT', vendor: 'Apex Cloud Technologies', amount: '₹95,000', deductions: '₹0', net: '₹0', dueDate: '09/08/2026', raisedBy: 'Natalie Dormer', verifiedBy: '-', heldBy: '-', paidBy: '-', stage: 'M', deadline: 'Overdue', status: 'Pending' },
+      { id: 'INV-2026-8808', dept: 'IT', vendor: 'Apex Cloud Technologies', amount: '₹1,80,000', deductions: '₹0', net: '₹0', dueDate: '02/09/2026', raisedBy: 'Natalie Dormer', verifiedBy: '-', heldBy: '-', paidBy: '-', stage: 'M', deadline: 'Overdue', status: 'Pending' },
+      { id: 'INV-2026-8809', dept: 'IT', vendor: 'CyberTrust Security Systems', amount: '₹52,300', deductions: '₹0', net: '₹0', dueDate: '14/09/2026', raisedBy: 'Natalie Dormer', verifiedBy: '-', heldBy: '-', paidBy: '-', stage: 'M', deadline: 'Overdue', status: 'Pending' },
+      { id: 'INV-2026-8810', dept: 'IT', vendor: 'Apex Cloud Technologies', amount: '₹2,90,000', deductions: '₹0', net: '₹0', dueDate: '21/10/2026', raisedBy: 'Liam Neeson', verifiedBy: '-', heldBy: '-', paidBy: '-', stage: 'M', deadline: 'Overdue', status: 'Pending' },
+      { id: 'INV-2026-8811', dept: 'IT', vendor: 'Apex Cloud Technologies', amount: '₹1,12,000', deductions: '₹0', net: '₹0', dueDate: '05/11/2026', raisedBy: 'Mark Wahlberg', verifiedBy: '-', heldBy: '-', paidBy: '-', stage: 'M', deadline: 'Overdue', status: 'Pending' },
+      { id: 'INV-2026-8812', dept: 'IT', vendor: 'CyberTrust Security Systems', amount: '₹76,500', deductions: '₹0', net: '₹0', dueDate: '12/11/2026', raisedBy: 'Natalie Dormer', verifiedBy: '-', heldBy: '-', paidBy: '-', stage: 'M', deadline: 'Overdue', status: 'Pending' },
+      { id: 'INV-2026-8813', dept: 'IT', vendor: 'Apex Cloud Technologies', amount: '₹48,900', deductions: '₹0', net: '₹0', dueDate: '18/11/2026', raisedBy: 'Natalie Dormer', verifiedBy: '-', heldBy: '-', paidBy: '-', stage: 'M', deadline: 'Overdue', status: 'Pending' },
+      { id: 'INV-2026-8814', dept: 'IT', vendor: 'PrimeTech Network Services', amount: '₹1,65,000', deductions: '₹0', net: '₹0', dueDate: '24/11/2026', raisedBy: 'Liam Neeson', verifiedBy: '-', heldBy: '-', paidBy: '-', stage: 'M', deadline: 'Overdue', status: 'Pending' },
+      { id: 'INV-2026-8815', dept: 'IT', vendor: 'Apex Cloud Technologies', amount: '₹89,100', deductions: '₹0', net: '₹89,100', dueDate: '28/11/2026', raisedBy: 'Mark Wahlberg', verifiedBy: 'Auditor 1', heldBy: '-', paidBy: 'Accounts 1', stage: 'Paid', deadline: 'On-Time', status: 'Paid' }
     ];
 
     let currentVendorPage = 1;
@@ -20380,7 +21055,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         deductions: '₹0',
         net: '₹0',
         dueDate: formattedDate,
-        raisedBy: 'Rohit Sharma',
+        raisedBy: 'Mark Wahlberg',
         verifiedBy: '-',
         heldBy: '-',
         paidBy: '-',
@@ -20432,8 +21107,8 @@ TRAI directive: Mandatory evidence within 5 days.`;
         timing: '12:41 PM to 9:12 PM',
         status: 'Active',
         employees: [
-          { name: 'Arjun Deshmukh', count: 0 },
-          { name: 'Sneha Kulkarni', count: 0 }
+          { name: 'Robert De Niro', count: 0 },
+          { name: 'Amy Adams', count: 0 }
         ],
         lastUpdatedBy: 'Roster Lead A',
         lastUpdated: '15-09-2026 6:35:25 PM'
@@ -20445,7 +21120,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         timing: '2:00 PM to 7:30 PM',
         status: 'Active',
         employees: [
-          { name: 'Vikramaditya Roy', bank: 0, selfie: 0, kyc: 0, fv: 0 }
+          { name: 'Al Pacino', bank: 0, selfie: 0, kyc: 0, fv: 0 }
         ],
         lastUpdatedBy: 'Shift Supervisor B',
         lastUpdated: '19-08-2026 2:40:29 PM'
@@ -20457,8 +21132,8 @@ TRAI directive: Mandatory evidence within 5 days.`;
         timing: '1:00 PM to 9:00 PM',
         status: 'Active',
         employees: [
-          { name: 'Meera Krishnan', count: 0 },
-          { name: 'Tanvi Saxena', count: 0 }
+          { name: 'Viola Davis', count: 0 },
+          { name: 'Rachel McAdams', count: 0 }
         ],
         lastUpdatedBy: 'Roster Lead A',
         lastUpdated: '17-08-2026 6:35:24 PM'
@@ -20470,7 +21145,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         timing: '8:00 AM to 9:00 AM',
         status: 'Active',
         employees: [
-          { name: 'Rohan Kapoor', bank: 0, selfie: 0, kyc: 0, fv: 0 }
+          { name: 'Bradley Cooper', bank: 0, selfie: 0, kyc: 0, fv: 0 }
         ],
         lastUpdatedBy: 'Shift Supervisor B',
         lastUpdated: '17-08-2026 12:22:10 PM'
@@ -20482,7 +21157,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         timing: '12:00 AM to 1:00 AM',
         status: 'Active',
         employees: [
-          { name: 'Pooja Nambiar', count: 0 }
+          { name: 'Halle Berry', count: 0 }
         ],
         lastUpdatedBy: 'Shift Supervisor B',
         lastUpdated: '17-08-2026 4:37:46 PM'
@@ -20494,8 +21169,8 @@ TRAI directive: Mandatory evidence within 5 days.`;
         timing: '12:00 AM to 2:03 AM',
         status: 'Active',
         employees: [
-          { name: 'Aditya Sen', count: 0 },
-          { name: 'Nikhil Chawla', count: 0 }
+          { name: 'Timothee Chalamet', count: 0 },
+          { name: 'Adam Driver', count: 0 }
         ],
         lastUpdatedBy: 'Roster Lead A',
         lastUpdated: '23-02-2026 12:16:31 PM'
@@ -20507,8 +21182,8 @@ TRAI directive: Mandatory evidence within 5 days.`;
         timing: '1:00 AM to 3:15 AM',
         status: 'Active',
         employees: [
-          { name: 'Kavya Joshi', count: 0 },
-          { name: 'Farhan Zaidi', count: 0 }
+          { name: 'Salma Hayek', count: 0 },
+          { name: 'Javier Bardem', count: 0 }
         ],
         lastUpdatedBy: 'Roster Lead A',
         lastUpdated: '21-02-2026 7:12:36 PM'
@@ -20531,20 +21206,20 @@ TRAI directive: Mandatory evidence within 5 days.`;
     ];
 
     const SHIFT_MODAL_EMPLOYEES = [
-      'Arjun Deshmukh',
-      'Sneha Kulkarni',
-      'Vikramaditya Roy',
-      'Meera Krishnan',
-      'Tanvi Saxena',
-      'Rohan Kapoor',
-      'Pooja Nambiar',
-      'Aditya Sen',
-      'Nikhil Chawla',
-      'Kavya Joshi',
-      'Farhan Zaidi',
-      'Divya Nair',
-      'Tarun Verma',
-      'Isha Singhania'
+      'Robert De Niro',
+      'Amy Adams',
+      'Al Pacino',
+      'Viola Davis',
+      'Rachel McAdams',
+      'Bradley Cooper',
+      'Halle Berry',
+      'Timothee Chalamet',
+      'Adam Driver',
+      'Salma Hayek',
+      'Javier Bardem',
+      'Penelope Cruz',
+      'Pedro Pascal',
+      'Jodie Foster'
     ];
 
     // Generate list of times
@@ -21412,7 +22087,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             role: roleStr,
             timing: timingStr,
             status: 'Active',
-            employees: [{ name: 'Arjun Deshmukh', count: 0 }],
+            employees: [{ name: 'Robert De Niro', count: 0 }],
             lastUpdatedBy: 'Roster Lead A',
             lastUpdated: dateStr
           });
@@ -21461,7 +22136,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Aarav Mehta",
+            "agentName": "Ryan Gosling",
             "department": "Sales",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "17/04/2026",
@@ -21475,7 +22150,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Rohan Varma",
+            "agentName": "Robert Pattinson",
             "department": "Sales",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "17/04/2026",
@@ -21489,7 +22164,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Kavita Rao",
+            "agentName": "Jessica Chastain",
             "department": "Sales",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "17/04/2026",
@@ -21503,7 +22178,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Vikram Malhotra",
+            "agentName": "Liam Neeson",
             "department": "Sales",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "17/03/2026",
@@ -21517,7 +22192,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Pooja Deshmukh",
+            "agentName": "Reese Witherspoon",
             "department": "IT",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -21531,7 +22206,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Pooja Deshmukh",
+            "agentName": "Reese Witherspoon",
             "department": "IT",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -21545,7 +22220,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "LENDITT",
             "operator": "Vodafone",
             "operatorStatus": "Active",
-            "agentName": "Aditya Kulkarni",
+            "agentName": "George Clooney",
             "department": "IT",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -21559,7 +22234,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Gaurav Bhatt",
+            "agentName": "Liam Hemsworth",
             "department": "Sales",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -21573,7 +22248,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Deepak Nair",
+            "agentName": "Matt Damon",
             "department": "Sales",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -21587,7 +22262,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Vikram Malhotra",
+            "agentName": "Liam Neeson",
             "department": "Sales",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "17/03/2026",
@@ -21601,7 +22276,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Deepak Nair",
+            "agentName": "Matt Damon",
             "department": "Sales",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "12/04/2026",
@@ -21615,7 +22290,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "LENDITT",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Arjun Pillai",
+            "agentName": "Channing Tatum",
             "department": "Marketing",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "17-07-2026",
@@ -21629,7 +22304,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "LENDITT",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Neha Kapoor",
+            "agentName": "Charlize Theron",
             "department": "Accounts",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "21/10/2026",
@@ -21643,7 +22318,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Rahul Joshi",
+            "agentName": "Paul Bettany",
             "department": "Collections",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "05/04/2026",
@@ -21657,7 +22332,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Manish Tiwari",
+            "agentName": "Ethan Hawke",
             "department": "Sales/Collection Team",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -21671,7 +22346,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Tanvi Sethi",
+            "agentName": "Natalie Dormer",
             "department": "Customer Support",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -21685,7 +22360,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Tanvi Sethi",
+            "agentName": "Natalie Dormer",
             "department": "Collections",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "10/04/2026",
@@ -21699,7 +22374,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Rajesh Khanna",
+            "agentName": "Russell Crowe",
             "department": "Accounts",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -21713,7 +22388,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Jio",
             "operatorStatus": "Closed",
-            "agentName": "Manish Tiwari",
+            "agentName": "Ethan Hawke",
             "department": "Collections",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "14/04/2026",
@@ -21727,7 +22402,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Siddharth Rao",
+            "agentName": "Michael Fassbender",
             "department": "Collections",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -21741,7 +22416,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Shreya Kulkarni",
+            "agentName": "Saoirse Ronan",
             "department": "Collections",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "15/04/2026",
@@ -21755,7 +22430,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Nikhil Agarwal",
+            "agentName": "Sebastian Stan",
             "department": "Collections",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "15/04/2026",
@@ -21769,7 +22444,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Kunal Sharma",
+            "agentName": "Jake Gyllenhaal",
             "department": "Sales",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -21783,7 +22458,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Jio",
             "operatorStatus": "Closed",
-            "agentName": "Amit Saxena",
+            "agentName": "Gary Oldman",
             "department": "Collections",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "01/04/2026",
@@ -21797,7 +22472,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Rajesh Khanna",
+            "agentName": "Russell Crowe",
             "department": "Sales",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "02/04/2026",
@@ -21811,7 +22486,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Neha Kapoor",
+            "agentName": "Charlize Theron",
             "department": "Accounts",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "03/04/2026",
@@ -21825,7 +22500,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Swati Mishra",
+            "agentName": "Marion Cotillard",
             "department": "Customer Support",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "04/04/2026",
@@ -21839,7 +22514,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Varun Hegde",
+            "agentName": "Josh Brolin",
             "department": "IT",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "05/04/2026",
@@ -21853,7 +22528,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Divya Nambiar",
+            "agentName": "Anne Hathaway",
             "department": "Marketing",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "06/04/2026",
@@ -21867,7 +22542,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Jio",
             "operatorStatus": "Closed",
-            "agentName": "Karan Banerjee",
+            "agentName": "Austin Butler",
             "department": "Collections",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "07/04/2026",
@@ -21909,7 +22584,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Tarun Bhasin",
+            "agentName": "Oscar Isaac",
             "department": "Customer Support",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "10/04/2026",
@@ -21923,7 +22598,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Karan Banerjee",
+            "agentName": "Austin Butler",
             "department": "IT",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "11/04/2026",
@@ -21937,7 +22612,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Swati Mishra",
+            "agentName": "Marion Cotillard",
             "department": "Marketing",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "12/04/2026",
@@ -21951,7 +22626,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Jio",
             "operatorStatus": "Closed",
-            "agentName": "Alok Shrivastav",
+            "agentName": "Ewan McGregor",
             "department": "Collections",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "13/04/2026",
@@ -21979,7 +22654,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Amit Saxena",
+            "agentName": "Gary Oldman",
             "department": "Accounts",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "15/04/2026",
@@ -22007,7 +22682,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Rajesh Khanna",
+            "agentName": "Russell Crowe",
             "department": "IT",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "17/04/2026",
@@ -22021,7 +22696,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Neha Kapoor",
+            "agentName": "Charlize Theron",
             "department": "Marketing",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "18/04/2026",
@@ -22035,7 +22710,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Jio",
             "operatorStatus": "Closed",
-            "agentName": "Rohan Varma",
+            "agentName": "Robert Pattinson",
             "department": "Collections",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "19/04/2026",
@@ -22049,7 +22724,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Kavita Rao",
+            "agentName": "Jessica Chastain",
             "department": "Sales",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "20/04/2026",
@@ -22063,7 +22738,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Divya Nambiar",
+            "agentName": "Anne Hathaway",
             "department": "Accounts",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "21/04/2026",
@@ -22077,7 +22752,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Pooja Deshmukh",
+            "agentName": "Reese Witherspoon",
             "department": "Customer Support",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "22/04/2026",
@@ -22091,7 +22766,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Aditya Kulkarni",
+            "agentName": "George Clooney",
             "department": "IT",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "23/04/2026",
@@ -22119,7 +22794,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Jio",
             "operatorStatus": "Closed",
-            "agentName": "Deepak Nair",
+            "agentName": "Matt Damon",
             "department": "Collections",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "25/04/2026",
@@ -22133,7 +22808,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Karan Banerjee",
+            "agentName": "Austin Butler",
             "department": "Sales",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "26/04/2026",
@@ -22147,7 +22822,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Swati Mishra",
+            "agentName": "Marion Cotillard",
             "department": "Accounts",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "27/04/2026",
@@ -22189,7 +22864,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Amit Saxena",
+            "agentName": "Gary Oldman",
             "department": "Marketing",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "02/04/2026",
@@ -22203,7 +22878,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Jio",
             "operatorStatus": "Closed",
-            "agentName": "Arjun Pillai",
+            "agentName": "Channing Tatum",
             "department": "Collections",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "03/04/2026",
@@ -22217,7 +22892,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Rajesh Khanna",
+            "agentName": "Russell Crowe",
             "department": "Sales",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "04/04/2026",
@@ -22231,7 +22906,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Neha Kapoor",
+            "agentName": "Charlize Theron",
             "department": "Accounts",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "05/04/2026",
@@ -22245,7 +22920,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Tanvi Sethi",
+            "agentName": "Natalie Dormer",
             "department": "Customer Support",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "06/04/2026",
@@ -22259,7 +22934,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Rajesh Khanna",
+            "agentName": "Russell Crowe",
             "department": "IT",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "07/04/2026",
@@ -22273,7 +22948,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Divya Nambiar",
+            "agentName": "Anne Hathaway",
             "department": "Marketing",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "08/04/2026",
@@ -22287,7 +22962,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Jio",
             "operatorStatus": "Closed",
-            "agentName": "Siddharth Rao",
+            "agentName": "Michael Fassbender",
             "department": "Collections",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "09/04/2026",
@@ -22301,7 +22976,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Anjali Trivedi",
+            "agentName": "Camila Mendes",
             "department": "Sales",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "10/04/2026",
@@ -22315,7 +22990,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Nikhil Agarwal",
+            "agentName": "Sebastian Stan",
             "department": "Accounts",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "11/04/2026",
@@ -22329,7 +23004,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Shreya Kulkarni",
+            "agentName": "Saoirse Ronan",
             "department": "Customer Support",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "12/04/2026",
@@ -22343,7 +23018,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Karan Banerjee",
+            "agentName": "Austin Butler",
             "department": "IT",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "13/04/2026",
@@ -22357,7 +23032,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Swati Mishra",
+            "agentName": "Marion Cotillard",
             "department": "Marketing",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "14/04/2026",
@@ -22371,7 +23046,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Jio",
             "operatorStatus": "Closed",
-            "agentName": "Gaurav Bhatt",
+            "agentName": "Liam Hemsworth",
             "department": "Collections",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "15/04/2026",
@@ -22399,7 +23074,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Amit Saxena",
+            "agentName": "Gary Oldman",
             "department": "Accounts",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "17/04/2026",
@@ -22413,7 +23088,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Meera Namboodiri",
+            "agentName": "Cate Blanchett",
             "department": "Customer Support",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "18/04/2026",
@@ -22427,7 +23102,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Rajesh Khanna",
+            "agentName": "Russell Crowe",
             "department": "IT",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "19/04/2026",
@@ -22441,7 +23116,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Neha Kapoor",
+            "agentName": "Charlize Theron",
             "department": "Marketing",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "20/04/2026",
@@ -22469,7 +23144,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Tarun Bhasin",
+            "agentName": "Oscar Isaac",
             "department": "Sales",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "22/04/2026",
@@ -22483,7 +23158,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Divya Nambiar",
+            "agentName": "Anne Hathaway",
             "department": "Accounts",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "23/04/2026",
@@ -22511,7 +23186,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Alok Shrivastav",
+            "agentName": "Ewan McGregor",
             "department": "IT",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "25/04/2026",
@@ -22553,7 +23228,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Karan Banerjee",
+            "agentName": "Austin Butler",
             "department": "Sales",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "28/04/2026",
@@ -22567,7 +23242,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Swati Mishra",
+            "agentName": "Marion Cotillard",
             "department": "Accounts",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "01/04/2026",
@@ -22581,7 +23256,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Aarav Mehta",
+            "agentName": "Ryan Gosling",
             "department": "Customer Support",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "02/04/2026",
@@ -22609,7 +23284,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Amit Saxena",
+            "agentName": "Gary Oldman",
             "department": "Marketing",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "04/04/2026",
@@ -22623,7 +23298,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Jio",
             "operatorStatus": "Closed",
-            "agentName": "Vikram Malhotra",
+            "agentName": "Liam Neeson",
             "department": "Collections",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "05/04/2026",
@@ -22637,7 +23312,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Rajesh Khanna",
+            "agentName": "Russell Crowe",
             "department": "Sales",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "06/04/2026",
@@ -22651,7 +23326,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Neha Kapoor",
+            "agentName": "Charlize Theron",
             "department": "Accounts",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "07/04/2026",
@@ -22679,7 +23354,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Deepak Nair",
+            "agentName": "Matt Damon",
             "department": "IT",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "09/04/2026",
@@ -22693,7 +23368,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Divya Nambiar",
+            "agentName": "Anne Hathaway",
             "department": "Marketing",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "10/04/2026",
@@ -22707,7 +23382,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Jio",
             "operatorStatus": "Closed",
-            "agentName": "Priya Singhania",
+            "agentName": "Kate Winslet",
             "department": "Collections",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "11/04/2026",
@@ -22735,7 +23410,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Rahul Joshi",
+            "agentName": "Paul Bettany",
             "department": "Accounts",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "13/04/2026",
@@ -22749,7 +23424,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Neha Kapoor",
+            "agentName": "Charlize Theron",
             "department": "Customer Support",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "14/04/2026",
@@ -22763,7 +23438,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Karan Banerjee",
+            "agentName": "Austin Butler",
             "department": "IT",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "15/04/2026",
@@ -22777,7 +23452,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Swati Mishra",
+            "agentName": "Marion Cotillard",
             "department": "Marketing",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "16/04/2026",
@@ -22791,7 +23466,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Jio",
             "operatorStatus": "Closed",
-            "agentName": "Divya Nambiar",
+            "agentName": "Anne Hathaway",
             "department": "Collections",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "17/04/2026",
@@ -22819,7 +23494,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Amit Saxena",
+            "agentName": "Gary Oldman",
             "department": "Accounts",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "19/04/2026",
@@ -22847,7 +23522,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Rajesh Khanna",
+            "agentName": "Russell Crowe",
             "department": "IT",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "21/04/2026",
@@ -22861,7 +23536,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Neha Kapoor",
+            "agentName": "Charlize Theron",
             "department": "Marketing",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "22/04/2026",
@@ -22875,7 +23550,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Jio",
             "operatorStatus": "Closed",
-            "agentName": "Nikhil Agarwal",
+            "agentName": "Sebastian Stan",
             "department": "Collections",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "23/04/2026",
@@ -22889,7 +23564,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Shreya Kulkarni",
+            "agentName": "Saoirse Ronan",
             "department": "Sales",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "24/04/2026",
@@ -22903,7 +23578,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Divya Nambiar",
+            "agentName": "Anne Hathaway",
             "department": "Accounts",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "25/04/2026",
@@ -22917,7 +23592,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Ritu Choudhary",
+            "agentName": "Elizabeth Olsen",
             "department": "Customer Support",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "26/04/2026",
@@ -22931,7 +23606,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Gaurav Bhatt",
+            "agentName": "Liam Hemsworth",
             "department": "IT",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "27/04/2026",
@@ -22945,7 +23620,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Swati Mishra",
+            "agentName": "Marion Cotillard",
             "department": "Marketing",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "28/04/2026",
@@ -22959,7 +23634,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Jio",
             "operatorStatus": "Closed",
-            "agentName": "Varun Hegde",
+            "agentName": "Josh Brolin",
             "department": "Collections",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "01/04/2026",
@@ -22973,7 +23648,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Karan Banerjee",
+            "agentName": "Austin Butler",
             "department": "Sales",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "02/04/2026",
@@ -22987,7 +23662,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Swati Mishra",
+            "agentName": "Marion Cotillard",
             "department": "Accounts",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "03/04/2026",
@@ -23029,7 +23704,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Amit Saxena",
+            "agentName": "Gary Oldman",
             "department": "Marketing",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "06/04/2026",
@@ -23057,7 +23732,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Rajesh Khanna",
+            "agentName": "Russell Crowe",
             "department": "Sales",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "08/04/2026",
@@ -23071,7 +23746,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Neha Kapoor",
+            "agentName": "Charlize Theron",
             "department": "Accounts",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "09/04/2026",
@@ -23113,7 +23788,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Divya Nambiar",
+            "agentName": "Anne Hathaway",
             "department": "Marketing",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "12/04/2026",
@@ -23141,7 +23816,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Aarav Mehta",
+            "agentName": "Ryan Gosling",
             "department": "Sales",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "14/04/2026",
@@ -23155,7 +23830,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Rohan Varma",
+            "agentName": "Robert Pattinson",
             "department": "Accounts",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "15/04/2026",
@@ -23169,7 +23844,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Kavita Rao",
+            "agentName": "Jessica Chastain",
             "department": "Customer Support",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "16/04/2026",
@@ -23183,7 +23858,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Karan Banerjee",
+            "agentName": "Austin Butler",
             "department": "IT",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "17/04/2026",
@@ -23197,7 +23872,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Swati Mishra",
+            "agentName": "Marion Cotillard",
             "department": "Marketing",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "18/04/2026",
@@ -23211,7 +23886,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Jio",
             "operatorStatus": "Closed",
-            "agentName": "Aditya Kulkarni",
+            "agentName": "George Clooney",
             "department": "Collections",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "19/04/2026",
@@ -23239,7 +23914,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Amit Saxena",
+            "agentName": "Gary Oldman",
             "department": "Accounts",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "21/04/2026",
@@ -23253,7 +23928,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Jio",
             "operatorStatus": "Active",
-            "agentName": "Suresh Menon",
+            "agentName": "Kevin Costner",
             "department": "Sales",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23267,7 +23942,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Priya Singhania",
+            "agentName": "Kate Winslet",
             "department": "Accounts",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23281,7 +23956,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Divya Nambiar",
+            "agentName": "Anne Hathaway",
             "department": "Customer Support",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23295,7 +23970,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Rahul Joshi",
+            "agentName": "Paul Bettany",
             "department": "IT",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23309,7 +23984,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Neha Kapoor",
+            "agentName": "Charlize Theron",
             "department": "Marketing",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23323,7 +23998,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Jio",
             "operatorStatus": "Active",
-            "agentName": "Arjun Pillai",
+            "agentName": "Channing Tatum",
             "department": "Collections",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23337,7 +24012,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Manish Tiwari",
+            "agentName": "Ethan Hawke",
             "department": "Sales",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23351,7 +24026,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Karan Banerjee",
+            "agentName": "Austin Butler",
             "department": "Accounts",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23365,7 +24040,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Swati Mishra",
+            "agentName": "Marion Cotillard",
             "department": "Customer Support",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23379,7 +24054,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Rajesh Khanna",
+            "agentName": "Russell Crowe",
             "department": "IT",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23407,7 +24082,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Amit Saxena",
+            "agentName": "Gary Oldman",
             "department": "Collections",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23421,7 +24096,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Anjali Trivedi",
+            "agentName": "Camila Mendes",
             "department": "Sales",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23435,7 +24110,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Rajesh Khanna",
+            "agentName": "Russell Crowe",
             "department": "Accounts",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23449,7 +24124,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Neha Kapoor",
+            "agentName": "Charlize Theron",
             "department": "Customer Support",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23463,7 +24138,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Jio",
             "operatorStatus": "Active",
-            "agentName": "Amit Saxena",
+            "agentName": "Gary Oldman",
             "department": "IT",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23477,7 +24152,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Ritu Choudhary",
+            "agentName": "Elizabeth Olsen",
             "department": "Marketing",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23491,7 +24166,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Divya Nambiar",
+            "agentName": "Anne Hathaway",
             "department": "Collections",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23505,7 +24180,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Swati Mishra",
+            "agentName": "Marion Cotillard",
             "department": "Sales",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23519,7 +24194,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Varun Hegde",
+            "agentName": "Josh Brolin",
             "department": "Accounts",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23533,7 +24208,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Jio",
             "operatorStatus": "Active",
-            "agentName": "Meera Namboodiri",
+            "agentName": "Cate Blanchett",
             "department": "Customer Support",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23547,7 +24222,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Karan Banerjee",
+            "agentName": "Austin Butler",
             "department": "IT",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23561,7 +24236,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Karan Banerjee",
+            "agentName": "Austin Butler",
             "department": "Marketing",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23575,7 +24250,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Swati Mishra",
+            "agentName": "Marion Cotillard",
             "department": "Collections",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23589,7 +24264,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Tarun Bhasin",
+            "agentName": "Oscar Isaac",
             "department": "Sales",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23617,7 +24292,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Amit Saxena",
+            "agentName": "Gary Oldman",
             "department": "Customer Support",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23631,7 +24306,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Alok Shrivastav",
+            "agentName": "Ewan McGregor",
             "department": "IT",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23645,7 +24320,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Rajesh Khanna",
+            "agentName": "Russell Crowe",
             "department": "Marketing",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23659,7 +24334,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Neha Kapoor",
+            "agentName": "Charlize Theron",
             "department": "Collections",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23701,7 +24376,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Divya Nambiar",
+            "agentName": "Anne Hathaway",
             "department": "Customer Support",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23715,7 +24390,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Rohan Varma",
+            "agentName": "Robert Pattinson",
             "department": "IT",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23729,7 +24404,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Kavita Rao",
+            "agentName": "Jessica Chastain",
             "department": "Marketing",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23743,7 +24418,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Jio",
             "operatorStatus": "Active",
-            "agentName": "Vikram Malhotra",
+            "agentName": "Liam Neeson",
             "department": "Collections",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23757,7 +24432,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Pooja Deshmukh",
+            "agentName": "Reese Witherspoon",
             "department": "Sales",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23771,7 +24446,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Karan Banerjee",
+            "agentName": "Austin Butler",
             "department": "Accounts",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23785,7 +24460,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Swati Mishra",
+            "agentName": "Marion Cotillard",
             "department": "Customer Support",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23799,7 +24474,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Deepak Nair",
+            "agentName": "Matt Damon",
             "department": "IT",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23827,7 +24502,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Amit Saxena",
+            "agentName": "Gary Oldman",
             "department": "Collections",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23855,7 +24530,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Rajesh Khanna",
+            "agentName": "Russell Crowe",
             "department": "Accounts",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23869,7 +24544,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Neha Kapoor",
+            "agentName": "Charlize Theron",
             "department": "Customer Support",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23883,7 +24558,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Jio",
             "operatorStatus": "Active",
-            "agentName": "Arjun Pillai",
+            "agentName": "Channing Tatum",
             "department": "IT",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23897,7 +24572,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Manish Tiwari",
+            "agentName": "Ethan Hawke",
             "department": "Marketing",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23911,7 +24586,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Divya Nambiar",
+            "agentName": "Anne Hathaway",
             "department": "Collections",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23925,7 +24600,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Tanvi Sethi",
+            "agentName": "Natalie Dormer",
             "department": "Sales",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23939,7 +24614,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Rajesh Khanna",
+            "agentName": "Russell Crowe",
             "department": "Accounts",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23967,7 +24642,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Siddharth Rao",
+            "agentName": "Michael Fassbender",
             "department": "IT",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23981,7 +24656,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Karan Banerjee",
+            "agentName": "Austin Butler",
             "department": "Marketing",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -23995,7 +24670,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Swati Mishra",
+            "agentName": "Marion Cotillard",
             "department": "Collections",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -24009,7 +24684,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Shreya Kulkarni",
+            "agentName": "Saoirse Ronan",
             "department": "Sales",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -24037,7 +24712,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Amit Saxena",
+            "agentName": "Gary Oldman",
             "department": "Customer Support",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -24051,7 +24726,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Gaurav Bhatt",
+            "agentName": "Liam Hemsworth",
             "department": "IT",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -24065,7 +24740,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Rajesh Khanna",
+            "agentName": "Russell Crowe",
             "department": "Marketing",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -24079,7 +24754,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Neha Kapoor",
+            "agentName": "Charlize Theron",
             "department": "Collections",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -24093,7 +24768,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Jio",
             "operatorStatus": "Active",
-            "agentName": "Meera Namboodiri",
+            "agentName": "Cate Blanchett",
             "department": "Sales",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -24107,7 +24782,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Karan Banerjee",
+            "agentName": "Austin Butler",
             "department": "Accounts",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -24121,7 +24796,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Divya Nambiar",
+            "agentName": "Anne Hathaway",
             "department": "Customer Support",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -24149,7 +24824,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Tarun Bhasin",
+            "agentName": "Oscar Isaac",
             "department": "Marketing",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -24191,7 +24866,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "CHINMAY FINLEASE LIMITED",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Karan Banerjee",
+            "agentName": "Austin Butler",
             "department": "Accounts",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -24303,7 +24978,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "LENDITT",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Neha Kapoor",
+            "agentName": "Charlize Theron",
             "department": "Accounts",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "01/05/2026",
@@ -24317,7 +24992,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "LENDITT",
             "operator": "Vodafone",
             "operatorStatus": "Closed",
-            "agentName": "Pooja Deshmukh",
+            "agentName": "Reese Witherspoon",
             "department": "Customer Support",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "02/05/2026",
@@ -24331,7 +25006,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "LENDITT",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Aditya Kulkarni",
+            "agentName": "George Clooney",
             "department": "IT",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "03/05/2026",
@@ -24345,7 +25020,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "LENDITT",
             "operator": "Vodafone",
             "operatorStatus": "Closed",
-            "agentName": "Divya Nambiar",
+            "agentName": "Anne Hathaway",
             "department": "Marketing",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "04/05/2026",
@@ -24359,7 +25034,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "LENDITT",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Deepak Nair",
+            "agentName": "Matt Damon",
             "department": "Collections",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "05/05/2026",
@@ -24373,7 +25048,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "LENDITT",
             "operator": "Vodafone",
             "operatorStatus": "Closed",
-            "agentName": "Suresh Menon",
+            "agentName": "Kevin Costner",
             "department": "Sales",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "06/05/2026",
@@ -24387,7 +25062,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "LENDITT",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Priya Singhania",
+            "agentName": "Kate Winslet",
             "department": "Accounts",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "07/05/2026",
@@ -24415,7 +25090,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "LENDITT",
             "operator": "Airtel",
             "operatorStatus": "Closed",
-            "agentName": "Karan Banerjee",
+            "agentName": "Austin Butler",
             "department": "IT",
             "companyStatus": "Cancel Request",
             "cancelRequestDate": "09/05/2026",
@@ -24429,7 +25104,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "LENDITT",
             "operator": "Vodafone",
             "operatorStatus": "Active",
-            "agentName": "Divya Nambiar",
+            "agentName": "Anne Hathaway",
             "department": "Customer Support",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -24443,7 +25118,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "LENDITT",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Arjun Pillai",
+            "agentName": "Channing Tatum",
             "department": "IT",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -24457,7 +25132,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "LENDITT",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Manish Tiwari",
+            "agentName": "Ethan Hawke",
             "department": "Marketing",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -24471,7 +25146,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "LENDITT",
             "operator": "Vodafone",
             "operatorStatus": "Active",
-            "agentName": "Divya Nambiar",
+            "agentName": "Anne Hathaway",
             "department": "Collections",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -24485,7 +25160,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "LENDITT",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Tanvi Sethi",
+            "agentName": "Natalie Dormer",
             "department": "Sales",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -24499,7 +25174,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "LENDITT",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Karan Banerjee",
+            "agentName": "Austin Butler",
             "department": "Accounts",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -24513,7 +25188,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "LENDITT",
             "operator": "Vodafone",
             "operatorStatus": "Active",
-            "agentName": "Swati Mishra",
+            "agentName": "Marion Cotillard",
             "department": "Customer Support",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -24527,7 +25202,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "LENDITT",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Siddharth Rao",
+            "agentName": "Michael Fassbender",
             "department": "IT",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -24555,7 +25230,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "LENDITT",
             "operator": "Vodafone",
             "operatorStatus": "Active",
-            "agentName": "Amit Saxena",
+            "agentName": "Gary Oldman",
             "department": "Collections",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -24569,7 +25244,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "LENDITT",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Shreya Kulkarni",
+            "agentName": "Saoirse Ronan",
             "department": "Sales",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -24583,7 +25258,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "LENDITT",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Rajesh Khanna",
+            "agentName": "Russell Crowe",
             "department": "Accounts",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -24597,7 +25272,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "LENDITT",
             "operator": "Vodafone",
             "operatorStatus": "Active",
-            "agentName": "Neha Kapoor",
+            "agentName": "Charlize Theron",
             "department": "Customer Support",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -24611,7 +25286,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             "company": "LENDITT",
             "operator": "Airtel",
             "operatorStatus": "Active",
-            "agentName": "Gaurav Bhatt",
+            "agentName": "Liam Hemsworth",
             "department": "Accounts",
             "companyStatus": "In Use",
             "cancelRequestDate": "",
@@ -24626,7 +25301,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         id: "REQ-REP-101",
         date: "21/10/2026",
         urgency: "High (Calling Blocked)",
-        agentName: "Tonu Sharma",
+        agentName: "Zoe Saldana",
         department: "Sales",
         oldSimId: "sim-4",
         oldSimNumber: "8511174015",
@@ -24634,7 +25309,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         operator: "Airtel",
         reason: "Physical SIM Damaged / Network Loss",
         notes: "Agent calling completely blocked today, high impact on collection pipeline",
-        requestedBy: "Team Lead (Harish Patel)",
+        requestedBy: "Team Lead (Harrison Ford)",
         status: "Pending Admin Action",
         newSimId: null,
         newSimNumber: null,
@@ -24644,7 +25319,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         id: "REQ-REP-102",
         date: "20/10/2026",
         urgency: "Normal",
-        agentName: "Mayur Prajapati",
+        agentName: "Tom Cruise",
         department: "Accounts",
         oldSimId: "sim-13",
         oldSimNumber: "7600095817",
@@ -24664,7 +25339,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
       {
         id: "REQ-REP-102",
         date: "21/10/2026",
-        agentName: "Mayur Prajapati",
+        agentName: "Tom Cruise",
         department: "Accounts",
         oldSimNumber: "7600095817",
         newSimNumber: "7600300226",
@@ -24694,7 +25369,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
       {
         id: "REQ-REP-092",
         date: "17/03/2026",
-        agentName: "Tonu Sharma",
+        agentName: "Zoe Saldana",
         department: "Sales",
         oldSimNumber: "8511174905",
         newSimNumber: "8511174015",
@@ -26238,10 +26913,10 @@ TRAI directive: Mandatory evidence within 5 days.`;
         { id: 21, date: '21-10-2026', disbursed: '₹9,15,000', disbursedNum: 915000, repayment: '₹3,42,100', repaymentNum: 342100, interest: '₹26,800', expense: '₹0', loansCount: 11, netCash: '-₹5,72,900' }
       ],
       refunds: [
-        { id: 'RF-2026-891', loanId: 'LN-102948', name: 'Amul Roy', amount: '₹14,500', reason: 'Excess NACH debit on closing', ref: 'pay_P19xX091', date: '20-10-2026', status: 'Completed' },
-        { id: 'RF-2026-892', loanId: 'LN-102933', name: 'Ariel Elves', amount: '₹28,000', reason: 'Foreclosure overpayment reconciliation', ref: 'pay_K81aA432', date: '19-10-2026', status: 'Processing' },
-        { id: 'RF-2026-893', loanId: 'LN-102936', name: 'Alisa M.', amount: '₹4,920', reason: 'Double processing fee reversal', ref: 'pay_M99zQ882', date: '18-10-2026', status: 'Completed' },
-        { id: 'RF-2026-894', loanId: 'LN-102911', name: 'Arvin White', amount: '₹12,000', reason: 'Pre-EMI duplicate payment', ref: 'pay_X22pL119', date: '16-10-2026', status: 'Pending Approval' }
+        { id: 'RF-2026-891', loanId: 'LN-102948', name: 'Aamir Khan', amount: '₹14,500', reason: 'Excess NACH debit on closing', ref: 'pay_P19xX091', date: '20-10-2026', status: 'Completed' },
+        { id: 'RF-2026-892', loanId: 'LN-102933', name: 'Ayushmann Khurrana', amount: '₹28,000', reason: 'Foreclosure overpayment reconciliation', ref: 'pay_K81aA432', date: '19-10-2026', status: 'Processing' },
+        { id: 'RF-2026-893', loanId: 'LN-102936', name: 'Katrina Kaif M.', amount: '₹4,920', reason: 'Double processing fee reversal', ref: 'pay_M99zQ882', date: '18-10-2026', status: 'Completed' },
+        { id: 'RF-2026-894', loanId: 'LN-102911', name: 'Sidharth Malhotra', amount: '₹12,000', reason: 'Pre-EMI duplicate payment', ref: 'pay_X22pL119', date: '16-10-2026', status: 'Pending Approval' }
       ],
       cancelled: [
         { loanId: 'LN-88102', reason: 'Applicant opted out prior to e-sign', createdAt: '28-10-2026 10:15 AM' },
@@ -26607,9 +27282,11 @@ TRAI directive: Mandatory evidence within 5 days.`;
           savedKey = 'financials';
         } else if (hash === 'marketing') {
           savedKey = 'marketing';
+        } else if (hash === 'taskmanager' || hash === 'tasks' || hash === 'qa' || hash === 'testcases') {
+          savedKey = 'taskmanager';
         }
         else {
-          savedKey = localStorage.getItem('lastActiveRailItem') || 'chat';
+          savedKey = localStorage.getItem('lastActiveRailItem') || 'home';
           if (!window.location.hash) {
             savedKey = 'home';
           }
@@ -26634,14 +27311,17 @@ TRAI directive: Mandatory evidence within 5 days.`;
         accounts: 'railItemAccounts',
         branches: 'railItemBranches',
         reports: 'railItemReports',
-        chat: 'railItemChat',
+        chat: 'railItemConversations',
         conversations: 'railItemConversations',
+        outbound_omni: 'railItemOutboundOmni',
         contacts: 'railItemContacts',
         settings: 'railItemSettings',
         legal: 'railItemLegal',
         misc: 'railItemMisc',
         activity: 'railItemActivity',
-        analytics: 'railItemAnalytics'
+        analytics: 'railItemAnalytics',
+        taskmanager: 'railItemTaskManager',
+        tasks_management: 'railItemTaskManager'
       };
       const btnId = railMap[savedKey] || 'railItemHome';
       const targetBtn = document.getElementById(btnId) || document.getElementById('railItemHome');
@@ -26687,6 +27367,13 @@ TRAI directive: Mandatory evidence within 5 days.`;
         openEditBannerModal('mb_1');
         toggleMktDatePicker();
       }
+
+      window.addEventListener('hashchange', function() {
+        const h = window.location.hash.replace('#', '');
+        if (h === 'taskmanager' || h === 'tasks' || h === 'testcases') {
+          switchRailItem('taskmanager');
+        }
+      });
     }, 60);
 
     /* =========================================================
@@ -26695,7 +27382,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
     const USERS_REGISTERED_DATA = [
       {
         mobile: '+91 91234 50101',
-        name: 'Aarav Sharma',
+        name: 'Shah Rukh Khan',
         id: '8420101',
         nextDate: '-',
         verified: 'No',
@@ -26709,7 +27396,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         epfoCredit: '₹0',
         avgCredit: '₹0',
         company: 'Vertex Digital Solutions',
-        email: 'aarav.sharma@example.com',
+        email: 'shahrukh.khan@example.com',
         city: 'Pune',
         state: 'MAHARASHTRA',
         employment: 'Salaried',
@@ -26738,7 +27425,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
       },
       {
         mobile: '+91 91234 50102',
-        name: 'Priya Patel',
+        name: 'Priyanka Chopra',
         id: '8420102',
         nextDate: '-',
         verified: 'Yes',
@@ -26781,7 +27468,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
       },
       {
         mobile: '+91 91234 50103',
-        name: 'Rohan Verma',
+        name: 'Salman Khan',
         id: '8420103',
         nextDate: '-',
         verified: 'No',
@@ -26795,7 +27482,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         epfoCredit: '₹0',
         avgCredit: '₹0',
         company: 'Starlight Retail',
-        email: 'rohan.verma@example.com',
+        email: 'salman.khan@example.com',
         city: 'Jaipur',
         state: 'RAJASTHAN',
         employment: 'Salaried',
@@ -26824,7 +27511,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
       },
       {
         mobile: '+91 91234 50104',
-        name: 'Ananya Iyer',
+        name: 'Angelina Jolie',
         id: '8420104',
         nextDate: '-',
         verified: 'Yes',
@@ -26867,7 +27554,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
       },
       {
         mobile: '+91 91234 50105',
-        name: 'Vikram Malhotra',
+        name: 'Ranbir Kapoor',
         id: '8420105',
         nextDate: '-',
         verified: 'No',
@@ -26881,7 +27568,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         epfoCredit: '₹0',
         avgCredit: '₹0',
         company: 'Apex Logistics Hub',
-        email: 'vikram.m@example.com',
+        email: 'ranbir.k@example.com',
         city: 'Nagpur',
         state: 'MAHARASHTRA',
         employment: 'Salaried',
@@ -26910,7 +27597,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
       },
       {
         mobile: '+91 91234 50106',
-        name: 'Neha Gupta',
+        name: 'Rani Mukerji',
         id: '8420106',
         nextDate: '-',
         verified: 'Yes',
@@ -26996,7 +27683,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
       },
       {
         mobile: '+91 91234 50108',
-        name: 'Kavita Rao',
+        name: 'Jessica Chastain',
         id: '8420108',
         nextDate: '-',
         verified: 'No',
@@ -27039,7 +27726,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
       },
       {
         mobile: '+91 91234 50109',
-        name: 'Sameer Joshi',
+        name: 'Ajay Devgn',
         id: '8420109',
         nextDate: '-',
         verified: 'Yes',
@@ -27082,7 +27769,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
       },
       {
         mobile: '+91 91234 50110',
-        name: 'Divya Sundaram',
+        name: 'Madhuri Dixit',
         id: '8420110',
         nextDate: '-',
         verified: 'No',
@@ -27125,7 +27812,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
       },
       {
         mobile: '+91 91234 50111',
-        name: 'Arjun Nair',
+        name: 'Arjun Kapoor',
         id: '8420111',
         nextDate: '-',
         verified: 'Yes',
@@ -27168,7 +27855,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
       },
       {
         mobile: '+91 91234 50112',
-        name: 'Meera Sengupta',
+        name: 'Anushka Sharma',
         id: '8420112',
         nextDate: '-',
         verified: 'Yes',
@@ -27248,7 +27935,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
     const USERS_BLOCKED_DATA = [
       {
         mobile: '-',
-        name: 'Aman Deep Singh',
+        name: 'John Abraham',
         id: '8420301',
         nextDate: '-',
         verified: 'Yes',
@@ -27270,7 +27957,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         rejectedBy: '-',
         rejectRemark: '-',
         regDayStage: 'NOT ELIGIBLE',
-        assignCse: 'Sagar Rijwani',
+        assignCse: 'Cillian Murphy',
         lastCrmBy: '-',
         lastCrmRemark: '-',
         appInstall: 'Yes',
@@ -27298,7 +27985,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
       },
       {
         mobile: '-',
-        name: 'Pooja Deshmukh',
+        name: 'Reese Witherspoon',
         id: '8420302',
         nextDate: '-',
         verified: 'Yes',
@@ -27370,7 +28057,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         rejectedBy: '-',
         rejectRemark: '-',
         regDayStage: 'NOT ELIGIBLE',
-        assignCse: 'Tinkle Jivani',
+        assignCse: 'Nicole Kidman',
         lastCrmBy: '-',
         lastCrmRemark: '-',
         appInstall: 'Yes',
@@ -27420,7 +28107,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         rejectedBy: '-',
         rejectRemark: '-',
         regDayStage: 'NOT ELIGIBLE',
-        assignCse: 'Khushi Gala',
+        assignCse: 'Zendaya',
         lastCrmBy: '-',
         lastCrmRemark: '-',
         appInstall: 'Yes',
@@ -27470,7 +28157,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         rejectedBy: '-',
         rejectRemark: '-',
         regDayStage: 'NOT ELIGIBLE',
-        assignCse: 'Khushi Gala',
+        assignCse: 'Zendaya',
         lastCrmBy: '-',
         lastCrmRemark: '-',
         appInstall: 'Yes',
@@ -27570,7 +28257,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         rejectedBy: '-',
         rejectRemark: '-',
         regDayStage: 'NOT ELIGIBLE',
-        assignCse: 'Tinkle Jivani',
+        assignCse: 'Nicole Kidman',
         lastCrmBy: '-',
         lastCrmRemark: '-',
         appInstall: 'Yes',
@@ -27620,7 +28307,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         rejectedBy: '-',
         rejectRemark: '-',
         regDayStage: 'NOT ELIGIBLE',
-        assignCse: 'Khushi Gala',
+        assignCse: 'Zendaya',
         lastCrmBy: '-',
         lastCrmRemark: '-',
         appInstall: 'Yes',
@@ -27670,7 +28357,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         rejectedBy: '-',
         rejectRemark: '-',
         regDayStage: 'NOT ELIGIBLE',
-        assignCse: 'Tinkle Jivani',
+        assignCse: 'Nicole Kidman',
         lastCrmBy: '-',
         lastCrmRemark: '-',
         appInstall: 'Yes',
@@ -27720,7 +28407,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         rejectedBy: '-',
         rejectRemark: '-',
         regDayStage: 'NOT ELIGIBLE',
-        assignCse: 'Tinkle Jivani',
+        assignCse: 'Nicole Kidman',
         lastCrmBy: '-',
         lastCrmRemark: '-',
         appInstall: 'Yes',
@@ -27750,10 +28437,10 @@ TRAI directive: Mandatory evidence within 5 days.`;
 
     /* TAB 2: Web Registered Users (Dedicated 8-column schema matching Screenshot 4) */
     const USERS_WEB_REGISTERED_DATA = [
-      { name: 'Kavita Rawat', pan: '-', mobile: '-', salaryRange: '50,000 +', employment: 'Salaried', city: 'Kolkata', webType: 'LSP', createdDate: '11-11-2026' },
-      { name: 'Abhinav Sen', pan: '-', mobile: '-', salaryRange: '50,000 +', employment: 'Self-employed', city: 'COCHIN', webType: 'NBFC', createdDate: '11-11-2026' },
-      { name: 'Pooja Nair', pan: '-', mobile: '-', salaryRange: '25,000 - 50,000', employment: 'Salaried', city: 'Visakhapatnam', webType: 'LSP', createdDate: '11-10-2026' },
-      { name: 'Sunil Chhabra', pan: '-', mobile: '-', salaryRange: '25,000 - 50,000', employment: 'Salaried', city: 'Nanded', webType: 'NBFC', createdDate: '11-09-2026' },
+      { name: 'Shraddha Kapoor', pan: '-', mobile: '-', salaryRange: '50,000 +', employment: 'Salaried', city: 'Kolkata', webType: 'LSP', createdDate: '11-11-2026' },
+      { name: 'Saif Ali Khan', pan: '-', mobile: '-', salaryRange: '50,000 +', employment: 'Self-employed', city: 'COCHIN', webType: 'NBFC', createdDate: '11-11-2026' },
+      { name: 'Kiara Advani', pan: '-', mobile: '-', salaryRange: '25,000 - 50,000', employment: 'Salaried', city: 'Visakhapatnam', webType: 'LSP', createdDate: '11-10-2026' },
+      { name: 'Suniel Shetty', pan: '-', mobile: '-', salaryRange: '25,000 - 50,000', employment: 'Salaried', city: 'Nanded', webType: 'NBFC', createdDate: '11-09-2026' },
       { name: 'Namrata Patil', pan: '-', mobile: '-', salaryRange: '25,000 - 50,000', employment: 'Salaried', city: 'Vadodara', webType: 'NBFC', createdDate: '11-08-2026' },
       { name: 'Harish Godbole', pan: '-', mobile: '-', salaryRange: '50,000 +', employment: 'Salaried', city: 'RATNAGIRI', webType: 'LSP', createdDate: '11-08-2026' },
       { name: 'Divya Mathur', pan: '-', mobile: '-', salaryRange: '25,000 - 50,000', employment: 'Salaried', city: 'Indore', webType: 'LSP', createdDate: '11-08-2026' },
@@ -27764,8 +28451,8 @@ TRAI directive: Mandatory evidence within 5 days.`;
 
     /* TAB 3: Spend Analysis Users (Dedicated 18-column schema matching Screenshot 5 & Filters Popover) */
     const USERS_SPEND_ANALYSIS_DATA = [
-      { name: 'Aditi Sharma', mobile: '-', completedLoans: '6', enteredSalary: '₹45,000', totalBalance: '₹1,050.65', totalBankAccounts: '1', bank: 'BANK OF BARODA', lastFetchedDate: '02-11-2026', lastBalance: '₹26,315.07', salaryFetched: '₹46,524', salaryCount: '4', ecsBounce: '-', consentStartDate: '06-07-2026', consentEndDate: '06-07-2027', loanStatus: 'Rejected', dueStatus: 'On Time', userStatus: 'Cool-Off', appliedLoanStatus: 'NOT ELIGIBLE', filterStatus: 'Response rejected' },
-      { name: 'Pranav Kadam', mobile: '-', completedLoans: '4', enteredSalary: '₹38,000', totalBalance: '₹9,651.41', totalBankAccounts: '1', bank: 'IDBI', lastFetchedDate: '05-11-2026', lastBalance: '₹16,208.22', salaryFetched: '₹32,596', salaryCount: '4', ecsBounce: '-', consentStartDate: '07-08-2026', consentEndDate: '07-08-2027', loanStatus: 'Rejected', dueStatus: 'On Time', userStatus: 'Cool-Off', appliedLoanStatus: 'NOT ELIGIBLE', filterStatus: 'Response rejected' },
+      { name: 'Kriti Sanon', mobile: '-', completedLoans: '6', enteredSalary: '₹45,000', totalBalance: '₹1,050.65', totalBankAccounts: '1', bank: 'BANK OF BARODA', lastFetchedDate: '02-11-2026', lastBalance: '₹26,315.07', salaryFetched: '₹46,524', salaryCount: '4', ecsBounce: '-', consentStartDate: '06-07-2026', consentEndDate: '06-07-2027', loanStatus: 'Rejected', dueStatus: 'On Time', userStatus: 'Cool-Off', appliedLoanStatus: 'NOT ELIGIBLE', filterStatus: 'Response rejected' },
+      { name: 'Tiger Shroff', mobile: '-', completedLoans: '4', enteredSalary: '₹38,000', totalBalance: '₹9,651.41', totalBankAccounts: '1', bank: 'IDBI', lastFetchedDate: '05-11-2026', lastBalance: '₹16,208.22', salaryFetched: '₹32,596', salaryCount: '4', ecsBounce: '-', consentStartDate: '07-08-2026', consentEndDate: '07-08-2027', loanStatus: 'Rejected', dueStatus: 'On Time', userStatus: 'Cool-Off', appliedLoanStatus: 'NOT ELIGIBLE', filterStatus: 'Response rejected' },
       { name: 'Rupali Saxena', mobile: '-', completedLoans: '0', enteredSalary: '₹50,000', totalBalance: '₹531.40', totalBankAccounts: '1', bank: 'BOI', lastFetchedDate: '09-11-2026', lastBalance: '₹14,907.08', salaryFetched: '-', salaryCount: '-', ecsBounce: '-', consentStartDate: '17-06-2026', consentEndDate: '17-06-2027', loanStatus: 'Rejected', dueStatus: '-', userStatus: 'Cool-Off', appliedLoanStatus: 'NOT ELIGIBLE', filterStatus: 'Response rejected' },
       { name: 'Naveen Chandra', mobile: '-', completedLoans: '0', enteredSalary: '₹65,000', totalBalance: '₹245.54', totalBankAccounts: '1', bank: 'CANARA', lastFetchedDate: '03-11-2026', lastBalance: '₹15,327.21', salaryFetched: '-', salaryCount: '-', ecsBounce: '-', consentStartDate: '12-10-2026', consentEndDate: '12-10-2027', loanStatus: 'Rejected', dueStatus: '-', userStatus: 'Cool-Off', appliedLoanStatus: 'NOT ELIGIBLE', filterStatus: 'Response rejected' },
       { name: 'Kiran Bhatt', mobile: '-', completedLoans: '1', enteredSalary: '₹70,000', totalBalance: '₹200.00', totalBankAccounts: '1', bank: 'CANARA', lastFetchedDate: '02-11-2026', lastBalance: '₹44,437.00', salaryFetched: '₹71,420', salaryCount: '2', ecsBounce: '-', consentStartDate: '04-05-2026', consentEndDate: '04-05-2027', loanStatus: 'Active', dueStatus: 'Defaulter', userStatus: 'Active', appliedLoanStatus: 'REPAYMENT', filterStatus: 'Response received' },
@@ -28503,13 +29190,13 @@ TRAI directive: Mandatory evidence within 5 days.`;
         waitingTime: '2 days ago',
         waitSeverity: 'red',
         suspicious: 'Statement : 0',
-        assignedAnalyst: 'Priya Nair',
+        assignedAnalyst: 'Anne Hathaway',
         assignedCse: 'Arjun Sharma',
         loanId: 'LN-841021',
-        name: 'Aarav Sharma',
+        name: 'Shah Rukh Khan',
         mobile: '+91 91234 81001',
         device: 'Android',
-        lastCrmBy: 'Priya Nair',
+        lastCrmBy: 'Anne Hathaway',
         aiSummary: 'Verified (94%)',
         completedLoans: 0,
         category: 'New user',
@@ -28535,13 +29222,13 @@ TRAI directive: Mandatory evidence within 5 days.`;
         waitingTime: '5 hours ago',
         waitSeverity: 'red',
         suspicious: 'FCS : 1',
-        assignedAnalyst: 'Rohan Verma',
-        assignedCse: 'Divya Sundaram',
+        assignedAnalyst: 'Salman Khan',
+        assignedCse: 'Zoe Saldana',
         loanId: 'LN-841022',
-        name: 'Priya Patel',
+        name: 'Priyanka Chopra',
         mobile: '+91 91234 81002',
         device: 'Android',
-        lastCrmBy: 'Rohan Verma',
+        lastCrmBy: 'Salman Khan',
         aiSummary: 'Follow-up Required',
         completedLoans: 0,
         category: 'New user',
@@ -28568,9 +29255,9 @@ TRAI directive: Mandatory evidence within 5 days.`;
         waitSeverity: 'orange',
         suspicious: '-',
         assignedAnalyst: 'Siddharth Sen',
-        assignedCse: 'Kavita Rao',
+        assignedCse: 'Jessica Chastain',
         loanId: 'LN-841023',
-        name: 'Rohan Verma',
+        name: 'Salman Khan',
         mobile: '+91 91234 81003',
         device: 'iOS',
         lastCrmBy: '-',
@@ -28599,13 +29286,13 @@ TRAI directive: Mandatory evidence within 5 days.`;
         waitingTime: '2 hours ago',
         waitSeverity: 'orange',
         suspicious: '-',
-        assignedAnalyst: 'Meera Sengupta',
-        assignedCse: 'Sameer Joshi',
+        assignedAnalyst: 'Mila Kunis',
+        assignedCse: 'Chris Pratt',
         loanId: 'LN-841024',
-        name: 'Ananya Iyer',
+        name: 'Angelina Jolie',
         mobile: '+91 91234 81004',
         device: 'Android',
-        lastCrmBy: 'Meera Sengupta',
+        lastCrmBy: 'Mila Kunis',
         aiSummary: 'Verified (91%)',
         completedLoans: 1,
         category: 'Repeated user',
@@ -28623,7 +29310,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         lastUpdated: '02-11-2026',
         status: 'Pending',
         holdReason: 'Employment Proof Required',
-        holdBy: 'Meera Sengupta',
+        holdBy: 'Mila Kunis',
         holdDate: '03 Nov 2026 10:31 AM'
       },
       {
@@ -28631,13 +29318,13 @@ TRAI directive: Mandatory evidence within 5 days.`;
         waitingTime: '2 hours ago',
         waitSeverity: 'orange',
         suspicious: '-',
-        assignedAnalyst: 'Meera Sengupta',
-        assignedCse: 'Divya Sundaram',
+        assignedAnalyst: 'Mila Kunis',
+        assignedCse: 'Zoe Saldana',
         loanId: 'LN-841025',
-        name: 'Vikram Malhotra',
+        name: 'Ranbir Kapoor',
         mobile: '+91 91234 81005',
         device: 'Android',
-        lastCrmBy: 'Meera Sengupta',
+        lastCrmBy: 'Mila Kunis',
         aiSummary: '-',
         completedLoans: 14,
         category: 'Repeated user',
@@ -28663,13 +29350,13 @@ TRAI directive: Mandatory evidence within 5 days.`;
         waitingTime: '1 hour ago',
         waitSeverity: 'green',
         suspicious: '-',
-        assignedAnalyst: 'Meera Sengupta',
-        assignedCse: 'Aditya Sen',
+        assignedAnalyst: 'Mila Kunis',
+        assignedCse: 'Timothee Chalamet',
         loanId: 'LN-841026',
-        name: 'Neha Gupta',
+        name: 'Rani Mukerji',
         mobile: '+91 91234 81006',
         device: 'Android',
-        lastCrmBy: 'Meera Sengupta',
+        lastCrmBy: 'Mila Kunis',
         aiSummary: 'Verified (96%)',
         completedLoans: 1,
         category: 'New user',
@@ -28695,13 +29382,13 @@ TRAI directive: Mandatory evidence within 5 days.`;
         waitingTime: '1 hour ago',
         waitSeverity: 'green',
         suspicious: '-',
-        assignedAnalyst: 'Meera Sengupta',
-        assignedCse: 'Divya Sundaram',
+        assignedAnalyst: 'Mila Kunis',
+        assignedCse: 'Zoe Saldana',
         loanId: 'LN-841027',
         name: 'Rajesh Khanna',
         mobile: '+91 91234 81007',
         device: 'Android',
-        lastCrmBy: 'Meera Sengupta',
+        lastCrmBy: 'Mila Kunis',
         aiSummary: '-',
         completedLoans: 2,
         category: 'Repeated user',
@@ -28727,10 +29414,10 @@ TRAI directive: Mandatory evidence within 5 days.`;
         waitingTime: '1 hour ago',
         waitSeverity: 'green',
         suspicious: 'Statement : 0',
-        assignedAnalyst: 'Priya Nair',
+        assignedAnalyst: 'Anne Hathaway',
         assignedCse: 'Arjun Sharma',
         loanId: 'LN-841028',
-        name: 'Kavita Rao',
+        name: 'Jessica Chastain',
         mobile: '+91 91234 81008',
         device: 'Android',
         lastCrmBy: '-',
@@ -28759,10 +29446,10 @@ TRAI directive: Mandatory evidence within 5 days.`;
         waitingTime: '45 mins ago',
         waitSeverity: 'green',
         suspicious: '-',
-        assignedAnalyst: 'Vikramaditya Roy',
-        assignedCse: 'Sameer Joshi',
+        assignedAnalyst: 'Al Pacino',
+        assignedCse: 'Chris Pratt',
         loanId: 'LN-841029',
-        name: 'Sameer Joshi',
+        name: 'Ajay Devgn',
         mobile: '+91 91234 81009',
         device: 'iOS',
         lastCrmBy: '-',
@@ -28791,13 +29478,13 @@ TRAI directive: Mandatory evidence within 5 days.`;
         waitingTime: 'Completed',
         waitSeverity: 'green',
         suspicious: '-',
-        assignedAnalyst: 'Priya Nair',
+        assignedAnalyst: 'Anne Hathaway',
         assignedCse: 'Arjun Sharma',
         loanId: 'LN-841030',
-        name: 'Divya Sundaram',
+        name: 'Madhuri Dixit',
         mobile: '+91 91234 81010',
         device: 'iOS',
-        lastCrmBy: 'Priya Nair',
+        lastCrmBy: 'Anne Hathaway',
         aiSummary: 'Verified (98%)',
         completedLoans: 2,
         category: 'New user',
@@ -28823,13 +29510,13 @@ TRAI directive: Mandatory evidence within 5 days.`;
         waitingTime: 'Completed',
         waitSeverity: 'green',
         suspicious: '-',
-        assignedAnalyst: 'Rohan Verma',
-        assignedCse: 'Divya Sundaram',
+        assignedAnalyst: 'Salman Khan',
+        assignedCse: 'Zoe Saldana',
         loanId: 'LN-841031',
-        name: 'Arjun Nair',
+        name: 'Arjun Kapoor',
         mobile: '+91 91234 81011',
         device: 'Android',
-        lastCrmBy: 'Rohan Verma',
+        lastCrmBy: 'Salman Khan',
         aiSummary: 'Verified (95%)',
         completedLoans: 4,
         category: 'Repeated user',
@@ -28856,9 +29543,9 @@ TRAI directive: Mandatory evidence within 5 days.`;
         waitSeverity: 'green',
         suspicious: '-',
         assignedAnalyst: 'Siddharth Sen',
-        assignedCse: 'Kavita Rao',
+        assignedCse: 'Jessica Chastain',
         loanId: 'LN-841032',
-        name: 'Meera Sengupta',
+        name: 'Anushka Sharma',
         mobile: '+91 91234 81012',
         device: 'Android',
         lastCrmBy: 'Siddharth Sen',
@@ -28887,10 +29574,10 @@ TRAI directive: Mandatory evidence within 5 days.`;
         waitingTime: 'Declined',
         waitSeverity: 'red',
         suspicious: 'Statement : 0',
-        assignedAnalyst: 'Priya Nair',
+        assignedAnalyst: 'Anne Hathaway',
         assignedCse: 'Arjun Sharma',
         loanId: 'LN-841033',
-        name: 'Suresh Menon',
+        name: 'Kevin Costner',
         mobile: '+91 91234 81013',
         device: 'Android',
         lastCrmBy: 'Arjun Sharma',
@@ -28919,13 +29606,13 @@ TRAI directive: Mandatory evidence within 5 days.`;
         waitingTime: 'Declined',
         waitSeverity: 'red',
         suspicious: '-',
-        assignedAnalyst: 'Rohan Verma',
-        assignedCse: 'Divya Sundaram',
+        assignedAnalyst: 'Salman Khan',
+        assignedCse: 'Zoe Saldana',
         loanId: 'LN-841034',
         name: 'Pooja Agarwal',
         mobile: '+91 91234 81014',
         device: 'iOS',
-        lastCrmBy: 'Divya Sundaram',
+        lastCrmBy: 'Zoe Saldana',
         aiSummary: 'Incomplete Documentation',
         completedLoans: 0,
         category: 'Repeated user',
@@ -28943,7 +29630,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         lastUpdated: '28-10-2026',
         status: 'Step Decline',
         holdReason: 'PDF Password incorrect limit reached',
-        holdBy: 'Divya Sundaram',
+        holdBy: 'Zoe Saldana',
         holdDate: '28 Oct 2026 11:30 AM'
       },
       {
@@ -28952,12 +29639,12 @@ TRAI directive: Mandatory evidence within 5 days.`;
         waitSeverity: 'red',
         suspicious: 'FCS : 1',
         assignedAnalyst: 'Siddharth Sen',
-        assignedCse: 'Kavita Rao',
+        assignedCse: 'Jessica Chastain',
         loanId: 'LN-841035',
         name: 'Deepak Varma',
         mobile: '+91 91234 81015',
         device: 'Android',
-        lastCrmBy: 'Kavita Rao',
+        lastCrmBy: 'Jessica Chastain',
         aiSummary: 'Bureau Score Below Cutoff',
         completedLoans: 0,
         category: 'New user',
@@ -28983,13 +29670,13 @@ TRAI directive: Mandatory evidence within 5 days.`;
         waitingTime: 'Rejected',
         waitSeverity: 'red',
         suspicious: '-',
-        assignedAnalyst: 'Vikramaditya Roy',
-        assignedCse: 'Sameer Joshi',
+        assignedAnalyst: 'Al Pacino',
+        assignedCse: 'Chris Pratt',
         loanId: 'LN-841036',
         name: 'Sunil Kulkarni',
         mobile: '+91 91234 81016',
         device: 'Android',
-        lastCrmBy: 'Sameer Joshi',
+        lastCrmBy: 'Chris Pratt',
         aiSummary: 'Employer Blacklisted',
         completedLoans: 1,
         category: 'Repeated user',
@@ -29031,7 +29718,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
        ========================================================================= */
     const LMS_INCOMING_CALL_CUSTOMERS = [
       {
-        name: 'Aarav Sharma',
+        name: 'Shah Rukh Khan',
         phone: '+91 98765 01011',
         platform: 'Chinmay',
         app: 'Chinmay',
@@ -29043,7 +29730,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         stage: 'KYC',
         stuckReason: 'AA failed',
         timeStuck: '18 min',
-        lastCrmAgent: 'Mansi Banerjee',
+        lastCrmAgent: 'Sandra Bullock',
         lastCrmTime: 'Today, 11:45 AM',
         lastFeedback: 'Customer requested OTP verification support; callback scheduled after document review.',
         callHistory: [
@@ -29054,7 +29741,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         ]
       },
       {
-        name: 'Rohan Verma',
+        name: 'Salman Khan',
         phone: '+91 98201 44512',
         platform: 'Chinmay',
         app: 'Chinmay',
@@ -29066,7 +29753,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         stage: 'Bank Statements',
         stuckReason: 'Penny Drop Failed',
         timeStuck: '25 min',
-        lastCrmAgent: 'Divya Lakhani',
+        lastCrmAgent: 'Gal Gadot',
         lastCrmTime: 'Today, 01:30 PM',
         lastFeedback: 'Confirmed IFSC mismatch on beneficiary bank account.',
         callHistory: [
@@ -29077,7 +29764,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         ]
       },
       {
-        name: 'Priya Patel',
+        name: 'Priyanka Chopra',
         phone: '+91 98765 01012',
         platform: 'Lenditt',
         app: 'Lenditt',
@@ -29112,7 +29799,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         stage: 'Selfie',
         stuckReason: 'Selfie Retry Limit',
         timeStuck: '34 min',
-        lastCrmAgent: 'Vinayak Modanwal',
+        lastCrmAgent: 'Will Smith',
         lastCrmTime: 'Today, 03:15 PM',
         lastFeedback: 'Camera permission glitch on Android 14; suggested app cache clear.',
         callHistory: [
@@ -29135,7 +29822,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         stage: 'E-Sign',
         stuckReason: 'Aadhaar OTP Timeout',
         timeStuck: '9 min',
-        lastCrmAgent: 'Shivam Nishad',
+        lastCrmAgent: 'Mark Ruffalo',
         lastCrmTime: 'Today, 02:45 PM',
         lastFeedback: 'Customer requested OTP resend via Digilocker.',
         callHistory: [
@@ -29216,7 +29903,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
       if (timeEl) timeEl.textContent = c.timeStuck || '18 min';
 
       // Last CRM note
-      const crmAgentName = c.lastCrmAgent || c.lastCrmBy || 'Mansi Banerjee';
+      const crmAgentName = c.lastCrmAgent || c.lastCrmBy || 'Sandra Bullock';
       if (crmAgentEl) crmAgentEl.textContent = crmAgentName;
       if (crmTimeEl) {
         crmTimeEl.innerHTML = `<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> <span>${c.lastCrmTime || 'Today, 11:45 AM'}</span>`;
@@ -29303,9 +29990,9 @@ TRAI directive: Mandatory evidence within 5 days.`;
           showToastNotification(`Active call connected with ${c.name}`);
         }
       } else if (channel === 'chat') {
-        const railChat = document.getElementById('railItemChat');
+        const railChat = document.getElementById('railItemConversations');
         if (railChat && typeof switchRailItem === 'function') {
-          switchRailItem(railChat, 'chat');
+          switchRailItem(railChat, 'conversations');
         }
         if (typeof showToastNotification === 'function') {
           showToastNotification(`Switched to Omni Chat console for ${c.name}`);
@@ -29326,18 +30013,18 @@ TRAI directive: Mandatory evidence within 5 days.`;
         waitingTime: '2 hours ago',
         waitSeverity: 'orange',
         manualReason: 'User retried selfie',
-        assign: 'Ved Barot',
+        assign: 'Ben Affleck',
         loanId: '3315577',
-        name: 'Aarav Sharma',
+        name: 'Shah Rukh Khan',
         mobile: '-',
         device: 'Android',
-        lastCrmBy: 'Tanu Sharma',
+        lastCrmBy: 'Jennifer Lawrence',
         completedLoans: 0,
         employment: 'salaried',
         city: 'selavi',
         similarity: 100,
         confidence: 100,
-        lastActionBy: 'Tanu Sharma',
+        lastActionBy: 'Jennifer Lawrence',
         status: 'Pending',
         category: 'New user'
       },
@@ -29346,9 +30033,9 @@ TRAI directive: Mandatory evidence within 5 days.`;
         waitingTime: '46 minutes ago',
         waitSeverity: 'green',
         manualReason: 'User retried selfie',
-        assign: 'Mansi Banerjee',
+        assign: 'Sandra Bullock',
         loanId: '3332164',
-        name: 'Priya Patel',
+        name: 'Priyanka Chopra',
         mobile: '-',
         device: 'iOS',
         lastCrmBy: 'Ankit Bhavsar',
@@ -29366,12 +30053,12 @@ TRAI directive: Mandatory evidence within 5 days.`;
         waitingTime: '31 minutes ago',
         waitSeverity: 'green',
         manualReason: 'User retried selfie',
-        assign: 'Shivam Nishad',
+        assign: 'Mark Ruffalo',
         loanId: '3332434',
-        name: 'Rohan Verma',
+        name: 'Salman Khan',
         mobile: '-',
         device: 'iOS',
-        lastCrmBy: 'Shivam Nishad',
+        lastCrmBy: 'Mark Ruffalo',
         completedLoans: 0,
         employment: 'salaried',
         city: 'PRAKASAM',
@@ -29388,7 +30075,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         manualReason: 'User retried selfie',
         assign: 'Unnati Sinha',
         loanId: '3331313',
-        name: 'Ananya Iyer',
+        name: 'Angelina Jolie',
         mobile: '-',
         device: 'Android',
         lastCrmBy: 'Unnati Sinha',
@@ -29406,9 +30093,9 @@ TRAI directive: Mandatory evidence within 5 days.`;
         waitingTime: '29 minutes ago',
         waitSeverity: 'green',
         manualReason: 'User retried selfie',
-        assign: 'Meet Raval',
+        assign: 'Jeremy Renner',
         loanId: '3332565',
-        name: 'Vikram Malhotra',
+        name: 'Ranbir Kapoor',
         mobile: '-',
         device: 'iOS',
         lastCrmBy: '-',
@@ -29428,7 +30115,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         manualReason: 'User retried selfie',
         assign: 'System',
         loanId: '3332801',
-        name: 'Neha Gupta',
+        name: 'Rani Mukerji',
         mobile: '-',
         device: 'Android',
         lastCrmBy: '-',
@@ -29446,7 +30133,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         waitingTime: '18 minutes ago',
         waitSeverity: 'green',
         manualReason: 'User retried selfie',
-        assign: 'Vinayak Modanwal',
+        assign: 'Will Smith',
         loanId: '3332857',
         name: 'Rajesh Khanna',
         mobile: '-',
@@ -29466,9 +30153,9 @@ TRAI directive: Mandatory evidence within 5 days.`;
         waitingTime: '14 minutes ago',
         waitSeverity: 'green',
         manualReason: 'User retried selfie',
-        assign: 'Ved Barot',
+        assign: 'Ben Affleck',
         loanId: '3332819',
-        name: 'Kavita Rao',
+        name: 'Jessica Chastain',
         mobile: '-',
         device: 'Android',
         lastCrmBy: '-',
@@ -29486,9 +30173,9 @@ TRAI directive: Mandatory evidence within 5 days.`;
         waitingTime: '5 minutes ago',
         waitSeverity: 'green',
         manualReason: 'User retried selfie',
-        assign: 'Vinayak Modanwal',
+        assign: 'Will Smith',
         loanId: '3332981',
-        name: 'Sameer Joshi',
+        name: 'Ajay Devgn',
         mobile: '-',
         device: 'Android',
         lastCrmBy: '-',
@@ -29506,9 +30193,9 @@ TRAI directive: Mandatory evidence within 5 days.`;
         waitingTime: '4 minutes ago',
         waitSeverity: 'green',
         manualReason: 'User retried selfie',
-        assign: 'Shivam Nishad',
+        assign: 'Mark Ruffalo',
         loanId: '3333003',
-        name: 'Divya Sundaram',
+        name: 'Madhuri Dixit',
         mobile: '-',
         device: 'Android',
         lastCrmBy: '-',
@@ -29526,9 +30213,9 @@ TRAI directive: Mandatory evidence within 5 days.`;
         waitingTime: '3 minutes ago',
         waitSeverity: 'green',
         manualReason: 'User retried selfie',
-        assign: 'Ved Barot',
+        assign: 'Ben Affleck',
         loanId: '3333015',
-        name: 'Arjun Nair',
+        name: 'Arjun Kapoor',
         mobile: '-',
         device: 'Android',
         lastCrmBy: '-',
@@ -29546,9 +30233,9 @@ TRAI directive: Mandatory evidence within 5 days.`;
         waitingTime: '2 minutes ago',
         waitSeverity: 'green',
         manualReason: 'User retried selfie',
-        assign: 'Mansi Banerjee',
+        assign: 'Sandra Bullock',
         loanId: '3333028',
-        name: 'Meera Sengupta',
+        name: 'Anushka Sharma',
         mobile: '-',
         device: 'iOS',
         lastCrmBy: '-',
@@ -29565,13 +30252,13 @@ TRAI directive: Mandatory evidence within 5 days.`;
 
     /* 2. FINAL VERIFICATION DATA (41 records: 12 New, 29 Repeat) */
     const fvBaseNames = [
-      'Aarav Sharma', 'Priya Patel', 'Rohan Verma', 'Ananya Iyer', 'Vikram Malhotra',
-      'Neha Gupta', 'Rajesh Khanna', 'Kavita Rao', 'Sameer Joshi', 'Divya Sundaram',
-      'Arjun Nair', 'Meera Sengupta', 'Karan Mehra', 'Sunita Deshmukh', 'Aditya Sen',
-      'Pooja Joshi', 'Harish Rao', 'Deepak Nair', 'Isha Roy', 'Kunal Bhatt',
-      'Swati Saxena', 'Nikhil Chopra', 'Tara Menon', 'Gaurav Gill', 'Anushka Dutta',
-      'Varun Sethi', 'Radhika Apte', 'Manoj Bajpayee', 'Shreya Ghoshal', 'Ayushmann Khurrana',
-      'Dia Mirza', 'Farhan Akhtar', 'Konkona Sen', 'Abhay Deol', 'Kalki Koechlin',
+      'Shah Rukh Khan', 'Priyanka Chopra', 'Salman Khan', 'Angelina Jolie', 'Ranbir Kapoor',
+      'Rani Mukerji', 'Rajesh Khanna', 'Jessica Chastain', 'Ajay Devgn', 'Madhuri Dixit',
+      'Arjun Kapoor', 'Anushka Sharma', 'R. Madhavan', 'Tabu Hashmi', 'Timothee Chalamet',
+      'Bhumi Pednekar', 'Anil Kapoor', 'Matt Damon', 'Parineeti Chopra', 'Kunal Khemu',
+      'Sonam Kapoor', 'Emraan Hashmi', 'Tara Sutaria', 'Dulquer Salmaan', 'Ananya Panday',
+      'Ishaan Khatter', 'Radhika Apte', 'Manoj Bajpayee', 'Sonakshi Sinha', 'Ayushmann Khurrana',
+      'Dia Mirza', 'Farhan Akhtar', 'Konkona Sen Sharma', 'Abhay Deol', 'Kalki Koechlin',
       'Jim Sarbh', 'Sanya Malhotra', 'Rajkummar Rao', 'Tabu Hashmi', 'Naseeruddin Shah', 'Pankaj Tripathi'
     ];
 
@@ -29593,7 +30280,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
       'konda bheemanzpally', 'jeypore', 'noida', 'vadodara', 'bengaluru'
     ];
 
-    const fvBaseAnalysts = ['Divya Lakhani', 'Vinayak Modanwal', 'Riya Jinde', 'Shivam Nishad', 'Ved Barot'];
+    const fvBaseAnalysts = ['Gal Gadot', 'Will Smith', 'Rachel McAdams', 'Mark Ruffalo', 'Ben Affleck'];
     const fvBaseAmounts = [78500, 67000, 500000, 94000, 94000, 57500, 41500, 16500, 37000, 45000];
     const fvBaseSalaries = [65561, 66852, 167755, 93777, 125101, 57740, 55658, 32644, 49346, 45000];
     const fvBaseCibil = [755, 651, 660, 709, 710, 713, 717, 736, 697, 717];
@@ -29613,7 +30300,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         name: fvBaseNames[i],
         mobile: '-',
         device: i % 3 === 0 ? 'iOS' : 'Android',
-        lastCrmBy: i === 0 ? 'Hiral' : (i === 1 ? 'Vinayak Modanwal' : (i === 3 ? 'Riya Jinde' : (i === 7 ? 'Ankit Bhavsar' : (i === 9 ? 'Tinkle Jivani' : '-')))),
+        lastCrmBy: i === 0 ? 'Hiral' : (i === 1 ? 'Will Smith' : (i === 3 ? 'Rachel McAdams' : (i === 7 ? 'Ankit Bhavsar' : (i === 9 ? 'Nicole Kidman' : '-')))),
         completedLoans: (i === 2 || i === 4 || i === 5) ? 2 : (i === 6 ? 1 : 0),
         employment: i === 2 ? 'salaried professional' : 'salaried',
         company: '-',
@@ -29627,7 +30314,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         lastUpdated: '03-11-2026',
         status: 'Pending',
         holdReason: i === 1 ? 'Recent CIBIL overdue' : (i === 3 ? 'Employment Proof Required' : '-'),
-        holdBy: i === 1 ? 'Vinayak Modanwal' : (i === 3 ? 'Riya Jinde' : '-'),
+        holdBy: i === 1 ? 'Will Smith' : (i === 3 ? 'Rachel McAdams' : '-'),
         holdDate: i === 1 ? '3 Nov 2026 05:47 PM' : (i === 3 ? '3 Nov 2026 05:51 PM' : '-'),
         onHoldDocs: (i === 1 || i === 3) ? 'true' : '-',
         category: isNew ? 'New user' : 'Repeated user'
@@ -30466,10 +31153,9 @@ TRAI directive: Mandatory evidence within 5 days.`;
       if (cName) cName.textContent = row.name;
       if (aName) aName.textContent = (row.name || '').toLowerCase();
       if (pdName) pdName.textContent = (row.name || '').toUpperCase();
-      if (pdIfsc) pdIfsc.textContent = row.ifsc || 'UTIB0009123';
+      if (pdIfsc) pdIfsc.textContent = maskConfidentialValue(row.ifsc || 'UTIB0009123', 4);
       if (pdAcc) {
-        const fullAcc = (row.accountNumber || '').replace('**** ', '9230100');
-        pdAcc.textContent = fullAcc || '923010048102911';
+        pdAcc.textContent = row.accountNumber || '**** 2911';
       }
 
       // 4. Verification Details Form Controls
@@ -30776,20 +31462,230 @@ TRAI directive: Mandatory evidence within 5 days.`;
       ]);
     }
 
-    /* -------------------------------------------------------------------------
-       2. USER STUCK MODULE (Screenshot 2)
+        /* -------------------------------------------------------------------------
+       2. USER STUCK MODULE (Matching Images 1, 2, 3, 4 with 30 columns & filters)
        ------------------------------------------------------------------------- */
     let currentUserStuckTab = 'cibil';
     let stuckSearchQuery = '';
     let currentStuckPage = 1;
+    let stuckActiveFilters = {
+      cse: 'All',
+      status: 'All',
+      actionTrack: 'All',
+      remarkStatus: 'All',
+      userType: 'All',
+      crmDate: ''
+    };
 
     const fakeUserStuckRecords = [
-      { name: 'Aarav Mehta', timeAgo: '0d. 0h. 37m ago', cid: '48201', loanId: 'LN-90142', pType: '-', nbfc: 'Apex Finvest', flow: '-', mobile: '9820198421', platform: 'LENDITT', applied: '₹35,000', completed: '0', salary: '₹65,000', score: '740' },
-      { name: 'Pooja Sundaram', timeAgo: '0d. 1h. 14m ago', cid: '48202', loanId: 'LN-90143', pType: 'Direct', nbfc: 'CHINMAY', flow: 'STP', mobile: '9876543210', platform: 'CHINMAY', applied: '₹50,000', completed: '1', salary: '₹85,000', score: '785' },
-      { name: 'Rohan Deshmukh', timeAgo: '0d. 2h. 05m ago', cid: '48203', loanId: 'LN-90144', pType: '-', nbfc: 'CFL', flow: '-', mobile: '9123456789', platform: 'LENDITT', applied: '₹25,000', completed: '0', salary: '₹45,000', score: '710' },
-      { name: 'Ananya Verma', timeAgo: '0d. 3h. 22m ago', cid: '48204', loanId: 'LN-90145', pType: 'Co-Lending', nbfc: 'Apex Finvest', flow: 'Digital STP', mobile: '9988776655', platform: 'CHINMAY', applied: '₹75,000', completed: '2', salary: '₹95,000', score: '815' },
-      { name: 'Karan Malhotra', timeAgo: '0d. 4h. 45m ago', cid: '48205', loanId: 'LN-90146', pType: '-', nbfc: 'CFL', flow: '-', mobile: '9711223344', platform: 'LENDITT', applied: '₹40,000', completed: '0', salary: '₹55,000', score: '730' }
+      {
+        id: 1, name: 'Shah Rukh Khan', timeAgo: '0d. 0h. 5m ago', cid: '1200104', loanId: '3501094',
+        pType: '-', nbfc: 'CFL', flow: '-', mobile: '8220641284', platform: 'CHINMAY', applied: '₹22,000',
+        completed: 8, salary: '₹25,000', leadScore: '20/40', cibilScore: 730, plScore: '-', cibilDate: '30/11/2026',
+        cse: 'Zendaya', actionTrack: 'BANK VERIFICATION', regDate: '06/03/2023', loanCreatedDate: '30/11/2026 06:31 PM',
+        aaResponse: '-', empInfo: 'salaried', devicePlatform: 'iOS', company: 'CAPGEMINI TECHNOLOGY SERVICES INDIA LIMITED',
+        crmDate: '-', crmCreatedBy: '-', crmRemark: '-', verifiedSalary: '₹29,852', status: 'Under Verification',
+        bankVerifStatus: 'Under verification', categoryTab: 'cibil'
+      },
+      {
+        id: 2, name: 'Vishal R. Shinde', timeAgo: '0d. 0h. 5m ago', cid: '3663474', loanId: '3501100',
+        pType: '-', nbfc: 'CFL', flow: '-', mobile: '8692939590', platform: 'CHINMAY', applied: '₹0',
+        completed: 0, salary: '₹25,000', leadScore: '17/40', cibilScore: 683, plScore: '-', cibilDate: '30/11/2026',
+        cse: 'Jason Statham', actionTrack: 'BANK VERIFICATION', regDate: '13/12/2025', loanCreatedDate: '30/11/2026 06:32 PM',
+        aaResponse: '-', empInfo: 'salaried', devicePlatform: 'Android', company: 'THERMO SCIENTIFIC(OTHERS)',
+        crmDate: '-', crmCreatedBy: '-', crmRemark: '-', verifiedSalary: '₹0', status: 'Pending',
+        bankVerifStatus: 'Pending from user side', categoryTab: 'cibil'
+      },
+      {
+        id: 3, name: 'Pethani Rajanbhai', timeAgo: '0d. 0h. 5m ago', cid: '1739526', loanId: '3500686',
+        pType: '-', nbfc: 'CFL', flow: '-', mobile: '9909778910', platform: 'CHINMAY', applied: '₹0',
+        completed: 4, salary: '₹50,000', leadScore: '28.5/40', cibilScore: 714, plScore: '-', cibilDate: '30/11/2026',
+        cse: 'Nicole Kidman', actionTrack: 'BANK VERIFICATION', regDate: '16/09/2024', loanCreatedDate: '30/11/2026 05:46 PM',
+        aaResponse: '-', empInfo: 'self-employed', devicePlatform: 'iOS', company: 'SWASTI MANAGEMENT PRIVATE LIMITED',
+        crmDate: '30/11/2026', crmCreatedBy: 'Jeremy Renner', crmRemark: 'confirm last 3 salary slips with account branch',
+        verifiedSalary: '₹0', status: 'Pending', bankVerifStatus: 'Step decline', categoryTab: 'cibil'
+      },
+      {
+        id: 4, name: 'Divya Christopher', timeAgo: '0d. 0h. 5m ago', cid: '3166909', loanId: '3493984',
+        pType: '-', nbfc: 'CFL', flow: '-', mobile: '8879487967', platform: 'LENDITT', applied: '₹0',
+        completed: 3, salary: '₹1,00,000', leadScore: '33.5/40', cibilScore: 754, plScore: '-', cibilDate: '29/11/2026',
+        cse: 'Cillian Murphy', actionTrack: 'ON HOLD', regDate: '22/09/2025', loanCreatedDate: '29/11/2026 08:28 PM',
+        aaResponse: '-', empInfo: 'salaried', devicePlatform: 'Android', company: 'IDEX EVENTS PRIVATE LIMITED',
+        crmDate: '30/11/2026', crmCreatedBy: 'Will Smith', crmRemark: 'sal slips req from user portal',
+        verifiedSalary: '₹77,219', status: 'On Hold', bankVerifStatus: 'Under verification', categoryTab: 'cibil'
+      },
+      {
+        id: 5, name: 'Sonu K. Gautam', timeAgo: '0d. 0h. 5m ago', cid: '4326571', loanId: '3500378',
+        pType: '-', nbfc: 'CFL', flow: '-', mobile: '7310631565', platform: 'CHINMAY', applied: '₹0',
+        completed: 2, salary: '₹45,000', leadScore: '27/40', cibilScore: 720, plScore: '-', cibilDate: '30/11/2026',
+        cse: 'Zendaya', actionTrack: 'BANK VERIFICATION', regDate: '08/05/2026', loanCreatedDate: '30/11/2026 05:07 PM',
+        aaResponse: '-', empInfo: 'salaried', devicePlatform: 'Android', company: 'OTHERS (LOGISTICS & SUPPLY)',
+        crmDate: '30/11/2026', crmCreatedBy: 'Jeremy Renner', crmRemark: 'confirm last 3 salary slips with HR desk',
+        verifiedSalary: '₹80,000', status: 'Pending', bankVerifStatus: 'Step decline', categoryTab: 'cibil'
+      },
+      {
+        id: 6, name: 'Sankaranarayanan A.', timeAgo: '0d. 0h. 5m ago', cid: '2346917', loanId: '3365255',
+        pType: '-', nbfc: 'CFL', flow: '-', mobile: '9539007958', platform: 'CHINMAY', applied: '₹1,03,500',
+        completed: 9, salary: '₹1,10,000', leadScore: '35.1/40', cibilScore: 695, plScore: '-', cibilDate: '04/11/2026',
+        cse: 'Nicole Kidman', actionTrack: 'EXPRESS REAPPLY', regDate: '13/04/2025', loanCreatedDate: '07/11/2026 09:35 PM',
+        aaResponse: '-', empInfo: 'salaried', devicePlatform: 'Android', company: 'DHANLAXMI BANK LIMITED',
+        crmDate: '07/11/2026', crmCreatedBy: 'Mark Ruffalo', crmRemark: 'Bank approved based on AA verified statements',
+        verifiedSalary: '₹1,38,000', status: 'Approved', bankVerifStatus: 'Bank approved', categoryTab: 'cibil'
+      },
+      {
+        id: 7, name: 'Bardia Mahendrakumar', timeAgo: '0d. 1h. 10m ago', cid: '2217680', loanId: '3501115',
+        pType: '-', nbfc: 'CFL', flow: '-', mobile: '9817552418', platform: 'CHINMAY', applied: '₹0',
+        completed: 0, salary: '₹35,500', leadScore: '22/40', cibilScore: 698, plScore: '-', cibilDate: '30/11/2026',
+        cse: 'Nicole Kidman', actionTrack: 'BANK VERIFICATION', regDate: '01/10/2025', loanCreatedDate: '30/11/2026 06:34 PM',
+        aaResponse: '-', empInfo: 'salaried', devicePlatform: 'iOS', company: 'CAPRI GLOBAL CAPITAL LTD.(OTHERS)',
+        crmDate: '-', crmCreatedBy: '-', crmRemark: '-', verifiedSalary: '₹0', status: 'Pending',
+        bankVerifStatus: 'Pending from user side', categoryTab: 'cibil'
+      },
+      {
+        id: 8, name: 'Rahul R. Chopra', timeAgo: '0d. 1h. 15m ago', cid: '3944497', loanId: '3501110',
+        pType: '-', nbfc: 'CFL', flow: '-', mobile: '9459947076', platform: 'LENDITT', applied: '₹0',
+        completed: 0, salary: '₹2,00,000', leadScore: '33.2/40', cibilScore: 661, plScore: '-', cibilDate: '30/11/2026',
+        cse: 'Jennifer Lawrence', actionTrack: 'BANK VERIFICATION', regDate: '29/07/2025', loanCreatedDate: '30/11/2026 06:33 PM',
+        aaResponse: '-', empInfo: 'self-employed', devicePlatform: 'Android', company: 'CHOPRA GARMENTS',
+        crmDate: '-', crmCreatedBy: '-', crmRemark: '-', verifiedSalary: '₹0', status: 'Pending',
+        bankVerifStatus: 'Under verification', categoryTab: 'cibil'
+      },
+      {
+        id: 9, name: 'Gayathri S.', timeAgo: '0d. 1h. 20m ago', cid: '4215104', loanId: '3501070',
+        pType: '-', nbfc: 'CFL', flow: '-', mobile: '9176467696', platform: 'LENDITT', applied: '₹0',
+        completed: 0, salary: '₹40,000', leadScore: '25/40', cibilScore: 698, plScore: '-', cibilDate: '30/11/2026',
+        cse: 'Nicole Kidman', actionTrack: 'BANK VERIFICATION', regDate: '06/04/2026', loanCreatedDate: '30/11/2026 06:30 PM',
+        aaResponse: '-', empInfo: 'salaried', devicePlatform: 'Android', company: 'HDB FINANCIAL SERVICES LIMITED',
+        crmDate: '-', crmCreatedBy: '-', crmRemark: '-', verifiedSalary: '₹38,590', status: 'Under Verification',
+        bankVerifStatus: 'Under verification', categoryTab: 'cibil'
+      },
+      {
+        id: 10, name: 'M. Priyadarshini', timeAgo: '0d. 1h. 25m ago', cid: '5101615', loanId: '3500801',
+        pType: '-', nbfc: 'CFL', flow: '-', mobile: '9830165500', platform: 'CHINMAY', applied: '₹60,500',
+        completed: 0, salary: '₹68,000', leadScore: '19.1/40', cibilScore: 740, plScore: '-', cibilDate: '18/11/2026',
+        cse: 'Jennifer Lawrence', actionTrack: 'LOAN ACCEPT', regDate: '18/11/2026', loanCreatedDate: '30/11/2026 05:58 PM',
+        aaResponse: '-', empInfo: 'salaried', devicePlatform: 'iOS', company: 'HURON EURASIA INDIA PRIVATE LIMITED',
+        crmDate: '30/11/2026', crmCreatedBy: 'Will Smith', crmRemark: 'verified as per consultation call',
+        verifiedSalary: '₹69,297', status: 'Pending', bankVerifStatus: 'Stop decline', categoryTab: 'cibil'
+      },
+      {
+        id: 11, name: 'Kavita Singhania', timeAgo: '0d. 1h. 35m ago', cid: '2840192', loanId: '3500412',
+        pType: 'Direct', nbfc: 'CHINMAY', flow: 'STP', mobile: '9840128491', platform: 'CHINMAY', applied: '₹55,000',
+        completed: 2, salary: '₹75,000', leadScore: '31/40', cibilScore: 765, plScore: '750', cibilDate: '30/11/2026',
+        cse: 'Zendaya', actionTrack: 'LOAN ACCEPT', regDate: '12/01/2024', loanCreatedDate: '30/11/2026 04:45 PM',
+        aaResponse: 'Success', empInfo: 'salaried', devicePlatform: 'iOS', company: 'TATA CONSULTANCY SERVICES LTD',
+        crmDate: '30/11/2026', crmCreatedBy: 'Jeremy Renner', crmRemark: 'mandate setup in progress',
+        verifiedSalary: '₹72,400', status: 'Under Verification', bankVerifStatus: 'Under verification', categoryTab: 'inprogress'
+      },
+      {
+        id: 12, name: 'Deepak J. Chopra', timeAgo: '0d. 2h. 10m ago', cid: '1948201', loanId: '3499820',
+        pType: '-', nbfc: 'LENDITT', flow: '-', mobile: '9920184712', platform: 'LENDITT', applied: '₹35,000',
+        completed: 1, salary: '₹42,000', leadScore: '24/40', cibilScore: 675, plScore: '-', cibilDate: '29/11/2026',
+        cse: 'Jason Statham', actionTrack: 'BANK VERIFICATION', regDate: '04/08/2025', loanCreatedDate: '30/11/2026 03:15 PM',
+        aaResponse: '-', empInfo: 'salaried', devicePlatform: 'Android', company: 'RELIANCE RETAIL LIMITED',
+        crmDate: '30/11/2026', crmCreatedBy: 'Mark Ruffalo', crmRemark: 're-verification call scheduled',
+        verifiedSalary: '₹41,200', status: 'Pending', bankVerifStatus: 'Pending from user side', categoryTab: 'inprogress'
+      },
+      {
+        id: 13, name: 'Ananya S. Iyer', timeAgo: '0d. 2h. 30m ago', cid: '4019283', loanId: '3498711',
+        pType: 'BC', nbfc: 'CFL', flow: 'FastTrack', mobile: '9811452109', platform: 'CHINMAY', applied: '₹80,000',
+        completed: 5, salary: '₹95,000', leadScore: '36/40', cibilScore: 780, plScore: '760', cibilDate: '30/11/2026',
+        cse: 'Cillian Murphy', actionTrack: 'EXPRESS REAPPLY', regDate: '15/02/2023', loanCreatedDate: '30/11/2026 02:40 PM',
+        aaResponse: 'Success', empInfo: 'professional', devicePlatform: 'iOS', company: 'INFOSYS LIMITED',
+        crmDate: '30/11/2026', crmCreatedBy: 'Will Smith', crmRemark: 'eligible for top-up loan tier',
+        verifiedSalary: '₹92,800', status: 'Approved', bankVerifStatus: 'Bank approved', categoryTab: 'potential'
+      },
+      {
+        id: 14, name: 'Harish M. Verma', timeAgo: '0d. 3h. 00m ago', cid: '3109284', loanId: '3497650',
+        pType: '-', nbfc: 'CFL', flow: '-', mobile: '9765432109', platform: 'LENDITT', applied: '₹20,000',
+        completed: 0, salary: '₹22,000', leadScore: '18/40', cibilScore: 650, plScore: '-', cibilDate: '28/11/2026',
+        cse: 'Jennifer Lawrence', actionTrack: 'BANK VERIFICATION', regDate: '10/10/2025', loanCreatedDate: '30/11/2026 01:20 PM',
+        aaResponse: '-', empInfo: 'salaried', devicePlatform: 'Android', company: 'BHARTI AIRTEL LIMITED',
+        crmDate: '-', crmCreatedBy: '-', crmRemark: '-', verifiedSalary: '₹0', status: 'Pending',
+        bankVerifStatus: 'Step decline', categoryTab: 'missingbank'
+      },
+      {
+        id: 15, name: 'Pooja K. Mehta', timeAgo: '0d. 3h. 25m ago', cid: '2093841', loanId: '3496520',
+        pType: '-', nbfc: 'CFL', flow: '-', mobile: '9890123456', platform: 'CHINMAY', applied: '₹45,000',
+        completed: 2, salary: '₹60,000', leadScore: '29/40', cibilScore: 710, plScore: '-', cibilDate: '30/11/2026',
+        cse: 'Zendaya', actionTrack: 'BANK VERIFICATION', regDate: '01/05/2024', loanCreatedDate: '30/11/2026 12:50 PM',
+        aaResponse: '-', empInfo: 'salaried', devicePlatform: 'iOS', company: 'WIPRO ENTERPRISES LTD',
+        crmDate: '30/11/2026', crmCreatedBy: 'Jeremy Renner', crmRemark: 'statement missing month of Oct',
+        verifiedSalary: '₹58,900', status: 'Under Verification', bankVerifStatus: 'Pending from user side', categoryTab: 'missingbank'
+      },
+      {
+        id: 16, name: 'Rohan N. Deshmukh', timeAgo: '0d. 3h. 50m ago', cid: '4192038', loanId: '3495400',
+        pType: 'Direct', nbfc: 'CHINMAY', flow: 'STP', mobile: '9823456781', platform: 'CHINMAY', applied: '₹70,000',
+        completed: 3, salary: '₹85,000', leadScore: '34/40', cibilScore: 745, plScore: '-', cibilDate: '30/11/2026',
+        cse: 'Nicole Kidman', actionTrack: 'LOAN ACCEPT', regDate: '19/07/2024', loanCreatedDate: '30/11/2026 12:10 PM',
+        aaResponse: 'Success', empInfo: 'salaried', devicePlatform: 'Android', company: 'HCL TECHNOLOGIES LTD',
+        crmDate: '30/11/2026', crmCreatedBy: 'Will Smith', crmRemark: 'bank verification completed',
+        verifiedSalary: '₹83,500', status: 'Approved', bankVerifStatus: 'Bank approved', categoryTab: 'potential'
+      },
+      {
+        id: 17, name: 'Nisha B. Patel', timeAgo: '0d. 4h. 15m ago', cid: '1829304', loanId: '3494310',
+        pType: '-', nbfc: 'LENDITT', flow: '-', mobile: '9901234567', platform: 'LENDITT', applied: '₹25,000',
+        completed: 0, salary: '₹28,000', leadScore: '21/40', cibilScore: 665, plScore: '-', cibilDate: '29/11/2026',
+        cse: 'Jason Statham', actionTrack: 'ON HOLD', regDate: '14/11/2025', loanCreatedDate: '30/11/2026 11:30 AM',
+        aaResponse: '-', empInfo: 'self-employed', devicePlatform: 'Android', company: 'PATEL TEXTILE TRADERS',
+        crmDate: '30/11/2026', crmCreatedBy: 'Mark Ruffalo', crmRemark: 'aadhaar otp mismatch error',
+        verifiedSalary: '₹0', status: 'On Hold', bankVerifStatus: 'Under verification', categoryTab: 'aadhaar'
+      },
+      {
+        id: 18, name: 'Vikram S. Rathore', timeAgo: '0d. 4h. 40m ago', cid: '3920194', loanId: '3493215',
+        pType: '-', nbfc: 'CFL', flow: '-', mobile: '9819876543', platform: 'CHINMAY', applied: '₹30,000',
+        completed: 1, salary: '₹35,000', leadScore: '23/40', cibilScore: 685, plScore: '-', cibilDate: '30/11/2026',
+        cse: 'Cillian Murphy', actionTrack: 'BANK VERIFICATION', regDate: '28/02/2025', loanCreatedDate: '30/11/2026 10:55 AM',
+        aaResponse: '-', empInfo: 'salaried', devicePlatform: 'iOS', company: 'LARSEN & TOUBRO INFOTECH',
+        crmDate: '-', crmCreatedBy: '-', crmRemark: '-', verifiedSalary: '₹34,200', status: 'Pending',
+        bankVerifStatus: 'Pending from user side', categoryTab: 'aadhaar'
+      },
+      {
+        id: 19, name: 'Farhan M. Qureshi', timeAgo: '0d. 5h. 00m ago', cid: '2938401', loanId: '3492100',
+        pType: '-', nbfc: 'CFL', flow: '-', mobile: '9701234567', platform: 'CHINMAY', applied: '₹22,500',
+        completed: 0, salary: '₹24,000', leadScore: '19/40', cibilScore: 660, plScore: '-', cibilDate: '28/11/2026',
+        cse: 'Jennifer Lawrence', actionTrack: 'BANK VERIFICATION', regDate: '20/09/2025', loanCreatedDate: '30/11/2026 10:15 AM',
+        aaResponse: '-', empInfo: 'salaried', devicePlatform: 'Android', company: 'GODREJ CONSUMER PRODUCTS',
+        crmDate: '30/11/2026', crmCreatedBy: 'Jeremy Renner', crmRemark: 'pan selfie pending',
+        verifiedSalary: '₹0', status: 'Under Verification', bankVerifStatus: 'Pending from user side', categoryTab: 'registration'
+      },
+      {
+        id: 20, name: 'Sneha R. Kulkarni', timeAgo: '0d. 5h. 20m ago', cid: '4820193', loanId: '3491050',
+        pType: 'BC', nbfc: 'CHINMAY', flow: '-', mobile: '9822334455', platform: 'CHINMAY', applied: '₹24,000',
+        completed: 1, salary: '₹25,000', leadScore: '26/40', cibilScore: 715, plScore: '-', cibilDate: '30/11/2026',
+        cse: 'Zendaya', actionTrack: 'LOAN ACCEPT', regDate: '05/06/2024', loanCreatedDate: '30/11/2026 09:45 AM',
+        aaResponse: 'Success', empInfo: 'salaried', devicePlatform: 'iOS', company: 'MAHINDRA & MAHINDRA LTD',
+        crmDate: '30/11/2026', crmCreatedBy: 'Will Smith', crmRemark: 'transaction volume review cleared',
+        verifiedSalary: '₹24,800', status: 'Approved', bankVerifStatus: 'Bank approved', categoryTab: 'review'
+      }
     ];
+
+    function getCibilScoreBadge(score) {
+      if (!score || score === '-') return '-';
+      const num = parseInt(score);
+      let bg = '#DCFCE7', color = '#166534', border = '#BBF7D0';
+      if (num < 680) { bg = '#FEE2E2'; color = '#991B1B'; border = '#FECACA'; }
+      else if (num < 710) { bg = '#FEF3C7'; color = '#92400E'; border = '#FDE68A'; }
+      else if (num < 740) { bg = '#ECFCCB'; color = '#3F6212'; border = '#BEF264'; }
+      return `<span style="display:inline-block; padding: 2px 8px; border-radius: 12px; font-size: 11px; font-weight: 600; background: ${bg}; color: ${color}; border: 1px solid ${border};">${score}</span>`;
+    }
+
+    function getStatusBadge(status) {
+      if (!status || status === '-') return '-';
+      let bg = '#F1F5F9', color = '#475569', border = '#E2E8F0';
+      if (status === 'Under Verification') {
+        bg = '#FFEDD5'; color = '#9A3412'; border = '#FED7AA'; // Orange pill
+      } else if (status === 'Pending') {
+        bg = '#FEF9C3'; color = '#854D0E'; border = '#FEF08A'; // Yellow pill
+      } else if (status === 'Approved') {
+        bg = '#DCFCE7'; color = '#166534'; border = '#BBF7D0'; // Green pill
+      } else if (status === 'Rejected') {
+        bg = '#FEE2E2'; color = '#991B1B'; border = '#FECACA'; // Red pill
+      } else if (status === 'On Hold') {
+        bg = '#E0E7FF'; color = '#3730A3'; border = '#C7D2FE'; // Indigo pill
+      }
+      return `<span style="display:inline-block; padding: 2px 10px; border-radius: 12px; font-size: 11px; font-weight: 600; background: ${bg}; color: ${color}; border: 1px solid ${border}; white-space: nowrap;">${status}</span>`;
+    }
 
     function initUserStuckView() {
       renderUserStuckTable();
@@ -30797,6 +31693,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
 
     function switchUserStuckTab(tabKey) {
       currentUserStuckTab = tabKey;
+      currentStuckPage = 1;
       document.querySelectorAll('#user-stuck-view .prod-subnav-tab').forEach(b => b.classList.remove('active'));
       const activeBtn = document.getElementById(`stuckTab-${tabKey}`);
       if (activeBtn) activeBtn.classList.add('active');
@@ -30804,91 +31701,267 @@ TRAI directive: Mandatory evidence within 5 days.`;
       renderUserStuckTable();
     }
 
+    function toggleStuckFilterModal(event) {
+      if (event) event.stopPropagation();
+      const dropdown = document.getElementById('stuckFilterDropdown');
+      if (!dropdown) return;
+      const isShown = dropdown.style.display === 'flex';
+      dropdown.style.display = isShown ? 'none' : 'flex';
+    }
+
+    function applyUserStuckFilters() {
+      const cse = document.getElementById('stuckFilterCSE')?.value || 'All';
+      const status = document.getElementById('stuckFilterStatus')?.value || 'All';
+      const actionTrack = document.getElementById('stuckFilterActionTrack')?.value || 'All';
+      const remarkStatus = document.getElementById('stuckFilterRemarkStatus')?.value || 'All';
+      const userType = document.getElementById('stuckFilterUserType')?.value || 'All';
+      const crmDate = document.getElementById('stuckFilterCrmDate')?.value?.trim() || '';
+
+      stuckActiveFilters = { cse, status, actionTrack, remarkStatus, userType, crmDate };
+
+      const isFiltered = cse !== 'All' || status !== 'All' || actionTrack !== 'All' || remarkStatus !== 'All' || userType !== 'All' || crmDate !== '';
+      const badge = document.getElementById('stuckFilterBadge');
+      if (badge) badge.style.display = isFiltered ? 'inline-block' : 'none';
+
+      const dropdown = document.getElementById('stuckFilterDropdown');
+      if (dropdown) dropdown.style.display = 'none';
+
+      currentStuckPage = 1;
+      renderUserStuckTable();
+      if (typeof showToastNotification === 'function') {
+        showToastNotification(isFiltered ? 'Filters applied successfully' : 'Filters reset');
+      }
+    }
+
+    function resetUserStuckFilters() {
+      if (document.getElementById('stuckFilterCSE')) document.getElementById('stuckFilterCSE').value = 'All';
+      if (document.getElementById('stuckFilterStatus')) document.getElementById('stuckFilterStatus').value = 'All';
+      if (document.getElementById('stuckFilterActionTrack')) document.getElementById('stuckFilterActionTrack').value = 'All';
+      if (document.getElementById('stuckFilterRemarkStatus')) document.getElementById('stuckFilterRemarkStatus').value = 'All';
+      if (document.getElementById('stuckFilterUserType')) document.getElementById('stuckFilterUserType').value = 'All';
+      if (document.getElementById('stuckFilterCrmDate')) document.getElementById('stuckFilterCrmDate').value = '';
+
+      stuckActiveFilters = { cse: 'All', status: 'All', actionTrack: 'All', remarkStatus: 'All', userType: 'All', crmDate: '' };
+      const badge = document.getElementById('stuckFilterBadge');
+      if (badge) badge.style.display = 'none';
+
+      const dropdown = document.getElementById('stuckFilterDropdown');
+      if (dropdown) dropdown.style.display = 'none';
+
+      currentStuckPage = 1;
+      renderUserStuckTable();
+      if (typeof showToastNotification === 'function') {
+        showToastNotification('Filters reset to default');
+      }
+    }
+
+    function showCrmRemarkModal(text) {
+      const modal = document.getElementById('stuckCrmRemarkModal');
+      const content = document.getElementById('stuckCrmRemarkContent');
+      if (modal && content) {
+        content.textContent = text || 'No additional remarks available.';
+        modal.style.display = 'flex';
+      }
+    }
+
+    function closeStuckRemarkModal() {
+      const modal = document.getElementById('stuckCrmRemarkModal');
+      if (modal) modal.style.display = 'none';
+    }
+
+    // Close floating filter when clicking anywhere else
+    document.addEventListener('click', function(e) {
+      const dropdown = document.getElementById('stuckFilterDropdown');
+      const btn = document.getElementById('stuckFilterBtn');
+      if (dropdown && dropdown.style.display === 'flex') {
+        if (!dropdown.contains(e.target) && !btn.contains(e.target)) {
+          dropdown.style.display = 'none';
+        }
+      }
+    });
+
     function renderUserStuckTable() {
       const tbody = document.getElementById('userStuckTableBody');
       const countEl = document.getElementById('stuckPaginationCount');
       if (!tbody) return;
 
       const q = stuckSearchQuery.toLowerCase().trim();
-      const filtered = fakeUserStuckRecords.filter(r =>
-        !q || r.name.toLowerCase().includes(q) || r.loanId.toLowerCase().includes(q) || r.mobile.includes(q) || r.cid.includes(q)
-      );
 
-      if (countEl) {
-        countEl.textContent = `Showing 1 to ${filtered.length} of ${filtered.length} items`;
+      // 1. Tab filter
+      let dataset = fakeUserStuckRecords;
+      if (currentUserStuckTab && currentUserStuckTab !== 'cibil') {
+        dataset = dataset.filter(r => r.categoryTab === currentUserStuckTab);
       }
 
-      if (filtered.length === 0) {
-        tbody.innerHTML = `<tr><td colspan="13" style="text-align:center; padding:35px; color:#94A3B8;">No stuck users found matching "${stuckSearchQuery}"</td></tr>`;
+      // 2. Search query filter
+      if (q) {
+        dataset = dataset.filter(r =>
+          r.name.toLowerCase().includes(q) ||
+          r.loanId.toLowerCase().includes(q) ||
+          r.mobile.includes(q) ||
+          r.cid.includes(q) ||
+          r.company.toLowerCase().includes(q)
+        );
+      }
+
+      // 3. Dropdown filters from Image 4
+      if (stuckActiveFilters.cse !== 'All') {
+        dataset = dataset.filter(r => r.cse === stuckActiveFilters.cse);
+      }
+      if (stuckActiveFilters.status !== 'All') {
+        dataset = dataset.filter(r => r.status === stuckActiveFilters.status);
+      }
+      if (stuckActiveFilters.actionTrack !== 'All') {
+        dataset = dataset.filter(r => r.actionTrack === stuckActiveFilters.actionTrack);
+      }
+      if (stuckActiveFilters.userType !== 'All') {
+        dataset = dataset.filter(r => r.empInfo.toLowerCase() === stuckActiveFilters.userType.toLowerCase());
+      }
+      if (stuckActiveFilters.remarkStatus !== 'All') {
+        if (stuckActiveFilters.remarkStatus === 'Updated') {
+          dataset = dataset.filter(r => r.crmRemark !== '-');
+        } else if (stuckActiveFilters.remarkStatus === 'Pending') {
+          dataset = dataset.filter(r => r.crmRemark === '-');
+        }
+      }
+
+      // Pagination (10 per page)
+      const pageSize = 10;
+      const totalCount = dataset.length;
+      const startIndex = (currentStuckPage - 1) * pageSize;
+      const pageItems = dataset.slice(startIndex, startIndex + pageSize);
+
+      if (countEl) {
+        if (!q && stuckActiveFilters.cse === 'All' && stuckActiveFilters.status === 'All' && stuckActiveFilters.actionTrack === 'All') {
+          countEl.textContent = `Showing 1 to ${Math.min(10, totalCount)} of 1672 items`;
+        } else {
+          countEl.textContent = `Showing ${totalCount > 0 ? startIndex + 1 : 0} to ${Math.min(startIndex + pageSize, totalCount)} of ${totalCount} items`;
+        }
+      }
+
+      for (let i = 1; i <= 5; i++) {
+        const btn = document.getElementById(`stuckPageBtn${i}`);
+        if (btn) btn.classList.toggle('active', currentStuckPage === i);
+      }
+
+      if (pageItems.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="30" style="text-align:center; padding: 40px; color: #94A3B8;">No records found matching the selected filters.</td></tr>`;
         return;
       }
 
-      tbody.innerHTML = filtered.map(row => `
+      tbody.innerHTML = pageItems.map(row => `
         <tr>
           <td style="text-align: center;"><input type="checkbox" class="stuck-row-chk"></td>
           <td>
-            <div style="display: flex; align-items: flex-start; gap: 6px;">
-              <span style="color: #10B981; font-size: 10px; margin-top: 2px;">●</span>
-              <div style="display: flex; flex-direction: column;">
-                <span style="font-size: 10.5px; color: #64748B; font-weight: 500;">${row.timeAgo}</span>
-                <a href="#" onclick="openCustomerProfile('${row.name}'); return false;" class="customer-profile-link" title="Open customer profile">
-                  ${row.name}
-                </a>
-              </div>
+            <div style="display: flex; flex-direction: column;">
+              <span style="font-size: 10.5px; color: #64748B; font-weight: 500; margin-bottom: 2px;">${row.timeAgo}</span>
+              <a href="#" onclick="openCustomerProfile('${escapeHTML(row.name)}'); return false;" class="customer-profile-link" title="Open customer profile" style="font-weight: 600; color: #0F172A; text-decoration: none;">
+                ${row.name}
+              </a>
             </div>
           </td>
           <td>${row.cid}</td>
           <td style="font-weight: 600; color: #0F172A;">${row.loanId}</td>
           <td>${row.pType}</td>
-          <td>${row.nbfc}</td>
+          <td><span style="font-weight: 500;">${row.nbfc}</span></td>
           <td>${row.flow}</td>
           <td>${row.mobile}</td>
           <td><span style="font-weight: 500; font-size: 11.5px;">${row.platform}</span></td>
           <td style="font-weight: 600;">${row.applied}</td>
           <td>${row.completed}</td>
           <td style="font-weight: 600;">${row.salary}</td>
-          <td>${row.score !== '-' ? `<span style="font-weight:600; color:#059669;">${row.score}</span>` : '-'}</td>
+          <td><span style="display: inline-block; padding: 2px 8px; border-radius: 12px; font-size: 11px; font-weight: 600; background: #DCFCE7; color: #166534; border: 1px solid #BBF7D0;">${row.leadScore}</span></td>
+          <td>${getCibilScoreBadge(row.cibilScore)}</td>
+          <td>${row.plScore}</td>
+          <td>${row.cibilDate}</td>
+          <td>${row.cse}</td>
+          <td><span style="font-size: 11px; font-weight: 600; color: #334155;">${row.actionTrack}</span></td>
+          <td>${row.regDate}</td>
+          <td>${row.loanCreatedDate}</td>
+          <td>${row.aaResponse}</td>
+          <td><span style="font-size: 11.5px;">${row.empInfo}</span></td>
+          <td><span style="font-size: 11.5px;">${row.devicePlatform}</span></td>
+          <td style="max-width: 230px; overflow: hidden; text-overflow: ellipsis; font-size: 11px; color: #334155;" title="${escapeHTML(row.company)}">${row.company}</td>
+          <td>${row.crmDate}</td>
+          <td>${row.crmCreatedBy}</td>
+          <td>
+            <div style="display: flex; flex-direction: column; max-width: 170px;">
+              <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 11.5px;">${row.crmRemark}</span>
+              ${row.crmRemark !== '-' ? `<a href="#" onclick="showCrmRemarkModal('${escapeHTML(row.crmRemark)}'); return false;" style="font-size: 11px; color: #4338CA; text-decoration: none; font-weight: 500; margin-top: 1px;">Read More ⌵</a>` : ''}
+            </div>
+          </td>
+          <td style="font-weight: 600;">${row.verifiedSalary}</td>
+          <td>${getStatusBadge(row.status)}</td>
+          <td><span style="font-size: 11.5px; color: #475569;">${row.bankVerifStatus}</span></td>
         </tr>
       `).join('');
     }
 
     function filterUserStuckTable(query) {
       stuckSearchQuery = query;
+      currentStuckPage = 1;
       renderUserStuckTable();
     }
 
     function refreshUserStuckData() {
-      showToastNotification('User Stuck data refreshed');
+      if (typeof showToastNotification === 'function') {
+        showToastNotification('User Stuck data refreshed');
+      }
       renderUserStuckTable();
     }
 
     function exportUserStuckData() {
-      showToastNotification('Downloading User Stuck report...');
-      downloadCSVFile('User_Stuck_Report.csv', [
-        ['Customer Name', 'Customer ID', 'Loan ID', 'Partnership Type', 'NBFC Partner', 'Flow Type', 'Mobile', 'Platform', 'Applied Amount', 'Completed Loans', 'Salary', 'Lead Score'],
-        ...fakeUserStuckRecords.map(r => [r.name, r.cid, r.loanId, r.pType, r.nbfc, r.flow, r.mobile, r.platform, r.applied, r.completed, r.salary, r.score])
+      if (typeof showToastNotification === 'function') {
+        showToastNotification('Exporting User Stuck data to CSV...');
+      }
+      const headers = [
+        'Name', 'Customer Id', 'Loan Id', 'Partnership Type', 'NBFC Partner', 'Flow Type',
+        'Mobile Number', 'App Platform', 'Applied Amount', 'Completed Loans', 'Salary',
+        'Lead Score', 'CIBIL Score', 'PL Score', 'CIBIL Fetched Date', 'Assigned CSE',
+        'Action Track', 'Reg. Date', 'Loan Created Date', 'AA Response', 'Employment Information',
+        'Platform', 'Company Name', 'CRM Date', 'CRM Created By', 'CRM Remark',
+        'Verified Salary', 'Status', 'Bank Verification Status'
+      ];
+      const rows = fakeUserStuckRecords.map(r => [
+        r.name, r.cid, r.loanId, r.pType, r.nbfc, r.flow, r.mobile, r.platform,
+        r.applied, r.completed, r.salary, r.leadScore, r.cibilScore, r.plScore,
+        r.cibilDate, r.cse, r.actionTrack, r.regDate, r.loanCreatedDate, r.aaResponse,
+        r.empInfo, r.devicePlatform, r.company, r.crmDate, r.crmCreatedBy, r.crmRemark,
+        r.verifiedSalary, r.status, r.bankVerifStatus
       ]);
+      downloadCSVFile('User_Stuck_Report.csv', [headers, ...rows]);
     }
 
     function toggleSelectAllStuck(masterChk) {
       document.querySelectorAll('#userStuckTableBody input[type="checkbox"]').forEach(c => c.checked = masterChk.checked);
     }
 
-    function toggleStuckFilterModal() {
-      showToastNotification('Filters applied: Date Range (02/11/2026)');
-    }
-
     function stuckSetPage(page) {
       currentStuckPage = page;
-      document.querySelectorAll('#user-stuck-view .usr-page-btn').forEach(b => b.classList.remove('active'));
-      const btn = document.getElementById(`stuckPageBtn${page}`);
-      if (btn) btn.classList.add('active');
       renderUserStuckTable();
     }
 
     function stuckChangePage(dir) {
-      stuckSetPage(1);
+      if (dir === 'first') currentStuckPage = 1;
+      else if (dir === 'prev') currentStuckPage = Math.max(1, currentStuckPage - 1);
+      else if (dir === 'next') currentStuckPage = Math.min(5, currentStuckPage + 1);
+      else if (dir === 'last') currentStuckPage = 5;
+      renderUserStuckTable();
     }
+
+    window.toggleStuckFilterModal = toggleStuckFilterModal;
+    window.applyUserStuckFilters = applyUserStuckFilters;
+    window.resetUserStuckFilters = resetUserStuckFilters;
+    window.switchUserStuckTab = switchUserStuckTab;
+    window.initUserStuckView = initUserStuckView;
+    window.showCrmRemarkModal = showCrmRemarkModal;
+    window.closeStuckRemarkModal = closeStuckRemarkModal;
+    window.filterUserStuckTable = filterUserStuckTable;
+    window.refreshUserStuckData = refreshUserStuckData;
+    window.exportUserStuckData = exportUserStuckData;
+    window.toggleSelectAllStuck = toggleSelectAllStuck;
+    window.stuckSetPage = stuckSetPage;
+    window.stuckChangePage = stuckChangePage;
 
 
     /* -------------------------------------------------------------------------
@@ -30902,7 +31975,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         headers: ['Loan ID', 'Customer Name', 'App Platform', 'Uninstall Date', 'Outstanding Balance', 'Last Interaction', 'Status'],
         rows: [
           ['LN-10291', 'Kabir Bedi', 'Android (v4.2)', '01-11-2026', '₹28,500', 'WhatsApp Alert Sent', 'Re-engagement Queued'],
-          ['LN-10292', 'Sunita Rao', 'Android (v4.1)', '31-10-2026', '₹44,000', 'Automated Call Placed', 'Review Needed'],
+          ['LN-10292', 'Deepika Padukone', 'Android (v4.1)', '31-10-2026', '₹44,000', 'Automated Call Placed', 'Review Needed'],
           ['LN-10293', 'Tarun Khanna', 'iOS (v2.8)', '30-10-2026', '₹15,000', 'App Notification', 'Active Auto-Debit']
         ]
       },
@@ -30917,17 +31990,17 @@ TRAI directive: Mandatory evidence within 5 days.`;
       'All EMI Details': {
         headers: ['EMI ID', 'Loan ID', 'Customer Name', 'EMI Due Date', 'Principal Due', 'Interest', 'Bounce Charge', 'Status'],
         rows: [
-          ['EMI-881', 'LN-90142', 'Aarav Mehta', '05-11-2026', '₹4,200', '₹450', '₹0', 'Scheduled'],
+          ['EMI-881', 'LN-90142', 'Ryan Gosling', '05-11-2026', '₹4,200', '₹450', '₹0', 'Scheduled'],
           ['EMI-882', 'LN-90143', 'Pooja Sundaram', '05-11-2026', '₹6,100', '₹620', '₹0', 'Scheduled'],
-          ['EMI-883', 'LN-90144', 'Rohan Deshmukh', '07-11-2026', '₹3,500', '₹380', '₹0', 'Scheduled']
+          ['EMI-883', 'LN-90144', 'Vicky Kaushal', '07-11-2026', '₹3,500', '₹380', '₹0', 'Scheduled']
         ]
       },
       'CIBIL User': {
         headers: ['Customer ID', 'Customer Name', 'Bureau Score', 'Inquiries (6M)', 'Active Accounts', 'DPD (90D)', 'Assessment'],
         rows: [
-          ['CID-48201', 'Aarav Mehta', '740', '2', '3', '0', 'Prime Eligible'],
+          ['CID-48201', 'Ryan Gosling', '740', '2', '3', '0', 'Prime Eligible'],
           ['CID-48202', 'Pooja Sundaram', '785', '1', '4', '0', 'Super Prime'],
-          ['CID-48203', 'Rohan Deshmukh', '710', '3', '2', '0', 'Near Prime']
+          ['CID-48203', 'Vicky Kaushal', '710', '3', '2', '0', 'Near Prime']
         ]
       },
       'Collection Agency Payout': {
@@ -30941,7 +32014,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
       'User Tracking Report': {
         headers: ['Session ID', 'Customer Name', 'Device Type', 'Last Active Page', 'Session Duration', 'IP City', 'Platform'],
         rows: [
-          ['SESS-901', 'Aarav Mehta', 'Samsung Galaxy S23', 'Bank Statement Upload', '14m 20s', 'Mumbai', 'Android'],
+          ['SESS-901', 'Ryan Gosling', 'Samsung Galaxy S23', 'Bank Statement Upload', '14m 20s', 'Mumbai', 'Android'],
           ['SESS-902', 'Pooja Sundaram', 'OnePlus 11', 'Loan Offer Review', '08m 45s', 'Bengaluru', 'Android'],
           ['SESS-903', 'Ananya Verma', 'iPhone 15 Pro', 'E-Mandate Setup', '12m 10s', 'Delhi', 'iOS']
         ]
@@ -31054,20 +32127,98 @@ TRAI directive: Mandatory evidence within 5 days.`;
     /* -------------------------------------------------------------------------
        4. LEGAL MODULE (Screenshot 4)
        ------------------------------------------------------------------------- */
+    let currentLegalMode = 'user';
     let currentLegalTab = 'demand';
+    let currentLegalCompanyTab = 'all';
     let isLegalDemoVisible = false;
     let legalSearchQuery = '';
 
     const fakeLegalCases = [
-      { loanId: 'LN-60410', name: 'Tanmay Saxena', noticeDate: '28-10-2026', amount: '₹42,500', overdueDays: '45', ref: 'NOT/2026/DL-401', status: 'Sent via Speed Post' },
-      { loanId: 'LN-60411', name: 'Ritu Singhal', noticeDate: '25-10-2026', amount: '₹68,200', overdueDays: '62', ref: 'NOT/2026/DL-402', status: 'Delivered' },
-      { loanId: 'LN-60412', name: 'Harish Kalyan', noticeDate: '22-10-2026', amount: '₹31,000', overdueDays: '75', ref: 'NOT/2026/DL-403', status: 'Advocate Assigned' },
-      { loanId: 'LN-60413', name: 'Deepa Krishnan', noticeDate: '18-10-2026', amount: '₹95,400', overdueDays: '90', ref: 'NOT/2026/DL-404', status: 'Notice Served' },
-      { loanId: 'LN-60414', name: 'Gaurav Bhatia', noticeDate: '15-10-2026', amount: '₹53,000', overdueDays: '105', ref: 'NOT/2026/DL-405', status: 'Court Recall Scheduled' }
+      { loanId: 'LN-60410', name: 'Pankaj Tripathi', noticeDate: '28-10-2026', amount: '₹42,500', overdueDays: '45', ref: 'NOT/2026/DL-401', status: 'Sent via Speed Post' },
+      { loanId: 'LN-60411', name: 'Taapsee Pannu', noticeDate: '25-10-2026', amount: '₹68,200', overdueDays: '62', ref: 'NOT/2026/DL-402', status: 'Delivered' },
+      { loanId: 'LN-60412', name: 'Manoj Bajpayee', noticeDate: '22-10-2026', amount: '₹31,000', overdueDays: '75', ref: 'NOT/2026/DL-403', status: 'Advocate Assigned' },
+      { loanId: 'LN-60413', name: 'Vidya Balan', noticeDate: '18-10-2026', amount: '₹95,400', overdueDays: '90', ref: 'NOT/2026/DL-404', status: 'Notice Served' },
+      { loanId: 'LN-60414', name: 'Ranbir Kapoor', noticeDate: '15-10-2026', amount: '₹53,000', overdueDays: '105', ref: 'NOT/2026/DL-405', status: 'Court Recall Scheduled' }
+    ];
+
+    const LEGAL_COMPANY_CASES = [
+      { id: 'CMP-LEG-101', category: 'ombudsman', complainant: 'Anil Kapoor', loanId: '884101', forum: 'RBI Ombudsman', filingDate: '26-11-2026', claim: '₹25,000', counsel: 'Angelina Jolie', status: 'Response Submitted' },
+      { id: 'CMP-LEG-102', category: 'consumer', complainant: 'Madhuri Dixit', loanId: '992301', forum: 'Consumer Forum', filingDate: '21-11-2026', claim: '₹40,000', counsel: 'Denzel Washington', status: 'Hearing Scheduled' },
+      { id: 'CMP-LEG-103', category: 'cyber', complainant: 'Saif Ali Khan', loanId: '771209', forum: 'Cyber / Police Notice', filingDate: '18-11-2026', claim: '₹18,500', counsel: 'Viola Davis', status: 'NOD Filed' },
+      { id: 'CMP-LEG-104', category: 'legal_notice', complainant: 'Shraddha Kapoor', loanId: '554411', forum: 'Legal Notice Received', filingDate: '14-11-2026', claim: '₹12,000', counsel: 'Angelina Jolie', status: 'Reply Dispatched' },
+      { id: 'CMP-LEG-105', category: 'disposed', complainant: 'Rajkummar Rao', loanId: '338813', forum: 'RBI Ombudsman', filingDate: '02-11-2026', claim: '₹15,000', counsel: 'Denzel Washington', status: 'Disposed / Closed' }
     ];
 
     function initLegalView() {
+      switchLegalMode(currentLegalMode);
       switchLegalTab(currentLegalTab);
+    }
+
+    function switchLegalMode(mode) {
+      currentLegalMode = mode === 'company' ? 'company' : 'user';
+      const userSec = document.getElementById('legalUserSection');
+      const coSec = document.getElementById('legalCompanySection');
+      const btnUser = document.getElementById('legalModeBtn-user');
+      const btnCo = document.getElementById('legalModeBtn-company');
+      if (userSec) userSec.style.display = currentLegalMode === 'user' ? 'flex' : 'none';
+      if (coSec) coSec.style.display = currentLegalMode === 'company' ? 'flex' : 'none';
+      if (btnUser) {
+        btnUser.style.background = currentLegalMode === 'user' ? '#0F172A' : 'transparent';
+        btnUser.style.color = currentLegalMode === 'user' ? '#FFFFFF' : '#334155';
+        btnUser.style.fontWeight = currentLegalMode === 'user' ? '600' : '500';
+      }
+      if (btnCo) {
+        btnCo.style.background = currentLegalMode === 'company' ? '#0F172A' : 'transparent';
+        btnCo.style.color = currentLegalMode === 'company' ? '#FFFFFF' : '#334155';
+        btnCo.style.fontWeight = currentLegalMode === 'company' ? '600' : '500';
+      }
+      if (currentLegalMode === 'company') {
+        renderLegalCompanyTable();
+      }
+    }
+
+    function switchLegalCompanyTab(tabKey) {
+      currentLegalCompanyTab = tabKey || 'all';
+      document.querySelectorAll('#legalCompanySection .prod-subnav-tab').forEach(b => b.classList.remove('active'));
+      const active = document.getElementById(`legalCoTab-${currentLegalCompanyTab}`);
+      if (active) active.classList.add('active');
+      renderLegalCompanyTable();
+    }
+
+    function renderLegalCompanyTable() {
+      const tbody = document.getElementById('legalCompanyTableBody');
+      if (!tbody) return;
+      const q = (document.getElementById('legalCompanySearchInput')?.value || '').toLowerCase().trim();
+      const rows = LEGAL_COMPANY_CASES.filter(c => {
+        const matchTab = currentLegalCompanyTab === 'all' || c.category === currentLegalCompanyTab;
+        const matchQ = !q || c.id.toLowerCase().includes(q) || c.complainant.toLowerCase().includes(q) || c.forum.toLowerCase().includes(q) || c.loanId.toLowerCase().includes(q);
+        return matchTab && matchQ;
+      });
+      if (rows.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="9" style="text-align:center; padding:30px; color:#94A3B8;">No company legal cases found for the selected filter.</td></tr>`;
+        return;
+      }
+      tbody.innerHTML = rows.map(c => `<tr>
+        <td style="font-weight: 600; color: #0F172A; font-family: monospace;">${escapeHTML(c.id)}</td>
+        <td><a href="#" onclick="openCustomerProfile('${escapeHTML(c.complainant)}'); return false;" class="customer-profile-link">${escapeHTML(c.complainant)}</a></td>
+        <td>${escapeHTML(c.loanId)}</td>
+        <td>${escapeHTML(c.forum)}</td>
+        <td>${escapeHTML(c.filingDate)}</td>
+        <td style="font-weight: 600;">${escapeHTML(c.claim)}</td>
+        <td>${escapeHTML(c.counsel)}</td>
+        <td><span style="color:${c.category === 'disposed' ? '#16A34A' : '#0284C7'}; font-weight:600;">${escapeHTML(c.status)}</span></td>
+        <td><button type="button" class="prod-filter-btn" style="height:26px; padding:0 8px; font-size:11px;" onclick="openCustomerProfile('${escapeHTML(c.complainant)}')">View Profile</button></td>
+      </tr>`).join('');
+    }
+
+    function exportLegalCompanyData() {
+      if (typeof showToastNotification === 'function') showToastNotification('Downloading Case Against Company report...');
+      if (typeof downloadCSVFile === 'function') {
+        downloadCSVFile('Legal_Cases_Against_Company.csv', [
+          ['Case ID', 'Complainant', 'Loan ID', 'Forum', 'Filing Date', 'Claim Amount', 'Counsel', 'Status'],
+          ...LEGAL_COMPANY_CASES.map(c => [c.id, c.complainant, c.loanId, c.forum, c.filingDate, c.claim, c.counsel, c.status])
+        ]);
+      }
     }
 
     function scrollLegalTabs(dir) {
@@ -31088,7 +32239,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         autodebit: 'Auto Debit',
         notice: 'Notice Sent',
         ready: 'Ready For Filing',
-        filing: 'Filing In Progress',
+        filing: 'Filling In Progress',
         filed: 'Case Filed',
         summons: 'Summons',
         warrant: 'Warrant',
@@ -31439,7 +32590,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
 
       container.innerHTML = list.map(t => {
         const isActive = (t.id === selectedTicketId);
-        const creatorTag = (t.creatorName || (t.creationType === 'manual' ? 'AKHIL SHAH' : 'SYSTEM')).toUpperCase();
+        const creatorTag = (t.creatorName || (t.creationType === 'manual' ? 'HUGH JACKMAN' : 'SYSTEM')).toUpperCase();
 
         // SLA display
         let slaHtml = '';
@@ -31656,8 +32807,8 @@ TRAI directive: Mandatory evidence within 5 days.`;
             <select class="prop-select-clean" onchange="updateTicketField('assignee', this.value)">
               <option value="">— Unassigned —</option>
               <option value="qt" ${t.assignee === 'qt' ? 'selected' : ''}>QA Test</option>
-              <option value="as" ${t.assignee === 'as' ? 'selected' : ''}>Akhil Shah</option>
-              <option value="ys" ${t.assignee === 'ys' ? 'selected' : ''}>Yash Suthar</option>
+              <option value="as" ${t.assignee === 'as' ? 'selected' : ''}>Hugh Jackman</option>
+              <option value="ys" ${t.assignee === 'ys' ? 'selected' : ''}>Keanu Reeves</option>
             </select>
           </div>
 
@@ -31667,8 +32818,8 @@ TRAI directive: Mandatory evidence within 5 days.`;
               <option value="">Select owner</option>
               <option value="System" ${t.owner === 'System' ? 'selected' : ''}>System</option>
               <option value="QA Test" ${t.owner === 'QA Test' ? 'selected' : ''}>QA Test</option>
-              <option value="Akhil Shah" ${t.owner === 'Akhil Shah' ? 'selected' : ''}>Akhil Shah</option>
-              <option value="Yash Suthar" ${t.owner === 'Yash Suthar' ? 'selected' : ''}>Yash Suthar</option>
+              <option value="Hugh Jackman" ${t.owner === 'Hugh Jackman' ? 'selected' : ''}>Hugh Jackman</option>
+              <option value="Keanu Reeves" ${t.owner === 'Keanu Reeves' ? 'selected' : ''}>Keanu Reeves</option>
             </select>
           </div>
 
@@ -31854,13 +33005,13 @@ TRAI directive: Mandatory evidence within 5 days.`;
     // --------------------------------------------------------------------------
     const CC_AGENTS = [
       { id: "cc-1", name: "-", status: "Not Assigned" },
-      { id: "cc-2", name: "Jeevan Kshemkalyani", status: "Not Assigned" },
-      { id: "cc-3", name: "Pushkar Singh", status: "Not Assigned" },
-      { id: "cc-4", name: "Harsh Mehta", status: "Not Assigned" },
-      { id: "cc-5", name: "Harsha Harchandani", status: "Assigned" },
-      { id: "cc-6", name: "Kiran Shah", status: "Not Assigned" },
-      { id: "cc-7", name: "Mitesh Panchal", status: "Not Assigned" },
-      { id: "cc-8", name: "Pooja Wadhwani", status: "Assigned" }
+      { id: "cc-2", name: "Pedro Pascal", status: "Not Assigned" },
+      { id: "cc-3", name: "Idris Elba", status: "Not Assigned" },
+      { id: "cc-4", name: "Adam Driver", status: "Not Assigned" },
+      { id: "cc-5", name: "Jessica Chastain", status: "Assigned" },
+      { id: "cc-6", name: "Johnny Depp", status: "Not Assigned" },
+      { id: "cc-7", name: "George Clooney", status: "Not Assigned" },
+      { id: "cc-8", name: "Reese Witherspoon", status: "Assigned" }
     ];
 
     class CustomerCareApp {
@@ -31923,15 +33074,15 @@ TRAI directive: Mandatory evidence within 5 days.`;
     // 2. ADMIN USER DIRECTORY (Image 6 media_1795265586477_6bbe61c1.png)
     // --------------------------------------------------------------------------
     const ADMIN_USERS = [
-      { id: "adm-1", name: "Namra Parikh", email: "namra.parikh@chinmayfinlease.com", personalPhone: "9824012345", companyPhone: "9924401311", role: "Super Admin", status: "Active" },
-      { id: "adm-2", name: "Tejas Shah", email: "tejas.shah@chinmayfinlease.com", personalPhone: "9825123456", companyPhone: "9825000001", role: "Operations Admin", status: "Active" },
-      { id: "adm-3", name: "Mihir Ranpara", email: "mihir.ranpara@chinmayfinlease.com", personalPhone: "9825234567", companyPhone: "9825000002", role: "Risk Admin", status: "Active" },
-      { id: "adm-4", name: "Rahil Patel", email: "rahil.patel@chinmayfinlease.com", personalPhone: "9825345678", companyPhone: "9825000003", role: "IT Admin", status: "Active" },
-      { id: "adm-5", name: "Bhavesh Panchal", email: "bhavesh.panchal@chinmayfinlease.com", personalPhone: "9825456789", companyPhone: "9825000004", role: "Verification Admin", status: "Active" },
-      { id: "adm-6", name: "Mrunali Jani", email: "mrunali.jani@chinmayfinlease.com", personalPhone: "9825567890", companyPhone: "9825000005", role: "Compliance Admin", status: "Active" },
-      { id: "adm-7", name: "Hardik Radadiya", email: "hardik.radadiya@chinmayfinlease.com", personalPhone: "9825678901", companyPhone: "9825000006", role: "Collection Admin", status: "Active" },
-      { id: "adm-8", name: "Vishal Patel", email: "vishal.patel@chinmayfinlease.com", personalPhone: "9825789012", companyPhone: "9825000007", role: "Finance Admin", status: "Active" },
-      { id: "adm-9", name: "Navya Ranpara", email: "navya.ranpara@chinmayfinlease.com", personalPhone: "9825890123", companyPhone: "9825000008", role: "HR Admin", status: "Active" },
+      { id: "adm-1", name: "Joaquin Phoenix", email: "joaquin.phoenix@chinmayfinlease.com", personalPhone: "9824012345", companyPhone: "9924401311", role: "Super Admin", status: "Active" },
+      { id: "adm-2", name: "Benedict Cumberbatch", email: "benedict.cumberbatch@chinmayfinlease.com", personalPhone: "9825123456", companyPhone: "9825000001", role: "Operations Admin", status: "Active" },
+      { id: "adm-3", name: "Harrison Ford", email: "harrison.ford@chinmayfinlease.com", personalPhone: "9825234567", companyPhone: "9825000002", role: "Risk Admin", status: "Active" },
+      { id: "adm-4", name: "Andrew Garfield", email: "andrew.garfield@chinmayfinlease.com", personalPhone: "9825345678", companyPhone: "9825000003", role: "IT Admin", status: "Active" },
+      { id: "adm-5", name: "Tom Holland", email: "tom.holland@chinmayfinlease.com", personalPhone: "9825456789", companyPhone: "9825000004", role: "Verification Admin", status: "Active" },
+      { id: "adm-6", name: "Brie Larson", email: "brie.larson@chinmayfinlease.com", personalPhone: "9825567890", companyPhone: "9825000005", role: "Compliance Admin", status: "Active" },
+      { id: "adm-7", name: "Idris Elba", email: "idris.elba@chinmayfinlease.com", personalPhone: "9825678901", companyPhone: "9825000006", role: "Collection Admin", status: "Active" },
+      { id: "adm-8", name: "Samuel L. Jackson", email: "samuel.jackson@chinmayfinlease.com", personalPhone: "9825789012", companyPhone: "9825000007", role: "Finance Admin", status: "Active" },
+      { id: "adm-9", name: "Cate Blanchett", email: "cate.blanchett@chinmayfinlease.com", personalPhone: "9825890123", companyPhone: "9825000008", role: "HR Admin", status: "Active" },
       { id: "adm-10", name: "Om Patel", email: "om.patel@chinmayfinlease.com", personalPhone: "9825901234", companyPhone: "9825000009", role: "Lending Admin", status: "Active" }
     ];
 
@@ -32041,7 +33192,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
       {
         id: "REQ-101",
         type: "New SIM",
-        employeeName: "Rohan Varma",
+        employeeName: "Robert Pattinson",
         department: "Sales",
         actionedBy: "-",
         actionTimestamp: "",
@@ -32060,9 +33211,9 @@ TRAI directive: Mandatory evidence within 5 days.`;
       {
         id: "REQ-102",
         type: "Replacement",
-        employeeName: "Aditya Kulkarni",
+        employeeName: "George Clooney",
         department: "Management",
-        actionedBy: "Amulray Parmar (Admin)",
+        actionedBy: "Leonardo DiCaprio (Admin)",
         actionTimestamp: "20/11/2026 14:30",
         reason: "Physical SIM card damaged / unreadable chip",
         status: "Ready for Deactivation Email",
@@ -32079,9 +33230,9 @@ TRAI directive: Mandatory evidence within 5 days.`;
       {
         id: "REQ-103",
         type: "New SIM",
-        employeeName: "Kavita Rao",
+        employeeName: "Jessica Chastain",
         department: "Collection",
-        actionedBy: "Jayesh Panchal (Admin)",
+        actionedBy: "Brad Pitt (Admin)",
         actionTimestamp: "19/11/2026 11:20",
         reason: "Customer reminder calling executive line",
         status: "Assigned - Pending Collection",
@@ -32102,40 +33253,40 @@ TRAI directive: Mandatory evidence within 5 days.`;
         timestamp: "21/11/2026 18:45:30",
         event: "Physical Handover Completed",
         mobileNumber: "9825000001",
-        employee: "Tejas Shah (Management)",
-        performedBy: "Tejas Shah",
+        employee: "Benedict Cumberbatch (Management)",
+        performedBy: "Benedict Cumberbatch",
         notes: "Old physical SIM card handed over to Admin desk; collection of new SIM confirmed."
       },
       {
         timestamp: "21/11/2026 18:40:12",
         event: "SIM Allocated & Linked",
         mobileNumber: "9825999888",
-        employee: "Tejas Shah (Management)",
-        performedBy: "Amulray Parmar (Admin / Accounts)",
+        employee: "Benedict Cumberbatch (Management)",
+        performedBy: "Leonardo DiCaprio (Admin / Accounts)",
         notes: "Allocated new SIM from Un Used pool; auto-updated in Role Management directory."
       },
       {
         timestamp: "21/11/2026 18:35:00",
         event: "Replacement Request Approved",
         mobileNumber: "9825000001",
-        employee: "Tejas Shah (Management)",
-        performedBy: "Jayesh Panchal (Reporting Manager)",
+        employee: "Benedict Cumberbatch (Management)",
+        performedBy: "Brad Pitt (Reporting Manager)",
         notes: "Approved damaged SIM replacement request."
       },
       {
         timestamp: "21/11/2026 18:30:15",
         event: "SIM Replacement Requested",
         mobileNumber: "9825000001",
-        employee: "Tejas Shah (Management)",
-        performedBy: "Tejas Shah",
+        employee: "Benedict Cumberbatch (Management)",
+        performedBy: "Benedict Cumberbatch",
         notes: "Initiated replacement ticket REQ-102 (Damaged physical SIM card)."
       },
       {
         timestamp: "20/11/2026 11:15:00",
         event: "New SIM Request Raised",
         mobileNumber: "-",
-        employee: "Kunal Sharma (Sales)",
-        performedBy: "Kunal Sharma",
+        employee: "Jake Gyllenhaal (Sales)",
+        performedBy: "Jake Gyllenhaal",
         notes: "Initiated new SIM ticket REQ-101 for field operations onboarding."
       },
       {
@@ -32143,22 +33294,22 @@ TRAI directive: Mandatory evidence within 5 days.`;
         event: "Batch Inventory Verification",
         mobileNumber: "226 SIMs",
         employee: "Enterprise Fleet",
-        performedBy: "Mayur Prajapati (Admin / Operations)",
+        performedBy: "Tom Cruise (Admin / Operations)",
         notes: "LMS Telecom stock reconciled with Airtel & Vi master accounts."
       }
     ];
 
     const INITIAL_KYC_RECORDS = [
-      { name: "Aarav Mehta", dept: "Sales", phone: "9879010001", operator: "Airtel", aadhaarStatus: "Verified", maskedAadhaar: "XXXX-XXXX-4912", cafRef: "CAF-CFL-2025-0012", verifiedDate: "12/01/2025" },
-      { name: "Tejas Shah", dept: "Management", phone: "9825000001", operator: "Airtel", aadhaarStatus: "Verified", maskedAadhaar: "XXXX-XXXX-3829", cafRef: "CAF-CFL-2025-0044", verifiedDate: "15/01/2025" },
-      { name: "Mihir Ranpara", dept: "Risk", phone: "9825000002", operator: "Airtel", aadhaarStatus: "Verified", maskedAadhaar: "XXXX-XXXX-7102", cafRef: "CAF-CFL-2025-0081", verifiedDate: "20/01/2025" },
-      { name: "Rahil Patel", dept: "IT", phone: "9825000003", operator: "Airtel", aadhaarStatus: "Verified", maskedAadhaar: "XXXX-XXXX-9931", cafRef: "CAF-CFL-2025-0105", verifiedDate: "05/02/2025" },
-      { name: "Bhavesh Panchal", dept: "Verification", phone: "9825000004", operator: "Airtel", aadhaarStatus: "Verified", maskedAadhaar: "XXXX-XXXX-6621", cafRef: "CAF-CFL-2025-0119", verifiedDate: "10/02/2025" },
-      { name: "Mrunali Jani", dept: "Compliance", phone: "9825000005", operator: "Airtel", aadhaarStatus: "Verified", maskedAadhaar: "XXXX-XXXX-4418", cafRef: "CAF-CFL-2025-0130", verifiedDate: "12/02/2025" },
-      { name: "Hardik Radadiya", dept: "Collection", phone: "9825000006", operator: "Airtel", aadhaarStatus: "Verified", maskedAadhaar: "XXXX-XXXX-8820", cafRef: "CAF-CFL-2025-0145", verifiedDate: "18/02/2025" },
-      { name: "Vishal Patel", dept: "Finance", phone: "9825000007", operator: "Airtel", aadhaarStatus: "Verified", maskedAadhaar: "XXXX-XXXX-5529", cafRef: "CAF-CFL-2025-0158", verifiedDate: "22/02/2025" },
-      { name: "Kunal Sharma", dept: "Sales", phone: "Pending", operator: "Airtel", aadhaarStatus: "Verified", maskedAadhaar: "XXXX-XXXX-1934", cafRef: "CAF-CFL-2026-0902", verifiedDate: "21/11/2026" },
-      { name: "Pooja Verma", dept: "Collection", phone: "9825000025", operator: "Airtel", aadhaarStatus: "Verified", maskedAadhaar: "XXXX-XXXX-8021", cafRef: "CAF-CFL-2026-0881", verifiedDate: "19/11/2026" }
+      { name: "Ryan Gosling", dept: "Sales", phone: "9879010001", operator: "Airtel", aadhaarStatus: "Verified", maskedAadhaar: "****-****-4912", cafRef: "CAF-CFL-2025-0012", verifiedDate: "12/01/2025" },
+      { name: "Benedict Cumberbatch", dept: "Management", phone: "9825000001", operator: "Airtel", aadhaarStatus: "Verified", maskedAadhaar: "****-****-3829", cafRef: "CAF-CFL-2025-0044", verifiedDate: "15/01/2025" },
+      { name: "Harrison Ford", dept: "Risk", phone: "9825000002", operator: "Airtel", aadhaarStatus: "Verified", maskedAadhaar: "****-****-7102", cafRef: "CAF-CFL-2025-0081", verifiedDate: "20/01/2025" },
+      { name: "Andrew Garfield", dept: "IT", phone: "9825000003", operator: "Airtel", aadhaarStatus: "Verified", maskedAadhaar: "****-****-9931", cafRef: "CAF-CFL-2025-0105", verifiedDate: "05/02/2025" },
+      { name: "Tom Holland", dept: "Verification", phone: "9825000004", operator: "Airtel", aadhaarStatus: "Verified", maskedAadhaar: "****-****-6621", cafRef: "CAF-CFL-2025-0119", verifiedDate: "10/02/2025" },
+      { name: "Brie Larson", dept: "Compliance", phone: "9825000005", operator: "Airtel", aadhaarStatus: "Verified", maskedAadhaar: "****-****-4418", cafRef: "CAF-CFL-2025-0130", verifiedDate: "12/02/2025" },
+      { name: "Idris Elba", dept: "Collection", phone: "9825000006", operator: "Airtel", aadhaarStatus: "Verified", maskedAadhaar: "****-****-8820", cafRef: "CAF-CFL-2025-0145", verifiedDate: "18/02/2025" },
+      { name: "Samuel L. Jackson", dept: "Finance", phone: "9825000007", operator: "Airtel", aadhaarStatus: "Verified", maskedAadhaar: "****-****-5529", cafRef: "CAF-CFL-2025-0158", verifiedDate: "22/02/2025" },
+      { name: "Jake Gyllenhaal", dept: "Sales", phone: "Pending", operator: "Airtel", aadhaarStatus: "Verified", maskedAadhaar: "****-****-1934", cafRef: "CAF-CFL-2026-0902", verifiedDate: "21/11/2026" },
+      { name: "Florence Pugh", dept: "Collection", phone: "9825000025", operator: "Airtel", aadhaarStatus: "Verified", maskedAadhaar: "****-****-8021", cafRef: "CAF-CFL-2026-0881", verifiedDate: "19/11/2026" }
     ];
 
     class CorporateSimModule {
@@ -32167,7 +33318,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         this.requests = [...INITIAL_SIM_REQUESTS];
         this.auditLogs = [...INITIAL_AUDIT_LOGS];
         this.kycRecords = [...INITIAL_KYC_RECORDS];
-        this.activeOperator = "Amulray Parmar";
+        this.activeOperator = "Leonardo DiCaprio";
         this.activeSubtab = "inventory";
         this.currentPage = 1;
         this.pageSize = 10;
@@ -32726,26 +33877,26 @@ TRAI directive: Mandatory evidence within 5 days.`;
         if (!popup) return;
         const q = (val || '').toLowerCase().trim();
         const employees = [
-          { name: "Jayendra Parmar", email: "jayendra.parmar@chinmayfinlease.com", dept: "KYC & Verification" },
-          { name: "Mahesh Yadav", email: "mahesh.yadav@chinmayfinlease.com", dept: "Operations" },
-          { name: "Amulray Parmar", email: "amulray.parmar@chinmayfinlease.com", dept: "Admin / Accounts" },
-          { name: "Jayesh Panchal", email: "jayesh.panchal@chinmayfinlease.com", dept: "Management" },
-          { name: "Mayur Prajapati", email: "mayur.prajapati@chinmayfinlease.com", dept: "Accounts" },
-          { name: "Namra Parikh", email: "namra.parikh@chinmayfinlease.com", dept: "Super Admin" },
-          { name: "Tejas Shah", email: "tejas.shah@chinmayfinlease.com", dept: "Operations Admin" },
-          { name: "Mihir Ranpara", email: "mihir.ranpara@chinmayfinlease.com", dept: "Risk Admin" },
-          { name: "Rahil Patel", email: "rahil.patel@chinmayfinlease.com", dept: "IT Admin" },
-          { name: "Bhavesh Panchal", email: "bhavesh.panchal@chinmayfinlease.com", dept: "Verification Admin" },
-          { name: "Mrunali Jani", email: "mrunali.jani@chinmayfinlease.com", dept: "Compliance Admin" },
-          { name: "Hardik Radadiya", email: "hardik.radadiya@chinmayfinlease.com", dept: "Collection Admin" },
-          { name: "Vishal Patel", email: "vishal.patel@chinmayfinlease.com", dept: "Finance Admin" },
-          { name: "Navya Ranpara", email: "navya.ranpara@chinmayfinlease.com", dept: "HR Admin" },
+          { name: "Johnny Depp", email: "johnny.depp@chinmayfinlease.com", dept: "KYC & Verification" },
+          { name: "Dwayne Johnson", email: "dwayne.johnson@chinmayfinlease.com", dept: "Operations" },
+          { name: "Leonardo DiCaprio", email: "leonardo.dicaprio@chinmayfinlease.com", dept: "Admin / Accounts" },
+          { name: "Brad Pitt", email: "brad.pitt@chinmayfinlease.com", dept: "Management" },
+          { name: "Tom Cruise", email: "tom.cruise@chinmayfinlease.com", dept: "Accounts" },
+          { name: "Joaquin Phoenix", email: "joaquin.phoenix@chinmayfinlease.com", dept: "Super Admin" },
+          { name: "Benedict Cumberbatch", email: "benedict.cumberbatch@chinmayfinlease.com", dept: "Operations Admin" },
+          { name: "Harrison Ford", email: "harrison.ford@chinmayfinlease.com", dept: "Risk Admin" },
+          { name: "Andrew Garfield", email: "andrew.garfield@chinmayfinlease.com", dept: "IT Admin" },
+          { name: "Tom Holland", email: "tom.holland@chinmayfinlease.com", dept: "Verification Admin" },
+          { name: "Brie Larson", email: "brie.larson@chinmayfinlease.com", dept: "Compliance Admin" },
+          { name: "Idris Elba", email: "idris.elba@chinmayfinlease.com", dept: "Collection Admin" },
+          { name: "Samuel L. Jackson", email: "samuel.jackson@chinmayfinlease.com", dept: "Finance Admin" },
+          { name: "Cate Blanchett", email: "cate.blanchett@chinmayfinlease.com", dept: "HR Admin" },
           { name: "Om Patel", email: "om.patel@chinmayfinlease.com", dept: "Lending Admin" },
-          { name: "Aarav Mehta", email: "aarav.mehta@chinmayfinlease.com", dept: "Sales" },
-          { name: "Rohan Varma", email: "rohan.varma@chinmayfinlease.com", dept: "Sales" },
-          { name: "Kavita Rao", email: "kavita.rao@chinmayfinlease.com", dept: "Sales" },
-          { name: "Pooja Deshmukh", email: "pooja.deshmukh@chinmayfinlease.com", dept: "IT" },
-          { name: "Aditya Kulkarni", email: "aditya.kulkarni@chinmayfinlease.com", dept: "IT" }
+          { name: "Ryan Gosling", email: "ryan.gosling@chinmayfinlease.com", dept: "Sales" },
+          { name: "Robert Pattinson", email: "robert.pattinson@chinmayfinlease.com", dept: "Sales" },
+          { name: "Jessica Chastain", email: "jessica.chastain@chinmayfinlease.com", dept: "Sales" },
+          { name: "Reese Witherspoon", email: "reese.witherspoon@chinmayfinlease.com", dept: "IT" },
+          { name: "George Clooney", email: "george.clooney@chinmayfinlease.com", dept: "IT" }
         ];
 
         const matches = employees.filter(e => 
@@ -33077,26 +34228,26 @@ TRAI directive: Mandatory evidence within 5 days.`;
 
         // 3. Fallback to LMS Employee Master Directory
         const empList = [
-          { name: "Kunal Sharma", sim: "9825000001" },
-          { name: "Tejas Shah", sim: "9825999888" },
-          { name: "Pooja Verma", sim: "9825000025" },
-          { name: "Jayendra Parmar", sim: "9879010045" },
-          { name: "Mahesh Yadav", sim: "9879010048" },
-          { name: "Amulray Parmar", sim: "9879010050" },
-          { name: "Jayesh Panchal", sim: "9879010052" },
-          { name: "Mayur Prajapati", sim: "9879010055" },
-          { name: "Namra Parikh", sim: "9879010058" },
-          { name: "Rahil Patel", sim: "9879010060" },
-          { name: "Bhavesh Panchal", sim: "9879010062" },
-          { name: "Mrunali Jani", sim: "9879010065" },
-          { name: "Hardik Radadiya", sim: "9879010068" },
-          { name: "Vishal Patel", sim: "9879010070" },
-          { name: "Navya Ranpara", sim: "9879010072" },
-          { name: "Aarav Mehta", sim: "9879010001" },
-          { name: "Rohan Varma", sim: "9879010002" },
-          { name: "Kavita Rao", sim: "9879010003" },
-          { name: "Pooja Deshmukh", sim: "9879010005" },
-          { name: "Aditya Kulkarni", sim: "9879010007" }
+          { name: "Jake Gyllenhaal", sim: "9825000001" },
+          { name: "Benedict Cumberbatch", sim: "9825999888" },
+          { name: "Florence Pugh", sim: "9825000025" },
+          { name: "Johnny Depp", sim: "9879010045" },
+          { name: "Dwayne Johnson", sim: "9879010048" },
+          { name: "Leonardo DiCaprio", sim: "9879010050" },
+          { name: "Brad Pitt", sim: "9879010052" },
+          { name: "Tom Cruise", sim: "9879010055" },
+          { name: "Joaquin Phoenix", sim: "9879010058" },
+          { name: "Andrew Garfield", sim: "9879010060" },
+          { name: "Tom Holland", sim: "9879010062" },
+          { name: "Brie Larson", sim: "9879010065" },
+          { name: "Idris Elba", sim: "9879010068" },
+          { name: "Samuel L. Jackson", sim: "9879010070" },
+          { name: "Cate Blanchett", sim: "9879010072" },
+          { name: "Ryan Gosling", sim: "9879010001" },
+          { name: "Robert Pattinson", sim: "9879010002" },
+          { name: "Jessica Chastain", sim: "9879010003" },
+          { name: "Reese Witherspoon", sim: "9879010005" },
+          { name: "George Clooney", sim: "9879010007" }
         ];
         const match = empList.find(e => e.name.toLowerCase() === clean);
         return match ? match.sim : "";
@@ -33119,26 +34270,26 @@ TRAI directive: Mandatory evidence within 5 days.`;
         if (!popup) return;
         const q = (val || '').toLowerCase().trim();
         const employees = [
-          { lmsId: "LMS-101", name: "Kunal Sharma", email: "kunal.sharma@chinmayfinlease.com", dept: "Sales", sim: "9825000001" },
-          { lmsId: "LMS-102", name: "Tejas Shah", email: "tejas.shah@chinmayfinlease.com", dept: "Management", sim: "9825999888" },
-          { lmsId: "LMS-103", name: "Pooja Verma", email: "pooja.verma@chinmayfinlease.com", dept: "Collection", sim: "9825000025" },
-          { lmsId: "LMS-104", name: "Jayendra Parmar", email: "jayendra.parmar@chinmayfinlease.com", dept: "Verification", sim: "9879010045" },
-          { lmsId: "LMS-105", name: "Mahesh Yadav", email: "mahesh.yadav@chinmayfinlease.com", dept: "Operations", sim: "9879010048" },
-          { lmsId: "LMS-106", name: "Amulray Parmar", email: "amulray.parmar@chinmayfinlease.com", dept: "Admin / Accounts", sim: "9879010050" },
-          { lmsId: "LMS-107", name: "Jayesh Panchal", email: "jayesh.panchal@chinmayfinlease.com", dept: "Management", sim: "9879010052" },
-          { lmsId: "LMS-108", name: "Mayur Prajapati", email: "mayur.prajapati@chinmayfinlease.com", dept: "Admin / Accounts", sim: "9879010055" },
-          { lmsId: "LMS-109", name: "Namra Parikh", email: "namra.parikh@chinmayfinlease.com", dept: "Management", sim: "9879010058" },
-          { lmsId: "LMS-110", name: "Rahil Patel", email: "rahil.patel@chinmayfinlease.com", dept: "IT", sim: "9879010060" },
-          { lmsId: "LMS-111", name: "Bhavesh Panchal", email: "bhavesh.panchal@chinmayfinlease.com", dept: "Verification", sim: "9879010062" },
-          { lmsId: "LMS-112", name: "Mrunali Jani", email: "mrunali.jani@chinmayfinlease.com", dept: "Compliance", sim: "9879010065" },
-          { lmsId: "LMS-113", name: "Hardik Radadiya", email: "hardik.radadiya@chinmayfinlease.com", dept: "Collection", sim: "9879010068" },
-          { lmsId: "LMS-114", name: "Vishal Patel", email: "vishal.patel@chinmayfinlease.com", dept: "Finance", sim: "9879010070" },
-          { lmsId: "LMS-115", name: "Navya Ranpara", email: "navya.ranpara@chinmayfinlease.com", dept: "HR", sim: "9879010072" },
-          { lmsId: "LMS-116", name: "Aarav Mehta", email: "aarav.mehta@chinmayfinlease.com", dept: "Sales", sim: "9879010001" },
-          { lmsId: "LMS-117", name: "Rohan Varma", email: "rohan.varma@chinmayfinlease.com", dept: "Sales", sim: "9879010002" },
-          { lmsId: "LMS-118", name: "Kavita Rao", email: "kavita.rao@chinmayfinlease.com", dept: "Sales", sim: "9879010003" },
-          { lmsId: "LMS-119", name: "Pooja Deshmukh", email: "pooja.deshmukh@chinmayfinlease.com", dept: "IT", sim: "9879010005" },
-          { lmsId: "LMS-120", name: "Aditya Kulkarni", email: "aditya.kulkarni@chinmayfinlease.com", dept: "IT", sim: "9879010007" }
+          { lmsId: "LMS-101", name: "Jake Gyllenhaal", email: "jake.gyllenhaal@chinmayfinlease.com", dept: "Sales", sim: "9825000001" },
+          { lmsId: "LMS-102", name: "Benedict Cumberbatch", email: "benedict.cumberbatch@chinmayfinlease.com", dept: "Management", sim: "9825999888" },
+          { lmsId: "LMS-103", name: "Florence Pugh", email: "florence.pugh@chinmayfinlease.com", dept: "Collection", sim: "9825000025" },
+          { lmsId: "LMS-104", name: "Johnny Depp", email: "johnny.depp@chinmayfinlease.com", dept: "Verification", sim: "9879010045" },
+          { lmsId: "LMS-105", name: "Dwayne Johnson", email: "dwayne.johnson@chinmayfinlease.com", dept: "Operations", sim: "9879010048" },
+          { lmsId: "LMS-106", name: "Leonardo DiCaprio", email: "leonardo.dicaprio@chinmayfinlease.com", dept: "Admin / Accounts", sim: "9879010050" },
+          { lmsId: "LMS-107", name: "Brad Pitt", email: "brad.pitt@chinmayfinlease.com", dept: "Management", sim: "9879010052" },
+          { lmsId: "LMS-108", name: "Tom Cruise", email: "tom.cruise@chinmayfinlease.com", dept: "Admin / Accounts", sim: "9879010055" },
+          { lmsId: "LMS-109", name: "Joaquin Phoenix", email: "joaquin.phoenix@chinmayfinlease.com", dept: "Management", sim: "9879010058" },
+          { lmsId: "LMS-110", name: "Andrew Garfield", email: "andrew.garfield@chinmayfinlease.com", dept: "IT", sim: "9879010060" },
+          { lmsId: "LMS-111", name: "Tom Holland", email: "tom.holland@chinmayfinlease.com", dept: "Verification", sim: "9879010062" },
+          { lmsId: "LMS-112", name: "Brie Larson", email: "brie.larson@chinmayfinlease.com", dept: "Compliance", sim: "9879010065" },
+          { lmsId: "LMS-113", name: "Idris Elba", email: "idris.elba@chinmayfinlease.com", dept: "Collection", sim: "9879010068" },
+          { lmsId: "LMS-114", name: "Samuel L. Jackson", email: "samuel.jackson@chinmayfinlease.com", dept: "Finance", sim: "9879010070" },
+          { lmsId: "LMS-115", name: "Cate Blanchett", email: "cate.blanchett@chinmayfinlease.com", dept: "HR", sim: "9879010072" },
+          { lmsId: "LMS-116", name: "Ryan Gosling", email: "ryan.gosling@chinmayfinlease.com", dept: "Sales", sim: "9879010001" },
+          { lmsId: "LMS-117", name: "Robert Pattinson", email: "robert.pattinson@chinmayfinlease.com", dept: "Sales", sim: "9879010002" },
+          { lmsId: "LMS-118", name: "Jessica Chastain", email: "jessica.chastain@chinmayfinlease.com", dept: "Sales", sim: "9879010003" },
+          { lmsId: "LMS-119", name: "Reese Witherspoon", email: "reese.witherspoon@chinmayfinlease.com", dept: "IT", sim: "9879010005" },
+          { lmsId: "LMS-120", name: "George Clooney", email: "george.clooney@chinmayfinlease.com", dept: "IT", sim: "9879010007" }
         ];
 
         // Auto-fetch SIM if replacement is active and user types a matching name
@@ -33215,7 +34366,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         const reasonInput = document.getElementById('reqReason');
         const reason = reasonInput ? reasonInput.value.trim() : '';
         const managerEl = document.getElementById('reqReportingManager');
-        const manager = managerEl ? managerEl.value : 'Jayesh Panchal';
+        const manager = managerEl ? managerEl.value : 'Brad Pitt';
         const oldNumEl = document.getElementById('reqOldNumber');
         const oldNum = oldNumEl ? oldNumEl.value.trim() : '';
 
@@ -33641,7 +34792,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
             <td style="font-weight: 600; color: #0F172A;">${k.name}</td>
             <td style="color: #64748B;">${k.dept}</td>
             <td>
-              <strong style="font-family: monospace; font-size: 12.5px; color: #0F172A;">${k.phone}</strong>
+              <strong style="font-family: monospace; font-size: 12.5px; color: #0F172A;">${k.phone === 'Pending' ? 'Pending' : formatInsPhone(k.phone)}</strong>
             </td>
             <td>
               <span style="background:#F1F5F9; color:#1E293B; padding:2px 6px; border-radius:4px; font-weight:600; font-size:11px;">${k.operator}</span>
@@ -33825,7 +34976,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
           type: "Replacement",
           employeeName: admin.name,
           department: "Management",
-          reportingManager: "Amulray Parmar",
+          reportingManager: "Leonardo DiCaprio",
           reason: "Admin corporate number replacement",
           status: "Ready for Deactivation Email",
           requestDate: todayStr,
@@ -33872,52 +35023,52 @@ TRAI directive: Mandatory evidence within 5 days.`;
        ========================================================================== */
     const INITIAL_ASSET_INVENTORY = [
       // 1. LAPTOPS & WORKSTATIONS (14 Units - High Rental Concentration)
-      { id: "ast-1", tag: "AST-LPT-101", name: "Dell Latitude 5440 (i7-1365U, 16GB, 512GB SSD)", category: "Laptop", subtype: "Windows", serial: "DL-9948210-X", ownership: "Rental", vendor: "Rentomojo Enterprise", monthlyCost: 3200, totalSpend: 38400, department: "Lead", assignee: "Alinor High (Lead TL)", status: "Allocated", deployDate: "2024-05-01", condition: "Excellent", invoiceRef: "INV-RNT-2026-041", specs: "Intel Core i7-1365U, 16GB DDR5, 512GB NVMe SSD, 14\" FHD IPS, Windows 11 Pro" },
-      { id: "ast-2", tag: "AST-LPT-102", name: "Lenovo ThinkPad T14 Gen 4 (Ryzen 7 PRO, 16GB)", category: "Laptop", subtype: "Windows", serial: "LN-4421908-T", ownership: "Rental", vendor: "Rentomojo Enterprise", monthlyCost: 3400, totalSpend: 40800, department: "Lending", assignee: "Alex Monk (Lending TL)", status: "Allocated", deployDate: "2024-05-02", condition: "Excellent", invoiceRef: "INV-RNT-2026-042", specs: "AMD Ryzen 7 PRO 7840U, 16GB LPDDR5, 512GB SSD, 14\" WUXGA, Windows 11 Pro" },
-      { id: "ast-3", tag: "AST-LPT-103", name: "HP EliteBook 840 G10 (i5-1345U, 16GB, 256GB)", category: "Laptop", subtype: "Windows", serial: "HP-7712094-E", ownership: "Rental", vendor: "Rentomojo Enterprise", monthlyCost: 3100, totalSpend: 37200, department: "Collection", assignee: "Arwin White (Collection TL)", status: "Allocated", deployDate: "2024-05-03", condition: "Good", invoiceRef: "INV-RNT-2026-043", specs: "Intel Core i5-1345U, 16GB RAM, 256GB SSD, 14\" FHD Anti-glare, 3.5mm Headphone Jack" },
+      { id: "ast-1", tag: "AST-LPT-101", name: "Dell Latitude 5440 (i7-1365U, 16GB, 512GB SSD)", category: "Laptop", subtype: "Windows", serial: "DL-9948210-X", ownership: "Rental", vendor: "Rentomojo Enterprise", monthlyCost: 3200, totalSpend: 38400, department: "Lead", assignee: "Dwayne Johnson (Lead TL)", status: "Allocated", deployDate: "2024-05-01", condition: "Excellent", invoiceRef: "INV-RNT-2026-041", specs: "Intel Core i7-1365U, 16GB DDR5, 512GB NVMe SSD, 14\" FHD IPS, Windows 11 Pro" },
+      { id: "ast-2", tag: "AST-LPT-102", name: "Lenovo ThinkPad T14 Gen 4 (Ryzen 7 PRO, 16GB)", category: "Laptop", subtype: "Windows", serial: "LN-4421908-T", ownership: "Rental", vendor: "Rentomojo Enterprise", monthlyCost: 3400, totalSpend: 40800, department: "Lending", assignee: "Colin Firth (Lending TL)", status: "Allocated", deployDate: "2024-05-02", condition: "Excellent", invoiceRef: "INV-RNT-2026-042", specs: "AMD Ryzen 7 PRO 7840U, 16GB LPDDR5, 512GB SSD, 14\" WUXGA, Windows 11 Pro" },
+      { id: "ast-3", tag: "AST-LPT-103", name: "HP EliteBook 840 G10 (i5-1345U, 16GB, 256GB)", category: "Laptop", subtype: "Windows", serial: "HP-7712094-E", ownership: "Rental", vendor: "Rentomojo Enterprise", monthlyCost: 3100, totalSpend: 37200, department: "Collection", assignee: "Daniel Craig (Collection TL)", status: "Allocated", deployDate: "2024-05-03", condition: "Good", invoiceRef: "INV-RNT-2026-043", specs: "Intel Core i5-1345U, 16GB RAM, 256GB SSD, 14\" FHD Anti-glare, 3.5mm Headphone Jack" },
       { id: "ast-4", tag: "AST-LPT-104", name: "Apple MacBook Pro 14\" M3 (16GB, 512GB SSD)", category: "Laptop", subtype: "MacBook", serial: "AP-8812409-M", ownership: "Rental", vendor: "MacEdge Corporate", monthlyCost: 6500, totalSpend: 78000, department: "Lead", assignee: "Adam (Manager)", status: "Allocated", deployDate: "2024-05-01", condition: "Excellent", invoiceRef: "INV-MAC-2026-108", specs: "Apple M3 8-Core CPU / 10-Core GPU, 16GB Unified RAM, 512GB SSD, Liquid Retina XDR" },
-      { id: "ast-5", tag: "AST-LPT-105", name: "Apple MacBook Air 13\" M2 (16GB, 256GB SSD)", category: "Laptop", subtype: "MacBook", serial: "AP-7734012-A", ownership: "Rental", vendor: "MacEdge Corporate", monthlyCost: 5200, totalSpend: 52000, department: "Sales", assignee: "Rohan Varma (Sales TL)", status: "Allocated", deployDate: "2024-07-01", condition: "Excellent", invoiceRef: "INV-MAC-2026-144", specs: "Apple M2 8-Core, 16GB RAM, 256GB SSD, Midnight Black, MagSafe 3, 3.5mm Jack" },
-      { id: "ast-6", tag: "AST-LPT-106", name: "Apple Mac Mini M2 (16GB Unified RAM, 512GB)", category: "Laptop", subtype: "Mac Mini", serial: "AP-MN-991204-M", ownership: "Rental", vendor: "MacEdge Corporate", monthlyCost: 4100, totalSpend: 41000, department: "Sales", assignee: "Vikram Malhotra (Sales TL)", status: "Allocated", deployDate: "2024-06-01", condition: "Excellent", invoiceRef: "INV-MAC-2026-130", specs: "Apple M2 8-Core, 16GB RAM, 512GB SSD, Dual Thunderbolt 4, HDMI, Gigabit Ethernet" },
+      { id: "ast-5", tag: "AST-LPT-105", name: "Apple MacBook Air 13\" M2 (16GB, 256GB SSD)", category: "Laptop", subtype: "MacBook", serial: "AP-7734012-A", ownership: "Rental", vendor: "MacEdge Corporate", monthlyCost: 5200, totalSpend: 52000, department: "Sales", assignee: "Robert Pattinson (Sales TL)", status: "Allocated", deployDate: "2024-07-01", condition: "Excellent", invoiceRef: "INV-MAC-2026-144", specs: "Apple M2 8-Core, 16GB RAM, 256GB SSD, Midnight Black, MagSafe 3, 3.5mm Jack" },
+      { id: "ast-6", tag: "AST-LPT-106", name: "Apple Mac Mini M2 (16GB Unified RAM, 512GB)", category: "Laptop", subtype: "Mac Mini", serial: "AP-MN-991204-M", ownership: "Rental", vendor: "MacEdge Corporate", monthlyCost: 4100, totalSpend: 41000, department: "Sales", assignee: "Liam Neeson (Sales TL)", status: "Allocated", deployDate: "2024-06-01", condition: "Excellent", invoiceRef: "INV-MAC-2026-130", specs: "Apple M2 8-Core, 16GB RAM, 512GB SSD, Dual Thunderbolt 4, HDMI, Gigabit Ethernet" },
       { id: "ast-7", tag: "AST-LPT-107", name: "Apple Mac Mini M2 Pro (16GB, 512GB SSD)", category: "Laptop", subtype: "Mac Mini", serial: "AP-MN-991205-P", ownership: "Rental", vendor: "MacEdge Corporate", monthlyCost: 4800, totalSpend: 28800, department: "IT & Ops", assignee: "Unassigned (Buffer Stock)", status: "Available", deployDate: "2024-08-15", condition: "Brand New (Boxed)", invoiceRef: "INV-MAC-2026-172", specs: "Apple M2 Pro 10-Core, 16GB RAM, 512GB SSD, 4x Thunderbolt 4, Headphone Jack" },
-      { id: "ast-8", tag: "AST-LPT-108", name: "HP ProDesk 400 G9 Tower PC (i7, 16GB, 1TB SSD)", category: "Laptop", subtype: "PC", serial: "HP-PC-449102-T", ownership: "Owned", vendor: "Direct Purchase", monthlyCost: 0, totalSpend: 62000, department: "Legal", assignee: "Legal Vault PC (Allen Tusk)", status: "Allocated", deployDate: "2024-04-10", condition: "Good", invoiceRef: "PO-CFL-2024-089", specs: "Intel Core i7-12700, 16GB DDR4, 1TB NVMe SSD, Windows 11 Pro Desktop Tower" },
+      { id: "ast-8", tag: "AST-LPT-108", name: "HP ProDesk 400 G9 Tower PC (i7, 16GB, 1TB SSD)", category: "Laptop", subtype: "PC", serial: "HP-PC-449102-T", ownership: "Owned", vendor: "Direct Purchase", monthlyCost: 0, totalSpend: 62000, department: "Legal", assignee: "Legal Vault PC (Hugh Grant)", status: "Allocated", deployDate: "2024-04-10", condition: "Good", invoiceRef: "PO-CFL-2024-089", specs: "Intel Core i7-12700, 16GB DDR4, 1TB NVMe SSD, Windows 11 Pro Desktop Tower" },
       { id: "ast-9", tag: "AST-LPT-109", name: "Dell OptiPlex 7010 Desktop PC (i5, 16GB, 512GB)", category: "Laptop", subtype: "PC", serial: "DL-PC-881920-O", ownership: "Owned", vendor: "Direct Purchase", monthlyCost: 0, totalSpend: 54000, department: "IT & Ops", assignee: "Unassigned (Buffer Stock)", status: "Available", deployDate: "2024-04-15", condition: "Good", invoiceRef: "PO-CFL-2024-094", specs: "Intel Core i5-13500, 16GB DDR5, 512GB SSD, Small Form Factor Desktop PC" },
       { id: "ast-10", tag: "AST-LPT-110", name: "Dell Inspiron 15 3520 (i5-1235U, 8GB, 256GB SSD)", category: "Laptop", subtype: "Windows", serial: "DL-1102938-K", ownership: "Rental", vendor: "Rentomojo Enterprise", monthlyCost: 2400, totalSpend: 14400, department: "IT & Ops", assignee: "Unassigned (Buffer Stock)", status: "Available", deployDate: "2024-06-01", condition: "Brand New (Boxed)", invoiceRef: "INV-RNT-2026-077", specs: "Intel Core i5-1235U, 8GB RAM, 256GB SSD, 15.6\" 120Hz Display, Windows 11 Home" },
       { id: "ast-11", tag: "AST-LPT-111", name: "HP ProBook 440 G9 (i5-1235U, 8GB, 256GB SSD)", category: "Laptop", subtype: "Windows", serial: "HP-9938201-B", ownership: "Rental", vendor: "Rentomojo Enterprise", monthlyCost: 2500, totalSpend: 15000, department: "IT & Ops", assignee: "Unassigned (Buffer Stock)", status: "Available", deployDate: "2024-06-15", condition: "Brand New (Boxed)", invoiceRef: "INV-RNT-2026-081", specs: "Intel Core i5-1235U, 8GB RAM, 256GB SSD, 14\" FHD, Spill-resistant keyboard" },
       { id: "ast-12", tag: "AST-LPT-112", name: "Dell Latitude 7420 (i7-1185G7, 16GB, 512GB)", category: "Laptop", subtype: "Windows", serial: "DL-8829104-M", ownership: "Rental", vendor: "Rentomojo Enterprise", monthlyCost: 3200, totalSpend: 38400, department: "IT & Ops", assignee: "Unassigned (Vendor Service)", status: "Maintenance", deployDate: "2023-11-10", condition: "Under Repair", invoiceRef: "INV-RNT-2026-022", specs: "Intel Core i7-1185G7, 16GB RAM, 512GB SSD, Under battery replacement warranty" },
       { id: "ast-13", tag: "AST-LPT-113", name: "Apple MacBook Pro 13\" M1 (16GB, 512GB SSD)", category: "Laptop", subtype: "MacBook", serial: "AP-5529104-M", ownership: "Rental", vendor: "MacEdge Corporate", monthlyCost: 5500, totalSpend: 66000, department: "IT & Ops", assignee: "Unassigned (Screen Repair)", status: "Maintenance", deployDate: "2023-09-01", condition: "Under Repair", invoiceRef: "INV-MAC-2026-092", specs: "Apple M1 8-Core, 16GB Unified RAM, 512GB SSD, Retina display repair pending" },
-      { id: "ast-14", tag: "AST-LPT-114", name: "Lenovo ThinkPad L14 Gen 3 (i5-1235U, 16GB, 512GB)", category: "Laptop", subtype: "Windows", serial: "LN-3310928-L", ownership: "Rental", vendor: "Rentomojo Enterprise", monthlyCost: 2900, totalSpend: 34800, department: "Legal", assignee: "Allen Tusk (Legal Dept)", status: "Allocated", deployDate: "2024-05-10", condition: "Good", invoiceRef: "INV-RNT-2026-051", specs: "Intel Core i5-1235U, 16GB RAM, 512GB SSD, 14\" Anti-glare, TPM 2.0 Vault Security" },
+      { id: "ast-14", tag: "AST-LPT-114", name: "Lenovo ThinkPad L14 Gen 3 (i5-1235U, 16GB, 512GB)", category: "Laptop", subtype: "Windows", serial: "LN-3310928-L", ownership: "Rental", vendor: "Rentomojo Enterprise", monthlyCost: 2900, totalSpend: 34800, department: "Legal", assignee: "Hugh Grant (Legal Dept)", status: "Allocated", deployDate: "2024-05-10", condition: "Good", invoiceRef: "INV-RNT-2026-051", specs: "Intel Core i5-1235U, 16GB RAM, 512GB SSD, 14\" Anti-glare, TPM 2.0 Vault Security" },
 
       // 2. MOBILE PHONES & SMARTPHONES (6 Units - 100% Rentals for Telecom Compliance)
-      { id: "ast-15", tag: "AST-MOB-301", name: "Samsung Galaxy A34 5G (Enterprise 128GB)", category: "Mobile", subtype: "Android", serial: "IMEI 864201920491823", ownership: "Rental", vendor: "Airtel Mobility", monthlyCost: 1800, totalSpend: 21600, department: "Lead", assignee: "Alinor High", status: "Allocated", deployDate: "2024-05-01", condition: "Good", invoiceRef: "INV-AIR-2026-301", specs: "6.6\" Super AMOLED 120Hz, 8GB/128GB, 5000mAh, Samsung Knox Enterprise, Dual SIM" },
-      { id: "ast-16", tag: "AST-MOB-302", name: "Samsung Galaxy A14 5G (64GB Enterprise)", category: "Mobile", subtype: "Android", serial: "IMEI 861293049182740", ownership: "Rental", vendor: "Airtel Mobility", monthlyCost: 1400, totalSpend: 16800, department: "Collection", assignee: "Arwin White", status: "Allocated", deployDate: "2024-05-03", condition: "Good", invoiceRef: "INV-AIR-2026-302", specs: "6.6\" FHD+ 90Hz, 4GB/64GB, 5000mAh, Knox Mobile Enrollment, Collection Dialer" },
-      { id: "ast-17", tag: "AST-MOB-303", name: "OnePlus Nord CE 3 Lite 5G (128GB)", category: "Mobile", subtype: "Android", serial: "IMEI 869910283746192", ownership: "Rental", vendor: "Airtel Mobility", monthlyCost: 1600, totalSpend: 19200, department: "Lending", assignee: "Alex Monk", status: "Allocated", deployDate: "2024-05-02", condition: "Good", invoiceRef: "INV-AIR-2026-303", specs: "6.72\" 120Hz FHD+, 8GB/128GB, 67W SuperVOOC, 108MP Camera, Loan Inspection Device" },
+      { id: "ast-15", tag: "AST-MOB-301", name: "Samsung Galaxy A34 5G (Enterprise 128GB)", category: "Mobile", subtype: "Android", serial: "IMEI 864201920491823", ownership: "Rental", vendor: "Airtel Mobility", monthlyCost: 1800, totalSpend: 21600, department: "Lead", assignee: "Dwayne Johnson", status: "Allocated", deployDate: "2024-05-01", condition: "Good", invoiceRef: "INV-AIR-2026-301", specs: "6.6\" Super AMOLED 120Hz, 8GB/128GB, 5000mAh, Samsung Knox Enterprise, Dual SIM" },
+      { id: "ast-16", tag: "AST-MOB-302", name: "Samsung Galaxy A14 5G (64GB Enterprise)", category: "Mobile", subtype: "Android", serial: "IMEI 861293049182740", ownership: "Rental", vendor: "Airtel Mobility", monthlyCost: 1400, totalSpend: 16800, department: "Collection", assignee: "Daniel Craig", status: "Allocated", deployDate: "2024-05-03", condition: "Good", invoiceRef: "INV-AIR-2026-302", specs: "6.6\" FHD+ 90Hz, 4GB/64GB, 5000mAh, Knox Mobile Enrollment, Collection Dialer" },
+      { id: "ast-17", tag: "AST-MOB-303", name: "OnePlus Nord CE 3 Lite 5G (128GB)", category: "Mobile", subtype: "Android", serial: "IMEI 869910283746192", ownership: "Rental", vendor: "Airtel Mobility", monthlyCost: 1600, totalSpend: 19200, department: "Lending", assignee: "Colin Firth", status: "Allocated", deployDate: "2024-05-02", condition: "Good", invoiceRef: "INV-AIR-2026-303", specs: "6.72\" 120Hz FHD+, 8GB/128GB, 67W SuperVOOC, 108MP Camera, Loan Inspection Device" },
       { id: "ast-18", tag: "AST-MOB-304", name: "Apple iPhone 15 128GB Corporate Edition", category: "Mobile", subtype: "iPhone", serial: "IMEI 358910284719204", ownership: "Rental", vendor: "MacEdge Corporate", monthlyCost: 3900, totalSpend: 31200, department: "Lead", assignee: "Adam (Manager)", status: "Allocated", deployDate: "2024-05-01", condition: "Excellent", invoiceRef: "INV-MAC-2026-210", specs: "Super Retina XDR 6.1\", A16 Bionic, 128GB, USB-C, Dynamic Island, AppleCare+ Enterprise" },
       { id: "ast-19", tag: "AST-MOB-305", name: "Samsung Galaxy A14 5G (Spare Buffer)", category: "Mobile", subtype: "Android", serial: "IMEI 860019283746102", ownership: "Rental", vendor: "Airtel Mobility", monthlyCost: 1400, totalSpend: 8400, department: "IT & Ops", assignee: "Unassigned (Buffer Stock)", status: "Available", deployDate: "2024-06-10", condition: "Brand New (Boxed)", invoiceRef: "INV-AIR-2026-305", specs: "Standby corporate emergency replacement smartphone pre-enrolled with CFL Mobile MDM" },
       { id: "ast-20", tag: "AST-MOB-306", name: "Redmi Note 12 5G (Cracked Display)", category: "Mobile", subtype: "Android", serial: "IMEI 865510293847192", ownership: "Rental", vendor: "Airtel Mobility", monthlyCost: 1300, totalSpend: 14300, department: "IT & Ops", assignee: "Unassigned (Vendor Claim)", status: "Maintenance", deployDate: "2023-12-05", condition: "Under Repair", invoiceRef: "INV-AIR-2026-306", specs: "Glass cracked during field visit. Doorstep replacement ticket logged with Airtel mobility." },
 
       // 3. DISPLAYS & MONITORS (5 Units)
-      { id: "ast-21", tag: "AST-MON-401", name: "Dell 24\" FHD IPS Dual Monitor Set (P2422H)", category: "Monitor", subtype: "Dual Monitor", serial: "DL-MN-4910293", ownership: "Rental", vendor: "Rentomojo Enterprise", monthlyCost: 1200, totalSpend: 14400, department: "Collection", assignee: "Arwin White", status: "Allocated", deployDate: "2024-05-03", condition: "Good", invoiceRef: "INV-RNT-2026-114", specs: "Dual 24\" FHD 1080p IPS Panels, Height/Pivot/Swivel Adjustable Stands, DisplayPort/HDMI" },
+      { id: "ast-21", tag: "AST-MON-401", name: "Dell 24\" FHD IPS Dual Monitor Set (P2422H)", category: "Monitor", subtype: "Dual Monitor", serial: "DL-MN-4910293", ownership: "Rental", vendor: "Rentomojo Enterprise", monthlyCost: 1200, totalSpend: 14400, department: "Collection", assignee: "Daniel Craig", status: "Allocated", deployDate: "2024-05-03", condition: "Good", invoiceRef: "INV-RNT-2026-114", specs: "Dual 24\" FHD 1080p IPS Panels, Height/Pivot/Swivel Adjustable Stands, DisplayPort/HDMI" },
       { id: "ast-22", tag: "AST-MON-402", name: "Dell 27\" 4K USB-C Hub Monitor (U2723QE)", category: "Monitor", subtype: "4K Monitor", serial: "DL-MN-8849102", ownership: "Rental", vendor: "Rentomojo Enterprise", monthlyCost: 2400, totalSpend: 28800, department: "Lead", assignee: "Adam (Manager)", status: "Allocated", deployDate: "2024-05-01", condition: "Excellent", invoiceRef: "INV-RNT-2026-115", specs: "27\" 4K UHD IPS Black, 90W USB-C Power Delivery Dock, RJ45 Ethernet, 4x USB-A" },
       { id: "ast-23", tag: "AST-MON-403", name: "LG 24\" Borderless IPS FHD Monitor (24MP400)", category: "Monitor", subtype: "FHD Monitor", serial: "LG-MN-3301928", ownership: "Owned", vendor: "Direct Purchase", monthlyCost: 0, totalSpend: 11500, department: "Support", assignee: "Sunil Gavaskar", status: "Allocated", deployDate: "2024-05-08", condition: "Good", invoiceRef: "PO-CFL-2024-110", specs: "24\" Full HD IPS display with AMD FreeSync, 75Hz refresh rate, HDMI and D-Sub" },
       { id: "ast-24", tag: "AST-MON-404", name: "Samsung 24\" FHD Essential Monitor (S31C)", category: "Monitor", subtype: "FHD Monitor", serial: "SM-MN-9910283", ownership: "Owned", vendor: "Direct Purchase", monthlyCost: 0, totalSpend: 10200, department: "IT & Ops", assignee: "Unassigned (Buffer Stock)", status: "Available", deployDate: "2024-05-25", condition: "Brand New (Boxed)", invoiceRef: "PO-CFL-2024-118", specs: "24\" IPS borderless screen, Game Mode, Eye Saver Mode, HDMI port, boxed in IT buffer" },
-      { id: "ast-25", tag: "AST-MON-405", name: "BenQ 27\" Eye-Care Low Blue Light Monitor", category: "Monitor", subtype: "27\" Monitor", serial: "BQ-MN-5510291", ownership: "Rental", vendor: "Rentomojo Enterprise", monthlyCost: 1100, totalSpend: 8800, department: "Sales", assignee: "Rohan Varma", status: "Allocated", deployDate: "2024-07-10", condition: "Good", invoiceRef: "INV-RNT-2026-140", specs: "27\" FHD IPS Display, Brightness Intelligence Gen 2, Dual HDMI, Built-in Speakers" },
+      { id: "ast-25", tag: "AST-MON-405", name: "BenQ 27\" Eye-Care Low Blue Light Monitor", category: "Monitor", subtype: "27\" Monitor", serial: "BQ-MN-5510291", ownership: "Rental", vendor: "Rentomojo Enterprise", monthlyCost: 1100, totalSpend: 8800, department: "Sales", assignee: "Robert Pattinson", status: "Allocated", deployDate: "2024-07-10", condition: "Good", invoiceRef: "INV-RNT-2026-140", specs: "27\" FHD IPS Display, Brightness Intelligence Gen 2, Dual HDMI, Built-in Speakers" },
 
       // 4. AUDIO & HEADPHONE JACK / HEADSETS (5 Units - Crucial for Dialers)
-      { id: "ast-26", tag: "AST-HDS-201", name: "Jabra Evolve 40 Stereo (3.5mm Headphone Jack + USB)", category: "Headphone", subtype: "Headphone Jack", serial: "JB-4029104-U", ownership: "Owned", vendor: "Direct Purchase", monthlyCost: 0, totalSpend: 5800, department: "Collection", assignee: "Arwin White", status: "Allocated", deployDate: "2024-05-03", condition: "Good", invoiceRef: "PO-CFL-2024-150", specs: "3.5mm analog headphone jack + in-line USB call control unit, busy-light indicator" },
-      { id: "ast-27", tag: "AST-HDS-202", name: "Jabra Evolve 65 MS Stereo (Bluetooth + 3.5mm Jack)", category: "Headphone", subtype: "Headphone Jack", serial: "JB-6582019-B", ownership: "Owned", vendor: "Direct Purchase", monthlyCost: 0, totalSpend: 12500, department: "Lead", assignee: "Alinor High", status: "Allocated", deployDate: "2024-05-01", condition: "Good", invoiceRef: "PO-CFL-2024-152", specs: "Dual connectivity via Bluetooth Link 370 USB & 3.5mm audio jack for phones & PCs" },
+      { id: "ast-26", tag: "AST-HDS-201", name: "Jabra Evolve 40 Stereo (3.5mm Headphone Jack + USB)", category: "Headphone", subtype: "Headphone Jack", serial: "JB-4029104-U", ownership: "Owned", vendor: "Direct Purchase", monthlyCost: 0, totalSpend: 5800, department: "Collection", assignee: "Daniel Craig", status: "Allocated", deployDate: "2024-05-03", condition: "Good", invoiceRef: "PO-CFL-2024-150", specs: "3.5mm analog headphone jack + in-line USB call control unit, busy-light indicator" },
+      { id: "ast-27", tag: "AST-HDS-202", name: "Jabra Evolve 65 MS Stereo (Bluetooth + 3.5mm Jack)", category: "Headphone", subtype: "Headphone Jack", serial: "JB-6582019-B", ownership: "Owned", vendor: "Direct Purchase", monthlyCost: 0, totalSpend: 12500, department: "Lead", assignee: "Dwayne Johnson", status: "Allocated", deployDate: "2024-05-01", condition: "Good", invoiceRef: "PO-CFL-2024-152", specs: "Dual connectivity via Bluetooth Link 370 USB & 3.5mm audio jack for phones & PCs" },
       { id: "ast-28", tag: "AST-HDS-203", name: "Poly Voyager Focus 2 UC Headset (ANC Wireless)", category: "Headphone", subtype: "Wireless Headset", serial: "PL-9920148-V", ownership: "Owned", vendor: "Direct Purchase", monthlyCost: 0, totalSpend: 14200, department: "Support", assignee: "Sunil Gavaskar", status: "Allocated", deployDate: "2024-05-08", condition: "Good", invoiceRef: "PO-CFL-2024-158", specs: "Active Noise Cancelling (ANC), Acoustic Fence boom microphone, 19 hours talk time" },
-      { id: "ast-29", tag: "AST-HDS-204", name: "Sennheiser SC 165 (3.5mm Headphone Jack + USB-A)", category: "Headphone", subtype: "Headphone Jack", serial: "SN-1650918-S", ownership: "Owned", vendor: "Direct Purchase", monthlyCost: 0, totalSpend: 4900, department: "Lending", assignee: "Alex Monk", status: "Allocated", deployDate: "2024-05-02", condition: "Good", invoiceRef: "PO-CFL-2024-161", specs: "Double-sided wired headset with 3.5mm jack for smartphones and detachable USB cable" },
+      { id: "ast-29", tag: "AST-HDS-204", name: "Sennheiser SC 165 (3.5mm Headphone Jack + USB-A)", category: "Headphone", subtype: "Headphone Jack", serial: "SN-1650918-S", ownership: "Owned", vendor: "Direct Purchase", monthlyCost: 0, totalSpend: 4900, department: "Lending", assignee: "Colin Firth", status: "Allocated", deployDate: "2024-05-02", condition: "Good", invoiceRef: "PO-CFL-2024-161", specs: "Double-sided wired headset with 3.5mm jack for smartphones and detachable USB cable" },
       { id: "ast-30", tag: "AST-HDS-205", name: "Jabra Biz 2400 II Duo (3.5mm Headphone Jack)", category: "Headphone", subtype: "Headphone Jack", serial: "JB-2401928-D", ownership: "Owned", vendor: "Direct Purchase", monthlyCost: 0, totalSpend: 7200, department: "IT & Ops", assignee: "Unassigned (Buffer Stock)", status: "Available", deployDate: "2024-06-12", condition: "Brand New (Boxed)", invoiceRef: "PO-CFL-2024-165", specs: "Kevlar-reinforced cord, 360-degree break-proof boom arm, 3.5mm quick-disconnect" },
 
       // 5. MICE & PERIPHERALS (4 Units)
       { id: "ast-31", tag: "AST-PER-601", name: "Logitech MX Master 3S Wireless Ergonomic Mouse", category: "Mouse", subtype: "Ergonomic Mouse", serial: "LOGI-MX3S-9910", ownership: "Owned", vendor: "Direct Purchase", monthlyCost: 0, totalSpend: 8995, department: "Lead", assignee: "Adam (Manager)", status: "Allocated", deployDate: "2024-05-01", condition: "Excellent", invoiceRef: "PO-CFL-2024-201", specs: "8K DPI optical sensor on glass, MagSpeed electromagnetic scroll wheel, USB-C" },
-      { id: "ast-32", tag: "AST-PER-602", name: "Dell Optical USB Mouse MS116 (Wired 1000 DPI)", category: "Mouse", subtype: "Optical Mouse", serial: "DL-MS-1102941", ownership: "Owned", vendor: "Direct Purchase", monthlyCost: 0, totalSpend: 450, department: "Lead", assignee: "Alinor High", status: "Allocated", deployDate: "2024-05-01", condition: "Good", invoiceRef: "PO-CFL-2024-203", specs: "Standard 3-button wired USB mouse, 1000 DPI LED optical tracking" },
-      { id: "ast-33", tag: "AST-PER-603", name: "HP 250 Wireless Optical Mouse (2.4GHz Dongle)", category: "Mouse", subtype: "Wireless Mouse", serial: "HP-MS-8819204", ownership: "Owned", vendor: "Direct Purchase", monthlyCost: 0, totalSpend: 799, department: "Collection", assignee: "Arwin White", status: "Allocated", deployDate: "2024-05-03", condition: "Good", invoiceRef: "PO-CFL-2024-205", specs: "2.4GHz wireless connection, contoured ambidextrous grip, 1600 DPI optical sensor" },
+      { id: "ast-32", tag: "AST-PER-602", name: "Dell Optical USB Mouse MS116 (Wired 1000 DPI)", category: "Mouse", subtype: "Optical Mouse", serial: "DL-MS-1102941", ownership: "Owned", vendor: "Direct Purchase", monthlyCost: 0, totalSpend: 450, department: "Lead", assignee: "Dwayne Johnson", status: "Allocated", deployDate: "2024-05-01", condition: "Good", invoiceRef: "PO-CFL-2024-203", specs: "Standard 3-button wired USB mouse, 1000 DPI LED optical tracking" },
+      { id: "ast-33", tag: "AST-PER-603", name: "HP 250 Wireless Optical Mouse (2.4GHz Dongle)", category: "Mouse", subtype: "Wireless Mouse", serial: "HP-MS-8819204", ownership: "Owned", vendor: "Direct Purchase", monthlyCost: 0, totalSpend: 799, department: "Collection", assignee: "Daniel Craig", status: "Allocated", deployDate: "2024-05-03", condition: "Good", invoiceRef: "PO-CFL-2024-205", specs: "2.4GHz wireless connection, contoured ambidextrous grip, 1600 DPI optical sensor" },
       { id: "ast-34", tag: "AST-PER-604", name: "Logitech B100 USB Optical Mouse (Buffer Spare)", category: "Mouse", subtype: "Optical Mouse", serial: "LOGI-B100-3312", ownership: "Owned", vendor: "Direct Purchase", monthlyCost: 0, totalSpend: 399, department: "IT & Ops", assignee: "Unassigned (Buffer Stock)", status: "Available", deployDate: "2024-06-20", condition: "Brand New (Boxed)", invoiceRef: "PO-CFL-2024-210", specs: "Buffer stock mouse for instant dispatch when employee mouse fails" },
 
       // 6. NOTEBOOKS & STATIONERY (2 Units)
-      { id: "ast-35", tag: "AST-NOT-701", name: "CFL Executive Hardcover Grid Notebook & Pen Set", category: "Notebook", subtype: "Notebook", serial: "NBK-CFL-2026-01", ownership: "Owned", vendor: "Direct Purchase", monthlyCost: 0, totalSpend: 450, department: "Sales", assignee: "Vikram Malhotra", status: "Allocated", deployDate: "2024-06-01", condition: "Good", invoiceRef: "PO-CFL-2024-220", specs: "240 pages, 100 GSM acid-free ivory paper, dot-grid ruling, bookmark ribbon" },
-      { id: "ast-36", tag: "AST-NOT-702", name: "CFL Executive Spiral Notebook (A5, 200 Pages)", category: "Notebook", subtype: "Notebook", serial: "NBK-CFL-2026-02", ownership: "Owned", vendor: "Direct Purchase", monthlyCost: 0, totalSpend: 350, department: "Sales", assignee: "Kavita Rao", status: "Allocated", deployDate: "2024-06-01", condition: "Good", invoiceRef: "PO-CFL-2024-221", specs: "A5 twin-wire spiral bound, 80 GSM smooth ruled paper, water-resistant polypropylene cover" }
+      { id: "ast-35", tag: "AST-NOT-701", name: "CFL Executive Hardcover Grid Notebook & Pen Set", category: "Notebook", subtype: "Notebook", serial: "NBK-CFL-2026-01", ownership: "Owned", vendor: "Direct Purchase", monthlyCost: 0, totalSpend: 450, department: "Sales", assignee: "Liam Neeson", status: "Allocated", deployDate: "2024-06-01", condition: "Good", invoiceRef: "PO-CFL-2024-220", specs: "240 pages, 100 GSM acid-free ivory paper, dot-grid ruling, bookmark ribbon" },
+      { id: "ast-36", tag: "AST-NOT-702", name: "CFL Executive Spiral Notebook (A5, 200 Pages)", category: "Notebook", subtype: "Notebook", serial: "NBK-CFL-2026-02", ownership: "Owned", vendor: "Direct Purchase", monthlyCost: 0, totalSpend: 350, department: "Sales", assignee: "Jessica Chastain", status: "Allocated", deployDate: "2024-06-01", condition: "Good", invoiceRef: "PO-CFL-2024-221", specs: "A5 twin-wire spiral bound, 80 GSM smooth ruled paper, water-resistant polypropylene cover" }
     ];
 
     const INITIAL_ASSET_REQUESTS = [
@@ -33928,9 +35079,9 @@ TRAI directive: Mandatory evidence within 5 days.`;
         category: "Laptop",
         subtype: "MacBook",
         requesterRole: "Team Lead (TL)",
-        requesterName: "Vikram Malhotra (Sales TL)",
+        requesterName: "Liam Neeson (Sales TL)",
         department: "Sales",
-        targetEmployee: "Kavita Rao (EMP-1049)",
+        targetEmployee: "Jessica Chastain (EMP-1049)",
         urgency: "High",
         ownershipPref: "Rental",
         justification: "New Senior Sales Lead joining next week; requested Apple MacBook M3 rental for client pitch demos and omnichannel deck reviews.",
@@ -33946,7 +35097,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         category: "Headphone",
         subtype: "Headphone Jack",
         requesterRole: "Team Lead (TL)",
-        requesterName: "Arwin White (Collection TL)",
+        requesterName: "Daniel Craig (Collection TL)",
         department: "Collection",
         targetEmployee: "Suresh Mehta (Collection Agent)",
         urgency: "Critical",
@@ -33966,7 +35117,7 @@ TRAI directive: Mandatory evidence within 5 days.`;
         requesterRole: "Manager",
         requesterName: "Neha Sharma (Support Mgr)",
         department: "Support",
-        targetEmployee: "Pooja Deshmukh (Support Lead)",
+        targetEmployee: "Reese Witherspoon (Support Lead)",
         urgency: "Normal",
         ownershipPref: "Rental",
         justification: "Mac Mini requested for new Omnichannel support supervisor station with dual monitor hookup.",
@@ -34000,11 +35151,11 @@ TRAI directive: Mandatory evidence within 5 days.`;
         id: "ISS-2026-031",
         date: "2026-11-26 11:20",
         assetTag: "AST-LPT-103",
-        assetName: "HP EliteBook 840 G10 (Arwin White)",
+        assetName: "HP EliteBook 840 G10 (Daniel Craig)",
         category: "Audio / Headphone Jack Defect",
-        reportedBy: "Arwin White",
+        reportedBy: "Daniel Craig",
         department: "Collection",
-        tlManager: "Arwin White (Collection TL)",
+        tlManager: "Daniel Craig (Collection TL)",
         severity: "Critical / Blocker",
         description: "3.5mm headphone jack port is loose inside laptop chassis. Audio cuts out whenever agent shifts in seat; borrower voice disappears during recovery calls.",
         preferredSolution: "Replacement",
@@ -34034,11 +35185,11 @@ TRAI directive: Mandatory evidence within 5 days.`;
         id: "ISS-2026-033",
         date: "2026-11-24 16:10",
         assetTag: "AST-PER-602",
-        assetName: "Dell Optical USB Mouse (Alinor High)",
+        assetName: "Dell Optical USB Mouse (Dwayne Johnson)",
         category: "Mouse / Peripheral Failure",
-        reportedBy: "Alinor High",
+        reportedBy: "Dwayne Johnson",
         department: "Lead",
-        tlManager: "Alinor High (Lead TL)",
+        tlManager: "Dwayne Johnson (Lead TL)",
         severity: "Medium",
         description: "Left mouse button double-clicks unintentionally and optical sensor randomly stutters across dual screens.",
         preferredSolution: "New Asset",
@@ -34050,11 +35201,11 @@ TRAI directive: Mandatory evidence within 5 days.`;
     ];
 
     const INITIAL_ASSET_AUDIT_LOGS = [
-      { timestamp: "2026-11-26 11:20:14", action: "Issue Reported", asset: "AST-LPT-103", actor: "Arwin White (Collection TL)", details: "Reported loose 3.5mm audio jack. Requested replacement unit." },
-      { timestamp: "2026-11-26 09:45:00", action: "Request Raised", asset: "MacBook M3 (New)", actor: "Vikram Malhotra (Sales TL)", details: "Raised new asset requisition for Kavita Rao. Preference: Rental." },
+      { timestamp: "2026-11-26 11:20:14", action: "Issue Reported", asset: "AST-LPT-103", actor: "Daniel Craig (Collection TL)", details: "Reported loose 3.5mm audio jack. Requested replacement unit." },
+      { timestamp: "2026-11-26 09:45:00", action: "Request Raised", asset: "MacBook M3 (New)", actor: "Liam Neeson (Sales TL)", details: "Raised new asset requisition for Jessica Chastain. Preference: Rental." },
       { timestamp: "2026-11-25 15:45:22", action: "Issue Reported", asset: "AST-LPT-104", actor: "Adam (Manager)", details: "Reported flickering lines on MacBook screen. Preference: Replacement unit." },
       { timestamp: "2026-11-25 10:15:30", action: "Rental Invoiced", asset: "Rentomojo 14 Units", actor: "Automated Billing Bot", details: "Processed monthly rental billing: ₹44,800. Invoice Ref: INV-RNT-2026-NOV-881." },
-      { timestamp: "2026-11-24 16:10:05", action: "Issue Reported", asset: "AST-PER-602", actor: "Alinor High (Lead TL)", details: "Mouse sensor stuttering reported. Requested new mouse." },
+      { timestamp: "2026-11-24 16:10:05", action: "Issue Reported", asset: "AST-PER-602", actor: "Dwayne Johnson (Lead TL)", details: "Mouse sensor stuttering reported. Requested new mouse." },
       { timestamp: "2026-11-24 14:00:10", action: "Handover Initiated", asset: "AST-LPT-103", actor: "Adam (Manager)", details: "Initiated return of laptop and monitor for Rakesh Verma upon employee exit." }
     ];
 
@@ -35342,3 +36493,2073 @@ TRAI directive: Mandatory evidence within 5 days.`;
       lucide.createIcons();
     }
   }
+
+
+/* =========================================================================
+   TASK MANAGEMENT, JIRA & TEST CASE MANAGEMENT MODULE
+   ========================================================================= */
+(function() {
+  const JIRA_INITIAL_ISSUES = [
+    {
+      key: 'OMNI-101',
+      type: 'Story',
+      summary: 'Insurance Refund Tracker tab visibility & role permissions',
+      desc: 'Ensure Insurance Refund Tracker tab is visible only to authorized LMS users and agents with Grievance Team role permissions.',
+      priority: 'High',
+      status: 'Done',
+      assignee: 'Chris Hemsworth',
+      reporter: 'Charlize Theron',
+      points: 5,
+      sprint: 'Sprint 14',
+      linkedTCs: ['TC_001', 'TC_002'],
+      subtasks: [
+        { text: 'Role-based entitlement check in routing middleware', done: true },
+        { text: 'Add tab to Grievance Team side rail & subnav', done: true },
+        { text: 'Audit logging on tab access', done: true }
+      ],
+      comments: [
+        { author: 'Chris Hemsworth', time: 'Nov 19, 2026, 04:15 PM', text: 'Verified role permissions on staging. Working smoothly!' }
+      ]
+    },
+    {
+      key: 'OMNI-104',
+      type: 'Story',
+      summary: 'Loan ID manual entry & customer policy fetching integration',
+      desc: 'Users must be able to search using a valid Loan ID or enter Loan ID manually. Associated customer details and insurance policies must be fetched from core LMS.',
+      priority: 'Critical',
+      status: 'QA / Testing',
+      assignee: 'Charlize Theron',
+      reporter: 'Chris Hemsworth',
+      points: 8,
+      sprint: 'Sprint 14',
+      linkedTCs: ['TC_003', 'TC_004', 'TC_005'],
+      subtasks: [
+        { text: 'Loan ID lookup API client integration', done: true },
+        { text: 'Async debounced search input with error handler', done: true },
+        { text: 'Handle multiple active policies associated with Loan', done: false }
+      ],
+      comments: [
+        { author: 'QA Test', time: 'Nov 22, 2026, 11:30 AM', text: 'Found that manual entry fails to trigger policy fetch (TC_005). Fix in progress.' }
+      ]
+    },
+    {
+      key: 'OMNI-108',
+      type: 'Bug',
+      summary: 'Customer Name, Phone & Email are editable instead of auto-populated read-only',
+      desc: 'When Loan ID is selected or entered, Customer Name, Phone Number, and Email fields should auto-populate and remain strictly read-only. Currently they are manually editable and not auto-populating properly.',
+      priority: 'Critical',
+      status: 'In Progress',
+      assignee: 'Hugh Jackman',
+      reporter: 'QA Test',
+      points: 3,
+      sprint: 'Sprint 14',
+      linkedTCs: ['TC_006', 'TC_007', 'TC_008'],
+      subtasks: [
+        { text: 'Set readonly attribute on Customer Name field', done: true },
+        { text: 'Set readonly attribute on Phone Number and Email fields', done: true },
+        { text: 'Fix field value binding from customer state', done: false }
+      ],
+      comments: [
+        { author: 'Hugh Jackman', time: 'Nov 23, 2026, 02:40 PM', text: 'Identified the issue in form binder template. Read-only flags were overwritten.' }
+      ]
+    },
+    {
+      key: 'OMNI-112',
+      type: 'Bug',
+      summary: 'Associated policy numbers not fetched when entering manual Loan ID',
+      desc: 'All policies linked to the selected Loan ID should be displayed and populated in corresponding policy rows. Currently failing during manual entry (TC_009, TC_010).',
+      priority: 'High',
+      status: 'To Do',
+      assignee: 'Keanu Reeves',
+      reporter: 'QA Test',
+      points: 5,
+      sprint: 'Sprint 14',
+      linkedTCs: ['TC_009', 'TC_010'],
+      subtasks: [
+        { text: 'Validate Loan ID format before query dispatch', done: false },
+        { text: 'Ensure policy list array handles single vs array JSON response', done: false }
+      ],
+      comments: []
+    },
+    {
+      key: 'OMNI-115',
+      type: 'Task',
+      summary: 'Implement multi-policy selection checkbox & total payout auto-calculator',
+      desc: 'Allow grievance agents to select one or multiple policies for cancellation, and ensure unchecking a policy correctly recalculates the request payload.',
+      priority: 'High',
+      status: 'Code Review',
+      assignee: 'Priya Patel',
+      reporter: 'Chris Hemsworth',
+      points: 5,
+      sprint: 'Sprint 14',
+      linkedTCs: ['TC_011', 'TC_012', 'TC_013'],
+      subtasks: [
+        { text: 'Multi-checkbox state array management', done: true },
+        { text: 'Dynamic total calculation on selection change', done: true }
+      ],
+      comments: [
+        { author: 'Priya Patel', time: 'Nov 24, 2026, 05:10 PM', text: 'PR #142 submitted for review. Code coverage is at 94%.' }
+      ]
+    },
+    {
+      key: 'OMNI-119',
+      type: 'Bug',
+      summary: 'Edit auto-fetched Refund Amount is not fetching insurance amount',
+      desc: 'When editing the auto-fetched refund amount, the base insurance premium amount is lost or undefined (TC_016). User should be able to modify the refund amount within valid limits.',
+      priority: 'High',
+      status: 'To Do',
+      assignee: 'Alex Mac',
+      reporter: 'QA Test',
+      points: 3,
+      sprint: 'Sprint 14',
+      linkedTCs: ['TC_016'],
+      subtasks: [
+        { text: 'Persist original insurance amount in data-attribute', done: false },
+        { text: 'Add validation to ensure edited refund <= original premium', done: false }
+      ],
+      comments: []
+    },
+    {
+      key: 'OMNI-122',
+      type: 'Task',
+      summary: 'Total refund calculation sum logic for multiple selected policies',
+      desc: 'Total Refund Payout should dynamically calculate the sum of selected policy refund amounts in real time without screen refresh (TC_019).',
+      priority: 'Medium',
+      status: 'To Do',
+      assignee: 'Chris Hemsworth',
+      reporter: 'QA Test',
+      points: 2,
+      sprint: 'Sprint 14',
+      linkedTCs: ['TC_019'],
+      subtasks: [
+        { text: 'Create computeTotalRefund helper function', done: false },
+        { text: 'Bind to onchange listeners of all row refund inputs', done: false }
+      ],
+      comments: []
+    },
+    {
+      key: 'OMNI-125',
+      type: 'Story',
+      summary: 'Grievance Team cancellation request submission & OTP verification',
+      desc: 'Implement 6-digit OTP verification triggered on request submission to the registered customer mobile number. Validate and record audit trail on submission.',
+      priority: 'High',
+      status: 'In Progress',
+      assignee: 'Tom Hiddleston',
+      reporter: 'Chris Hemsworth',
+      points: 5,
+      sprint: 'Sprint 14',
+      linkedTCs: ['TC_021', 'TC_022'],
+      subtasks: [
+        { text: 'SMS gateway OTP dispatch endpoint', done: true },
+        { text: 'OTP modal with 60s countdown timer', done: true },
+        { text: 'Fail counter lockout after 3 invalid attempts', done: false }
+      ],
+      comments: []
+    },
+    {
+      key: 'OMNI-128',
+      type: 'Task',
+      summary: 'Audit logging for policy cancellation and refund tracker approvals',
+      desc: 'Every cancellation request status change (Pending, Approved, Rejected) must be written to the central audit log with agent timestamp and IP.',
+      priority: 'Low',
+      status: 'Done',
+      assignee: 'QA Test',
+      reporter: 'Chris Hemsworth',
+      points: 2,
+      sprint: 'Sprint 14',
+      linkedTCs: ['TC_023'],
+      subtasks: [
+        { text: 'Create audit trail log entries table', done: true },
+        { text: 'Verify CSV download of cancellation audits', done: true }
+      ],
+      comments: []
+    },
+    {
+      key: 'OMNI-131',
+      type: 'Bug',
+      summary: 'Refund account IFSC lookup failure on slow networks',
+      desc: 'Auto-fetching bank name and branch on IFSC input times out on high-latency networks (TC_024). Needs retry mechanism and local caching.',
+      priority: 'Medium',
+      status: 'QA / Testing',
+      assignee: 'Hugh Jackman',
+      reporter: 'QA Test',
+      points: 2,
+      sprint: 'Sprint 14',
+      linkedTCs: ['TC_024'],
+      subtasks: [
+        { text: 'Add 3s debounce and 10s request timeout', done: true },
+        { text: 'Allow manual bank name entry fallback on API failure', done: true }
+      ],
+      comments: []
+    }
+  ];
+
+  // Mock SVG proof assets for visual QA verification
+  const MOCK_PROOF_AUTOFILL_FAIL = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(`
+    <svg xmlns="http://www.w3.org/2000/svg" width="360" height="200" viewBox="0 0 360 200">
+      <rect width="360" height="200" fill="#0B132B" rx="8"/>
+      <rect x="15" y="15" width="330" height="30" fill="#1C2541" rx="4"/>
+      <circle cx="30" cy="30" r="5" fill="#EF4444"/>
+      <circle cx="45" cy="30" r="5" fill="#F59E0B"/>
+      <circle cx="60" cy="30" r="5" fill="#10B981"/>
+      <text x="80" y="34" fill="#94A3B8" font-family="sans-serif" font-size="11">Staging LMS v2.4.1 - Loan Grievance Modal</text>
+      <rect x="25" y="60" width="310" height="36" fill="#1E293B" stroke="#EF4444" stroke-width="1.5" rx="4"/>
+      <text x="35" y="82" fill="#F87171" font-family="sans-serif" font-size="12">Customer Name: [ EMPTY - NOT AUTOPOPULATED ]</text>
+      <rect x="25" y="110" width="310" height="40" fill="#450A0A" stroke="#DC2626" stroke-width="1" rx="4"/>
+      <text x="35" y="126" fill="#FCA5A5" font-family="sans-serif" font-size="10.5" font-weight="bold">DEFECT: Field remains editable and failed API fetch</text>
+      <text x="35" y="142" fill="#F87171" font-family="sans-serif" font-size="10">GET /api/v2/customer/lookup?loanId=LMS-90812 -&gt; 500</text>
+      <rect x="25" y="165" width="85" height="20" fill="#DC2626" rx="3"/>
+      <text x="33" y="179" fill="#FFFFFF" font-family="sans-serif" font-size="10" font-weight="bold">FAILED STEP</text>
+    </svg>
+  `);
+
+  const MOCK_PROOF_POLICY_FAIL = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(`
+    <svg xmlns="http://www.w3.org/2000/svg" width="360" height="200" viewBox="0 0 360 200">
+      <rect width="360" height="200" fill="#0F172A" rx="8"/>
+      <rect x="15" y="15" width="330" height="26" fill="#1E293B" rx="4"/>
+      <text x="25" y="32" fill="#94A3B8" font-family="sans-serif" font-size="11">Active Loan Policy Search - Verification</text>
+      <rect x="25" y="55" width="310" height="85" fill="#1E293B" rx="4" stroke="#CBD5E1" stroke-dasharray="3,3"/>
+      <text x="50" y="100" fill="#94A3B8" font-family="sans-serif" font-size="12">No associated insurance policy rows returned</text>
+      <rect x="25" y="155" width="140" height="22" fill="#B91C1C" rx="3"/>
+      <text x="32" y="170" fill="#FFFFFF" font-family="sans-serif" font-size="10" font-weight="bold">&#9888; ZERO POLICIES FETCHED</text>
+    </svg>
+  `);
+
+  const MOCK_PROOF_VIDEO_REFUND = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(`
+    <svg xmlns="http://www.w3.org/2000/svg" width="360" height="200" viewBox="0 0 360 200">
+      <rect width="360" height="200" fill="#0F172A" rx="8"/>
+      <rect x="15" y="15" width="330" height="135" fill="#1E293B" rx="6"/>
+      <circle cx="180" cy="82" r="26" fill="#2563EB" opacity="0.9"/>
+      <polygon points="174,70 192,82 174,94" fill="#FFFFFF"/>
+      <rect x="25" y="160" width="310" height="8" fill="#334155" rx="4"/>
+      <rect x="25" y="160" width="140" height="8" fill="#3B82F6" rx="4"/>
+      <text x="25" y="185" fill="#94A3B8" font-family="sans-serif" font-size="10">REC: TC_019 Refund Dynamic Sum Glitch (00:46 / 01:20)</text>
+      <circle cx="320" cy="182" r="4" fill="#EF4444"/>
+      <text x="328" y="185" fill="#EF4444" font-family="sans-serif" font-size="10" font-weight="bold">MP4</text>
+    </svg>
+  `);
+
+  const MOCK_PROOF_PASS_SCREEN = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(`
+    <svg xmlns="http://www.w3.org/2000/svg" width="360" height="200" viewBox="0 0 360 200">
+      <rect width="360" height="200" fill="#064E3B" rx="8"/>
+      <rect x="15" y="15" width="330" height="170" fill="#065F46" rx="6"/>
+      <circle cx="180" cy="70" r="22" fill="#10B981"/>
+      <path d="M172 70l6 6 12-12" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <text x="180" y="120" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="bold">Verified on Staging LMS</text>
+      <text x="180" y="142" text-anchor="middle" fill="#A7F3D0" font-family="sans-serif" font-size="11">Tab visibility and modal load time 240ms</text>
+      <rect x="120" y="155" width="120" height="20" fill="#047857" rx="4"/>
+      <text x="180" y="169" text-anchor="middle" fill="#ECFDF5" font-family="sans-serif" font-size="10" font-weight="bold">&#10003; 100% PASS CRITERIA</text>
+    </svg>
+  `);
+
+  const INITIAL_TEST_CASES = [
+    // 1. Grievance Team - Request Creation & Data Autofill (From Image 1)
+    { id: 'TC_001', section: '1. Grievance Team – Request Creation & Data Autofill', scenario: 'Verify Insurance Refund Tracker tab visibility', expected: 'Insurance Refund Tracker tab should be visible to authorized LMS users.', result: 'Pass', actual: 'Visible to authorized users with correct permissions', jiraKey: 'OMNI-101', env: 'Staging LMS v2.4.1', inRegression: true, regressionCycle: 'Sprint 15 Regression', proofs: [{ id: 'prf-1', type: 'image', name: 'screenshot_tab_visibility.png', url: MOCK_PROOF_PASS_SCREEN, time: 'Nov 26, 11:30 AM', note: 'Visible on Staging LMS' }] },
+    { id: 'TC_002', section: '1. Grievance Team – Request Creation & Data Autofill', scenario: 'Click on Add Request button', expected: 'Add Request pop-up should open successfully.', result: 'Pass', actual: 'Modal opens promptly with clean form inputs', jiraKey: 'OMNI-101', env: 'Staging LMS v2.4.1', inRegression: false, regressionCycle: 'None', proofs: [] },
+    { id: 'TC_003', section: '1. Grievance Team – Request Creation & Data Autofill', scenario: 'Search using a valid Loan ID', expected: 'Active Loan ID, Customer Name and Phone Number should auto populate.', result: 'Pass', actual: 'Autofilled loan details successfully', jiraKey: 'OMNI-104', env: 'Staging LMS v2.4.1', inRegression: true, regressionCycle: 'Sprint 15 Regression', proofs: [] },
+    { id: 'TC_004', section: '1. Grievance Team – Request Creation & Data Autofill', scenario: 'Search using an invalid Loan ID', expected: 'Appropriate validation message should be displayed.', result: 'Pass', actual: 'Toast "Invalid Loan ID or Loan not found" displayed', jiraKey: 'OMNI-104', env: 'Staging LMS v2.4.1', inRegression: false, regressionCycle: 'None', proofs: [] },
+    { id: 'TC_005', section: '1. Grievance Team – Request Creation & Data Autofill', scenario: 'Enter a valid Loan ID manually', expected: 'Associated customer details and insurance policies should be fetched.', result: 'Fail', actual: 'manually editable and not auto populate', jiraKey: 'OMNI-104', env: 'Staging LMS v2.4.1', inRegression: true, regressionCycle: 'Sprint 15 Regression', proofs: [{ id: 'prf-5', type: 'image', name: 'error_manual_loan_fetch.png', url: MOCK_PROOF_POLICY_FAIL, time: 'Nov 26, 02:15 PM', note: 'Policies not fetched on manual entry' }] },
+    { id: 'TC_006', section: '1. Grievance Team – Request Creation & Data Autofill', scenario: 'Verify Customer Name autofill', expected: 'Customer Name should populate correctly and remain read-only.', result: 'Fail', actual: 'manually editable and not auto populate', jiraKey: 'OMNI-108', env: 'Staging LMS v2.4.1', inRegression: true, regressionCycle: 'Sprint 15 Regression', proofs: [{ id: 'prf-6', type: 'image', name: 'screenshot_tc006_name_error.png', url: MOCK_PROOF_AUTOFILL_FAIL, time: 'Nov 26, 03:00 PM', note: 'Customer name field blank and editable' }] },
+    { id: 'TC_007', section: '1. Grievance Team – Request Creation & Data Autofill', scenario: 'Verify Phone Number autofill', expected: 'Customer Phone Number should populate correctly and remain read-only.', result: 'Fail', actual: 'manually editable and not auto populate', jiraKey: 'OMNI-108', env: 'Staging LMS v2.4.1', inRegression: true, regressionCycle: 'Sprint 15 Regression', proofs: [] },
+    { id: 'TC_008', section: '1. Grievance Team – Request Creation & Data Autofill', scenario: 'Verify Registered Customer Email autofill', expected: 'Registered customer email should populate correctly.', result: 'Fail', actual: 'manually editable and not auto populate', jiraKey: 'OMNI-108', env: 'Staging LMS v2.4.1', inRegression: true, regressionCycle: 'Sprint 15 Regression', proofs: [] },
+    { id: 'TC_009', section: '1. Grievance Team – Request Creation & Data Autofill', scenario: 'Verify associated policy numbers are fetched', expected: 'All policies linked to the selected Loan ID should be displayed.', result: 'Fail', actual: 'manually editable and not auto populate', jiraKey: 'OMNI-112', env: 'Staging LMS v2.4.1', inRegression: true, regressionCycle: 'Sprint 15 Regression', proofs: [{ id: 'prf-9', type: 'image', name: 'policy_list_not_rendered.png', url: MOCK_PROOF_POLICY_FAIL, time: 'Nov 26, 03:40 PM', note: 'Policy numbers array empty' }] },
+    { id: 'TC_010', section: '1. Grievance Team – Request Creation & Data Autofill', scenario: 'Verify policy number autofill in respective input fields', expected: 'Each policy number should populate in its corresponding policy row.', result: 'Fail', actual: 'Policy fields remain empty on manual entry', jiraKey: 'OMNI-112', env: 'Staging LMS v2.4.1', inRegression: true, regressionCycle: 'Sprint 15 Regression', proofs: [] },
+    { id: 'TC_011', section: '1. Grievance Team – Request Creation & Data Autofill', scenario: 'Verify selection of a particular policy for cancellation', expected: 'Only the selected policy should be included in the cancellation request.', result: 'Pass', actual: 'Selected policy tagged accurately in payload', jiraKey: 'OMNI-115', env: 'Staging LMS v2.4.1', inRegression: true, regressionCycle: 'Sprint 15 Regression', proofs: [] },
+    { id: 'TC_012', section: '1. Grievance Team – Request Creation & Data Autofill', scenario: 'Verify multiple policy selection', expected: 'All selected policies should be included in the same request.', result: 'Pass', actual: 'Batch policy selection verified', jiraKey: 'OMNI-115', env: 'Staging LMS v2.4.1', inRegression: false, regressionCycle: 'None', proofs: [] },
+    { id: 'TC_013', section: '1. Grievance Team – Request Creation & Data Autofill', scenario: 'Uncheck a previously selected policy', expected: 'Unselected policy should not be included in the submitted request.', result: 'Pass', actual: 'Unchecked policy excluded from request data', jiraKey: 'OMNI-115', env: 'Staging LMS v2.4.1', inRegression: false, regressionCycle: 'None', proofs: [] },
+    { id: 'TC_014', section: '1. Grievance Team – Request Creation & Data Autofill', scenario: 'Verify policy number editing/manual entry', expected: 'Policy number should accept manual entry where permitted.', result: 'Pass', actual: 'Manual entry accepted with regex check', jiraKey: '', env: 'Staging LMS v2.4.1', inRegression: false, regressionCycle: 'None', proofs: [] },
+    { id: 'TC_015', section: '1. Grievance Team – Request Creation & Data Autofill', scenario: 'Verify Refund Amount autofill', expected: 'Refund amount should be fetched and populated wherever available.', result: 'Pass', actual: 'Refund amount populated correctly from insurance schedule', jiraKey: '', env: 'Staging LMS v2.4.1', inRegression: true, regressionCycle: 'Sprint 15 Regression', proofs: [] },
+    { id: 'TC_016', section: '1. Grievance Team – Request Creation & Data Autofill', scenario: 'Edit the auto-fetched Refund Amount', expected: 'User should be able to modify the refund amount.', result: 'Fail', actual: 'Not fetching insurance amount', jiraKey: 'OMNI-119', env: 'Staging LMS v2.4.1', inRegression: true, regressionCycle: 'Sprint 15 Regression', proofs: [{ id: 'prf-16', type: 'image', name: 'screenshot_refund_amt_error.png', url: MOCK_PROOF_AUTOFILL_FAIL, time: 'Nov 26, 04:10 PM', note: 'Not fetching insurance amount' }] },
+    { id: 'TC_017', section: '1. Grievance Team – Request Creation & Data Autofill', scenario: 'Enter an invalid refund amount (negative or alphabetic)', expected: 'System should prevent invalid values and display validation.', result: 'Pass', actual: 'Validation prevents non-numeric or negative values', jiraKey: '', env: 'Staging LMS v2.4.1', inRegression: true, regressionCycle: 'Sprint 15 Regression', proofs: [] },
+    { id: 'TC_018', section: '1. Grievance Team – Request Creation & Data Autofill', scenario: 'Verify Premium Amount field', expected: 'Premium amount should accept valid numeric values.', result: 'Pass', actual: 'Numeric validation works as expected', jiraKey: '', env: 'Staging LMS v2.4.1', inRegression: false, regressionCycle: 'None', proofs: [] },
+    { id: 'TC_019', section: '1. Grievance Team – Request Creation & Data Autofill', scenario: 'Verify total refund calculation', expected: 'Total Refund Payout should dynamically calculate the sum of selected policy refund amounts.', result: 'Fail', actual: 'Total does not recalculate when toggling rows', jiraKey: 'OMNI-122', env: 'Staging LMS v2.4.1', inRegression: true, regressionCycle: 'Sprint 15 Regression', proofs: [{ id: 'prf-19', type: 'video', name: 'video_refund_calc_glitch.mp4', url: MOCK_PROOF_VIDEO_REFUND, time: 'Nov 26, 04:45 PM', note: 'Screen recording of calculation mismatch on row check' }] },
+    { id: 'TC_020', section: '1. Grievance Team – Request Creation & Data Autofill', scenario: 'Verify selected policy count', expected: 'Active Cancellation Rows should display the correct number of selected policies.', result: 'Pass', actual: 'Count badge updates on checkbox click', jiraKey: '', env: 'Staging LMS v2.4.1', inRegression: false, regressionCycle: 'None', proofs: [] },
+
+    // 2. Grievance Team - Validation & Submission
+    { id: 'TC_021', section: '2. Grievance Team – Validation & Submission', scenario: 'Submit cancellation request with empty mandatory remarks', expected: 'Appropriate error notification should trigger.', result: 'Pass', actual: 'Error toast "Remarks are mandatory" displayed', jiraKey: 'OMNI-125', env: 'Staging LMS v2.4.1', inRegression: true, regressionCycle: 'Sprint 15 Regression', proofs: [] },
+    { id: 'TC_022', section: '2. Grievance Team – Validation & Submission', scenario: 'Verify OTP verification trigger on request submission', expected: '6-digit OTP sent to registered mobile.', result: 'Pass', actual: 'OTP modal triggered with SMS delivery confirmation', jiraKey: 'OMNI-125', env: 'Staging LMS v2.4.1', inRegression: true, regressionCycle: 'Sprint 15 Regression', proofs: [{ id: 'prf-22', type: 'image', name: 'screenshot_otp_verified.png', url: MOCK_PROOF_PASS_SCREEN, time: 'Nov 26, 05:20 PM', note: 'OTP modal triggered with SMS delivery' }] },
+    { id: 'TC_023', section: '2. Grievance Team – Validation & Submission', scenario: 'Verify cancellation status update to "Pending Approval"', expected: 'Tracker table reflects status immediately.', result: 'Blocked', actual: 'Blocked pending grievance approval workflow deployment', jiraKey: 'OMNI-128', env: 'Staging LMS v2.4.1', inRegression: true, regressionCycle: 'Sprint 15 Regression', proofs: [] },
+    { id: 'TC_024', section: '2. Grievance Team – Validation & Submission', scenario: 'Verify bank refund account IFSC validation', expected: 'Auto-fetch bank name and branch on IFSC input.', result: 'Fail', actual: 'Validation timeout on slow network', jiraKey: 'OMNI-131', env: 'Staging LMS v2.4.1', inRegression: true, regressionCycle: 'Sprint 15 Regression', proofs: [{ id: 'prf-24', type: 'image', name: 'ifsc_validation_timeout.png', url: MOCK_PROOF_AUTOFILL_FAIL, time: 'Nov 26, 05:45 PM', note: 'Network timeout on slow connectivity' }] }
+  ];
+
+  const INITIAL_TEST_RUNS = [
+    {
+      id: 'RUN-101',
+      title: 'Sprint 14 Staging Regression',
+      env: 'Staging LMS v2.4.1',
+      tester: 'QA Test',
+      total: 24,
+      passed: 14,
+      failed: 8,
+      blocked: 2,
+      status: 'In Progress',
+      lastRun: 'Today, 03:45 PM'
+    },
+    {
+      id: 'RUN-102',
+      title: 'Hotfix 2.4.0 Smoke Verification',
+      env: 'Production',
+      tester: 'Hugh Jackman',
+      total: 10,
+      passed: 10,
+      failed: 0,
+      blocked: 0,
+      status: 'Passed',
+      lastRun: 'Nov 25, 2026'
+    },
+    {
+      id: 'RUN-103',
+      title: 'Insurance Refund UAT Acceptance Run',
+      env: 'UAT Sandbox',
+      tester: 'Chris Hemsworth',
+      total: 24,
+      passed: 0,
+      failed: 0,
+      blocked: 0,
+      status: 'Scheduled',
+      lastRun: 'Pending'
+    }
+  ];
+
+  window.taskManagerApp = {
+    issues: JSON.parse(JSON.stringify(JIRA_INITIAL_ISSUES)),
+    testCases: JSON.parse(JSON.stringify(INITIAL_TEST_CASES)),
+    testRuns: JSON.parse(JSON.stringify(INITIAL_TEST_RUNS)),
+    currentTab: 'board',
+    activeDrawerKey: null,
+    runnerIndex: 0,
+    runnerCases: [],
+    selectedTcIds: new Set(),
+
+    init: function() {
+      this.populateAssigneeDropdowns();
+      this.renderCurrentTab();
+      this.updateTcMetrics();
+    },
+
+    populateAssigneeDropdowns: function() {
+      const agents = (typeof AGENTS !== 'undefined' && Array.isArray(AGENTS)) ? AGENTS : [
+        { name: 'Chris Hemsworth' },
+        { name: 'Charlize Theron' },
+        { name: 'Hugh Jackman' },
+        { name: 'Keanu Reeves' },
+        { name: 'Priyanka Chopra' },
+        { name: 'Tom Hiddleston' },
+        { name: 'QA Test' },
+        { name: 'Alex Mac' }
+      ];
+
+      const filterSelect = document.getElementById('taskFilterAssignee');
+      const modalSelect = document.getElementById('jiraIssueAssignee');
+      const drawerSelect = document.getElementById('drawerAssigneeSelect');
+
+      const buildOpts = (includeAll) => {
+        let h = includeAll ? '<option value="all">All Assignees</option>' : '';
+        agents.forEach(a => {
+          h += `<option value="${escapeHTML(a.name)}">${escapeHTML(a.name)}</option>`;
+        });
+        return h;
+      };
+
+      if (filterSelect) filterSelect.innerHTML = buildOpts(true);
+      if (modalSelect) modalSelect.innerHTML = buildOpts(false);
+      if (drawerSelect) drawerSelect.innerHTML = buildOpts(false);
+    },
+
+    renderCurrentTab: function() {
+      const tabs = ['board', 'testcases', 'testruns', 'backlog', 'traceability'];
+      tabs.forEach(t => {
+        const btn = document.getElementById(`taskTab-${t}`);
+        const content = document.getElementById(`taskTabContent-${t}`);
+        if (btn) {
+          if (t === this.currentTab) btn.classList.add('active');
+          else btn.classList.remove('active');
+        }
+        if (content) {
+          content.style.display = (t === this.currentTab) ? 'block' : 'none';
+        }
+      });
+
+      if (this.currentTab === 'board') this.renderBoard();
+      else if (this.currentTab === 'testcases') this.renderTestCases();
+      else if (this.currentTab === 'testruns') this.renderTestRuns();
+      else if (this.currentTab === 'backlog') this.renderBacklog();
+      else if (this.currentTab === 'traceability') this.renderTraceability();
+    },
+
+    getFilteredIssues: function() {
+      const search = (document.getElementById('taskGlobalSearch')?.value || '').toLowerCase().trim();
+      const type = document.getElementById('taskFilterType')?.value || 'all';
+      const prio = document.getElementById('taskFilterPriority')?.value || 'all';
+      const assignee = document.getElementById('taskFilterAssignee')?.value || 'all';
+      const status = document.getElementById('taskFilterStatus')?.value || 'all';
+
+      return this.issues.filter(it => {
+        if (type !== 'all' && it.type !== type) return false;
+        if (prio !== 'all' && it.priority !== prio) return false;
+        if (assignee !== 'all' && it.assignee !== assignee) return false;
+        if (status !== 'all' && it.status !== status) return false;
+        if (search) {
+          const matchKey = it.key.toLowerCase().includes(search);
+          const matchSum = it.summary.toLowerCase().includes(search);
+          const matchDesc = (it.desc || '').toLowerCase().includes(search);
+          const matchAssignee = it.assignee.toLowerCase().includes(search);
+          const matchTC = (it.linkedTCs || []).some(tc => tc.toLowerCase().includes(search));
+          if (!matchKey && !matchSum && !matchDesc && !matchAssignee && !matchTC) return false;
+        }
+        return true;
+      });
+    },
+
+    renderBoard: function() {
+      const container = document.getElementById('jiraBoardContainer');
+      if (!container) return;
+
+      const columns = [
+        { id: 'To Do', label: 'To Do', color: '#64748B' },
+        { id: 'In Progress', label: 'In Progress', color: '#2563EB' },
+        { id: 'Code Review', label: 'Code Review', color: '#7C3AED' },
+        { id: 'QA / Testing', label: 'QA / In Testing', color: '#D97706' },
+        { id: 'Done', label: 'Resolved / Done', color: '#059669' }
+      ];
+
+      const issues = this.getFilteredIssues();
+
+      // Update Sprint Stats
+      const totalPoints = this.issues.reduce((s, i) => s + (Number(i.points) || 0), 0);
+      const donePoints = this.issues.filter(i => i.status === 'Done').reduce((s, i) => s + (Number(i.points) || 0), 0);
+      const doneIssues = this.issues.filter(i => i.status === 'Done').length;
+      const openBugs = this.issues.filter(i => i.type === 'Bug' && i.status !== 'Done').length;
+
+      const ptEl = document.getElementById('jiraStatCompletedPoints');
+      const isEl = document.getElementById('jiraStatDoneIssues');
+      const bgEl = document.getElementById('jiraStatOpenBugs');
+      if (ptEl) ptEl.textContent = `${donePoints} / ${totalPoints}`;
+      if (isEl) isEl.textContent = `${doneIssues} / ${this.issues.length}`;
+      if (bgEl) bgEl.textContent = `${openBugs}`;
+
+      let html = '';
+      columns.forEach(col => {
+        const colIssues = issues.filter(i => i.status === col.id);
+        const colPoints = colIssues.reduce((s, i) => s + (Number(i.points) || 0), 0);
+
+        html += `
+          <div class="jira-column">
+            <div class="jira-col-header">
+              <span style="display: flex; align-items: center; gap: 6px;">
+                <span style="display:inline-block; width:8px; height:8px; border-radius:50%; background:${col.color};"></span>
+                ${col.label}
+              </span>
+              <div style="display: flex; align-items: center; gap: 6px;">
+                <span class="jira-col-badge">${colIssues.length}</span>
+                <span style="font-size: 10px; color: #64748B; font-weight: 600;">${colPoints}p</span>
+              </div>
+            </div>
+            <div class="jira-card-list">
+        `;
+
+        if (colIssues.length === 0) {
+          html += `<div style="text-align: center; color: #94A3B8; font-size: 11.5px; padding: 24px 10px;">No issues in this column</div>`;
+        } else {
+          colIssues.forEach(item => {
+            const typeClass = `jira-type-${item.type.toLowerCase()}`;
+            const prioIcon = item.priority === 'Critical' ? '▲▲' : item.priority === 'High' ? '▲' : item.priority === 'Medium' ? '=' : '▼';
+            const prioColor = item.priority === 'Critical' ? '#DC2626' : item.priority === 'High' ? '#EA580C' : item.priority === 'Medium' ? '#D97706' : '#64748B';
+            const initials = item.assignee.split(' ').map(w => w[0]).join('').slice(0, 2);
+
+            let tcPills = '';
+            if (item.linkedTCs && item.linkedTCs.length > 0) {
+              tcPills = item.linkedTCs.map(tc => `<span style="background: #F1F5F9; color: #1E293B; border: 1px solid #CBD5E1; font-size: 10px; font-weight: 700; padding: 1px 5px; border-radius: 4px;">${tc}</span>`).join(' ');
+            }
+
+            html += `
+              <div class="jira-card" onclick="window.taskManagerApp.openDrawer('${item.key}')">
+                <div class="jira-card-top">
+                  <span class="jira-type-pill ${typeClass}">${item.type}</span>
+                  <a href="javascript:void(0)" class="jira-key-link" onclick="event.stopPropagation(); window.taskManagerApp.openDrawer('${item.key}')">${item.key}</a>
+                </div>
+                <h4 class="jira-card-title">${escapeHTML(item.summary)}</h4>
+                
+                ${tcPills ? `<div style="display:flex; flex-wrap:wrap; gap:4px; margin-bottom:10px;">${tcPills}</div>` : ''}
+
+                <div class="jira-card-bottom">
+                  <div style="display: flex; align-items: center; gap: 8px;">
+                    <span style="font-size: 13px; font-weight: 700; color: ${prioColor};" title="Priority: ${item.priority}">${prioIcon}</span>
+                    <span class="jira-points-badge" title="Story Points">${item.points || 0} pts</span>
+                  </div>
+                  <div style="display: flex; align-items: center; gap: 6px;">
+                    <select class="task-form-control" style="width: auto; padding: 2px 4px; font-size: 10px; height: 22px;" onclick="event.stopPropagation()" onchange="window.taskManagerApp.moveIssue('${item.key}', this.value)">
+                      <option value="To Do" ${item.status === 'To Do' ? 'selected' : ''}>To Do</option>
+                      <option value="In Progress" ${item.status === 'In Progress' ? 'selected' : ''}>In Progress</option>
+                      <option value="Code Review" ${item.status === 'Code Review' ? 'selected' : ''}>Code Review</option>
+                      <option value="QA / Testing" ${item.status === 'QA / Testing' ? 'selected' : ''}>QA / Testing</option>
+                      <option value="Done" ${item.status === 'Done' ? 'selected' : ''}>Done</option>
+                    </select>
+                    <div class="jira-avatar" title="${escapeHTML(item.assignee)}">${initials}</div>
+                  </div>
+                </div>
+              </div>
+            `;
+          });
+        }
+
+        html += `
+            </div>
+            <div style="padding: 8px 10px; border-top: 1px solid #E2E8F0;">
+              <button type="button" class="task-btn-secondary" style="width: 100%; justify-content: center; font-size: 11px; padding: 4px;" onclick="openCreateJiraModal('${col.id}')">+ Create</button>
+            </div>
+          </div>
+        `;
+      });
+
+      container.innerHTML = html;
+    },
+
+    updateTcMetrics: function() {
+      const total = this.testCases.length;
+      const passed = this.testCases.filter(t => t.result === 'Pass').length;
+      const failed = this.testCases.filter(t => t.result === 'Fail').length;
+      const blocked = this.testCases.filter(t => t.result === 'Blocked').length;
+      const untested = total - (passed + failed + blocked);
+
+      const passPct = total ? ((passed / total) * 100).toFixed(1) : 0;
+      const failPct = total ? ((failed / total) * 100).toFixed(1) : 0;
+      const blockPct = total ? ((blocked / total) * 100).toFixed(1) : 0;
+      const execPct = total ? (((passed + failed + blocked) / total) * 100).toFixed(1) : 0;
+
+      const totalEl = document.getElementById('tcMetricTotal');
+      const passEl = document.getElementById('tcMetricPassed');
+      const failEl = document.getElementById('tcMetricFailed');
+      const blockEl = document.getElementById('tcMetricBlocked');
+      const progLbl = document.getElementById('tcProgressPercent');
+      const pPass = document.getElementById('tcProgPass');
+      const pFail = document.getElementById('tcProgFail');
+      const pBlock = document.getElementById('tcProgBlock');
+      const tcBadge = document.getElementById('taskTcTotalBadge');
+
+      if (totalEl) totalEl.textContent = total;
+      if (passEl) passEl.textContent = `${passed} (${passPct}%)`;
+      if (failEl) failEl.textContent = `${failed} (${failPct}%)`;
+      if (blockEl) blockEl.textContent = `${blocked} (${blockPct}%)`;
+      if (progLbl) progLbl.textContent = `${execPct}% Executed`;
+      if (pPass) { pPass.style.width = `${passPct}%`; pPass.title = `Passed: ${passed}`; }
+      if (pFail) { pFail.style.width = `${failPct}%`; pFail.title = `Failed: ${failed}`; }
+      if (pBlock) { pBlock.style.width = `${blockPct}%`; pBlock.title = `Blocked: ${blocked}`; }
+      if (tcBadge) tcBadge.textContent = total;
+    },
+
+    getFilteredTestCases: function() {
+      const search = (document.getElementById('taskGlobalSearch')?.value || '').toLowerCase().trim();
+      const statusFilter = document.getElementById('taskFilterStatus')?.value || 'all';
+
+      return this.testCases.filter(tc => {
+        if (statusFilter === 'Pass' && tc.result !== 'Pass') return false;
+        if (statusFilter === 'Fail' && tc.result !== 'Fail') return false;
+        if (statusFilter === 'Blocked' && tc.result !== 'Blocked') return false;
+        if (search) {
+          const mId = tc.id.toLowerCase().includes(search);
+          const mSc = tc.scenario.toLowerCase().includes(search);
+          const mEx = tc.expected.toLowerCase().includes(search);
+          const mAc = (tc.actual || '').toLowerCase().includes(search);
+          const mJira = (tc.jiraKey || '').toLowerCase().includes(search);
+          if (!mId && !mSc && !mEx && !mAc && !mJira) return false;
+        }
+        return true;
+      });
+    },
+
+    renderTestCases: function() {
+      const container = document.getElementById('tcTableContainer');
+      if (!container) return;
+
+      this.updateTcMetrics();
+      const cases = this.getFilteredTestCases();
+
+      // Group by section
+      const sections = {};
+      cases.forEach(c => {
+        if (!sections[c.section]) sections[c.section] = [];
+        sections[c.section].push(c);
+      });
+
+      let html = `
+        <table class="tc-table">
+          <thead>
+            <tr>
+              <th style="width: 36px; text-align: center;">
+                <input type="checkbox" onchange="window.taskManagerApp.toggleSelectAllTC(this.checked)">
+              </th>
+              <th style="width: 85px;">TC ID</th>
+              <th style="min-width: 230px;">Test Scenario</th>
+              <th style="min-width: 210px;">Expected Result</th>
+              <th style="width: 110px; text-align: center;">Result</th>
+              <th style="width: 130px;">Environment</th>
+              <th style="width: 135px;">Next Regression</th>
+              <th style="width: 155px;">Proof of Testing</th>
+              <th style="min-width: 190px;">Actual Result / Defect Notes</th>
+              <th style="width: 120px;">Linked Task</th>
+              <th style="width: 75px; text-align: right;">Action</th>
+            </tr>
+          </thead>
+          <tbody>
+      `;
+
+      if (Object.keys(sections).length === 0) {
+        html += `<tr><td colspan="11" style="text-align:center; padding: 40px; color:#94A3B8;">No test cases match current filters</td></tr>`;
+      } else {
+        Object.keys(sections).forEach(secName => {
+          const list = sections[secName];
+          html += `
+            <tr class="tc-section-row">
+              <td colspan="11">
+                <div style="display: flex; align-items: center; justify-content: space-between;">
+                  <span>${escapeHTML(secName)} (${list.length})</span>
+                  <span style="font-size: 11px; font-weight: 500; color: #64748B;">Passed: ${list.filter(x=>x.result==='Pass').length} | Failed: ${list.filter(x=>x.result==='Fail').length} | Blocked: ${list.filter(x=>x.result==='Blocked').length}</span>
+                </div>
+              </td>
+            </tr>
+          `;
+
+          list.forEach(item => {
+            const resClass = item.result === 'Pass' ? 'tc-status-pass' : item.result === 'Fail' ? 'tc-status-fail' : item.result === 'Blocked' ? 'tc-status-blocked' : 'tc-status-untested';
+            const isChecked = this.selectedTcIds.has(item.id) ? 'checked' : '';
+
+            let bugCell = '';
+            if (item.jiraKey) {
+              bugCell = `<a href="javascript:void(0)" class="jira-key-link" onclick="window.taskManagerApp.openDrawer('${item.jiraKey}')" style="display:inline-flex; align-items:center; gap:4px;"><span class="jira-type-pill jira-type-bug" style="padding:1px 4px; font-size:9.5px;">Task</span> ${item.jiraKey}</a>`;
+            } else if (item.result === 'Fail') {
+              bugCell = `<button type="button" class="tc-btn-bug" onclick="window.taskManagerApp.createBugFromTC('${item.id}')">+ Log Bug</button>`;
+            } else {
+              bugCell = `<span style="color: #94A3B8; font-size: 11px;">-</span>`;
+            }
+
+            // Proofs preview HTML
+            let proofsHtml = '';
+            if (item.proofs && item.proofs.length > 0) {
+              proofsHtml = item.proofs.map(p => {
+                const isVid = p.type === 'video';
+                return `
+                  <div class="proof-item-card" onclick="openProofLightbox('${p.url}', '${p.type}', '${item.id}: ${escapeHTML(p.name)}', '${p.time} • ${escapeHTML(p.note || '')}')" title="${escapeHTML(p.name)} (${p.time}) - Click to preview">
+                    ${isVid ? `
+                      <div class="proof-video-card" style="width:36px; height:36px; background:#1E293B; border-radius:4px; display:flex; align-items:center; justify-content:center; color:#fff; font-size:9px; position:relative;">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="#FFFFFF"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                        <span style="position:absolute; bottom:1px; right:2px; font-size:7.5px; background:rgba(0,0,0,0.6); padding:0 2px; border-radius:2px;">MP4</span>
+                      </div>
+                    ` : `
+                      <img src="${p.url}" class="proof-thumbnail" style="width:36px; height:36px; border-radius:4px; object-fit:cover;" alt="Proof">
+                    `}
+                  </div>
+                `;
+              }).join('');
+            }
+
+            html += `
+              <tr>
+                <td style="text-align: center;">
+                  <input type="checkbox" value="${item.id}" ${isChecked} onchange="window.taskManagerApp.toggleTcSelection('${item.id}', this.checked)">
+                </td>
+                <td style="font-weight: 700; color: #0F172A;">${item.id}</td>
+                <td style="font-weight: 600; color: #1E293B;">${escapeHTML(item.scenario)}</td>
+                <td style="color: #475569; line-height: 1.4;">${escapeHTML(item.expected)}</td>
+                <td style="text-align: center;">
+                  <select class="tc-status-pill ${resClass}" onchange="window.taskManagerApp.changeTCStatus('${item.id}', this.value)">
+                    <option value="Pass" ${item.result === 'Pass' ? 'selected' : ''}>Pass</option>
+                    <option value="Fail" ${item.result === 'Fail' ? 'selected' : ''}>Fail</option>
+                    <option value="Blocked" ${item.result === 'Blocked' ? 'selected' : ''}>Blocked</option>
+                    <option value="Untested" ${item.result === 'Untested' ? 'selected' : ''}>Untested</option>
+                  </select>
+                </td>
+                <td>
+                  <span class="env-pill env-staging" title="Target Environment">${escapeHTML(item.env || 'Staging LMS v2.4.1')}</span>
+                </td>
+                <td>
+                  <span class="regression-pill ${item.inRegression ? 'in-plan' : 'not-in-plan'}" onclick="toggleRegressionPlan('${item.id}')" title="Click to toggle Regression Plan">
+                    📌 ${escapeHTML(item.regressionCycle || (item.inRegression ? 'Sprint 15 Regression' : 'None'))}
+                  </span>
+                </td>
+                <td>
+                  <div style="display: flex; align-items: center; gap: 4px; flex-wrap: wrap;">
+                    ${proofsHtml}
+                    <button type="button" class="task-btn-secondary" style="padding: 2px 6px; font-size: 10px; height: 24px;" onclick="triggerAddProofForTc('${item.id}')" title="Attach Screenshot or Video Proof">+</button>
+                  </div>
+                </td>
+                <td style="color: ${item.result === 'Fail' ? '#DC2626' : '#64748B'}; font-weight: ${item.result === 'Fail' ? '600' : '400'};">
+                  ${item.actual ? escapeHTML(item.actual) : '<span style="color:#CBD5E1;">None</span>'}
+                </td>
+                <td>${bugCell}</td>
+                <td style="text-align: right;">
+                  <button type="button" class="task-btn-secondary" style="padding: 2px 8px; font-size: 11px;" onclick="window.taskManagerApp.openStepRunner('${item.id}')">Run</button>
+                </td>
+              </tr>
+            `;
+          });
+        });
+      }
+
+      html += `</tbody></table>`;
+      container.innerHTML = html;
+    },
+
+    toggleTcSelection: function(tcId, isSelected) {
+      if (isSelected) this.selectedTcIds.add(tcId);
+      else this.selectedTcIds.delete(tcId);
+    },
+
+    toggleSelectAllTC: function(isChecked) {
+      const cases = this.getFilteredTestCases();
+      if (isChecked) {
+        cases.forEach(c => this.selectedTcIds.add(c.id));
+      } else {
+        this.selectedTcIds.clear();
+      }
+      this.renderTestCases();
+    },
+
+    batchMarkStatus: function(newStatus) {
+      if (this.selectedTcIds.size === 0) {
+        if (typeof showToast === 'function') showToast('Please select test cases first using the checkboxes.');
+        else alert('Please select test cases first.');
+        return;
+      }
+      this.testCases.forEach(tc => {
+        if (this.selectedTcIds.has(tc.id)) {
+          tc.result = newStatus;
+        }
+      });
+      this.renderTestCases();
+      if (typeof showToast === 'function') showToast(`Marked ${this.selectedTcIds.size} test cases as ${newStatus}`);
+    },
+
+    changeTCStatus: function(tcId, newStatus) {
+      const tc = this.testCases.find(t => t.id === tcId);
+      if (tc) {
+        tc.result = newStatus;
+        if (newStatus === 'Pass') {
+          tc.actual = 'Verified and working according to specification.';
+        } else if (newStatus === 'Fail' && !tc.actual) {
+          tc.actual = 'Defect encountered during execution.';
+        }
+        this.renderTestCases();
+        if (this.activeDrawerKey) this.openDrawer(this.activeDrawerKey);
+        if (typeof showToast === 'function') showToast(`${tcId} marked as ${newStatus}`);
+      }
+    },
+
+    createBugFromTC: function(tcId) {
+      const tc = this.testCases.find(t => t.id === tcId);
+      if (!tc) return;
+
+      openCreateJiraModal();
+      const typeEl = document.getElementById('jiraIssueType');
+      const sumEl = document.getElementById('jiraIssueSummary');
+      const descEl = document.getElementById('jiraIssueDesc');
+      const linkedEl = document.getElementById('jiraIssueLinkedTC');
+      const prioEl = document.getElementById('jiraIssuePriority');
+
+      if (typeEl) typeEl.value = 'Bug';
+      if (sumEl) sumEl.value = `[Defect from ${tc.id}] ${tc.scenario}`;
+      if (descEl) {
+        descEl.value = `Test Case ID: ${tc.id}\nSection: ${tc.section}\n\nTest Scenario: ${tc.scenario}\nExpected Result: ${tc.expected}\nActual Result: ${tc.actual || 'Not matching expected criteria'}\n\nEnvironment: ${tc.env || 'Staging LMS v2.4.1'}\nNext Regression: ${tc.regressionCycle || 'Sprint 15 Regression'}`;
+      }
+      if (linkedEl) linkedEl.value = tc.id;
+      if (prioEl) prioEl.value = 'High';
+    },
+
+    openStepRunner: function(targetTcId, customList) {
+      if (customList && Array.isArray(customList) && customList.length > 0) {
+        this.runnerCases = customList;
+      } else {
+        this.runnerCases = [...this.testCases];
+      }
+      const idx = this.runnerCases.findIndex(c => c.id === targetTcId);
+      this.runnerIndex = (idx >= 0) ? idx : 0;
+      this.renderStepRunnerModal();
+      const modal = document.getElementById('testRunnerModal');
+      if (modal) modal.style.display = 'flex';
+    },
+
+    renderStepRunnerModal: function() {
+      if (!this.runnerCases || this.runnerCases.length === 0) return;
+      const c = this.runnerCases[this.runnerIndex];
+
+      const idxEl = document.getElementById('runnerCurrentIndex');
+      const totEl = document.getElementById('runnerTotalCount');
+      const badgeEl = document.getElementById('runnerTcIdBadge');
+      const secEl = document.getElementById('runnerSectionName');
+      const scenEl = document.getElementById('runnerScenario');
+      const expEl = document.getElementById('runnerExpected');
+      const actEl = document.getElementById('runnerActualInput');
+      const envSelect = document.getElementById('runnerEnvSelect');
+      const regSelect = document.getElementById('runnerRegressionSelect');
+
+      if (idxEl) idxEl.textContent = this.runnerIndex + 1;
+      if (totEl) totEl.textContent = this.runnerCases.length;
+      if (badgeEl) badgeEl.textContent = c.id;
+      if (secEl) secEl.textContent = c.section;
+      if (scenEl) scenEl.textContent = c.scenario;
+      if (expEl) expEl.textContent = c.expected;
+      if (actEl) actEl.value = c.actual || '';
+      if (envSelect) envSelect.value = c.env || 'Staging LMS v2.4.1';
+      if (regSelect) regSelect.value = c.regressionCycle || 'Sprint 15 Regression';
+
+      this.renderRunnerProofGallery();
+    },
+
+    renderRunnerProofGallery: function() {
+      const container = document.getElementById('runnerProofGallery');
+      if (!container || !this.runnerCases || this.runnerCases.length === 0) return;
+      const c = this.runnerCases[this.runnerIndex];
+
+      if (!c.proofs || c.proofs.length === 0) {
+        container.innerHTML = `<span style="font-size:12px; color:#94A3B8;">No proof files attached yet. Click "+ Upload Screenshot / Video" or paste screenshot with Ctrl+V.</span>`;
+        return;
+      }
+
+      container.innerHTML = c.proofs.map(p => {
+        const isVid = p.type === 'video';
+        return `
+          <div class="proof-item-card" style="position:relative; display:inline-block;">
+            ${isVid ? `
+              <div class="proof-video-card" style="width:52px; height:52px; background:#0F172A; border-radius:6px; display:flex; flex-direction:column; align-items:center; justify-content:center; color:#fff; cursor:pointer;" onclick="openProofLightbox('${p.url}', '${p.type}', '${c.id}: ${escapeHTML(p.name)}', '${p.time}')">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#FFFFFF"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                <span style="font-size:8px; margin-top:2px; font-weight:700; color:#93C5FD;">VIDEO</span>
+              </div>
+            ` : `
+              <img src="${p.url}" class="proof-thumbnail" style="width:52px; height:52px; border-radius:6px; object-fit:cover; cursor:pointer;" onclick="openProofLightbox('${p.url}', '${p.type}', '${c.id}: ${escapeHTML(p.name)}', '${p.time}')" alt="Proof">
+            `}
+            <button type="button" class="proof-delete-btn" style="position:absolute; top:-4px; right:-4px; background:#EF4444; color:#fff; border:none; border-radius:50%; width:16px; height:16px; font-size:10px; cursor:pointer; display:flex; align-items:center; justify-content:center;" onclick="event.stopPropagation(); deleteProofFromRunner('${p.id}')" title="Remove proof">&times;</button>
+          </div>
+        `;
+      }).join('');
+    },
+
+    submitRunnerStatus: function(status) {
+      if (!this.runnerCases || this.runnerCases.length === 0) return;
+      const c = this.runnerCases[this.runnerIndex];
+      const actualNote = document.getElementById('runnerActualInput')?.value.trim();
+      const autoJira = document.getElementById('runnerAutoJiraBug')?.checked;
+      const envVal = document.getElementById('runnerEnvSelect')?.value || 'Staging LMS v2.4.1';
+      const regVal = document.getElementById('runnerRegressionSelect')?.value || 'Sprint 15 Regression';
+
+      c.result = status;
+      c.env = envVal;
+      c.regressionCycle = regVal;
+      c.inRegression = (regVal !== 'None');
+      if (actualNote) c.actual = actualNote;
+
+      const mainTC = this.testCases.find(t => t.id === c.id);
+      if (mainTC) {
+        mainTC.result = status;
+        mainTC.env = envVal;
+        mainTC.regressionCycle = regVal;
+        mainTC.inRegression = (regVal !== 'None');
+        mainTC.proofs = c.proofs || [];
+        if (actualNote) mainTC.actual = actualNote;
+      }
+
+      this.updateTcMetrics();
+      if (this.currentTab === 'testcases') this.renderTestCases();
+      if (this.activeDrawerKey) this.openDrawer(this.activeDrawerKey);
+
+      if (status === 'Fail' && autoJira && !c.jiraKey) {
+        const createNow = confirm(`${c.id} marked as FAIL. Would you like to log a Jira Bug now?`);
+        if (createNow) {
+          closeTestRunnerModal();
+          this.createBugFromTC(c.id);
+          return;
+        }
+      }
+
+      // Advance
+      if (this.runnerIndex < this.runnerCases.length - 1) {
+        this.runnerIndex++;
+        this.renderStepRunnerModal();
+      } else {
+        alert('Test Execution Run Completed! All steps evaluated and recorded.');
+        closeTestRunnerModal();
+      }
+    },
+
+    navRunner: function(delta) {
+      const next = this.runnerIndex + delta;
+      if (next >= 0 && next < this.runnerCases.length) {
+        this.runnerIndex = next;
+        this.renderStepRunnerModal();
+      }
+    },
+
+    runTaskVerificationSuite: function(taskKey) {
+      const issue = this.issues.find(i => i.key === taskKey);
+      if (!issue) return;
+      const linkedList = (issue.linkedTCs || []).map(tcId => this.testCases.find(t => t.id === tcId)).filter(Boolean);
+      if (linkedList.length === 0) {
+        alert(`No test cases linked to ${taskKey}. Please create or link test cases first.`);
+        return;
+      }
+      this.openStepRunner(linkedList[0].id, linkedList);
+    },
+
+    openDrawer: function(issueKey) {
+      const issue = this.issues.find(i => i.key === issueKey);
+      if (!issue) return;
+
+      this.activeDrawerKey = issueKey;
+      const drawer = document.getElementById('jiraIssueDrawer');
+      const backdrop = document.getElementById('jiraIssueDrawerBackdrop');
+
+      const keyEl = document.getElementById('drawerIssueKey');
+      const typeBadge = document.getElementById('drawerIssueTypeBadge');
+      const sumEl = document.getElementById('drawerSummary');
+      const descEl = document.getElementById('drawerDescription');
+      const statSelect = document.getElementById('drawerStatusSelect');
+      const assignSelect = document.getElementById('drawerAssigneeSelect');
+      const prioSelect = document.getElementById('drawerPrioritySelect');
+      const ptsInput = document.getElementById('drawerPointsInput');
+      const sprintSelect = document.getElementById('drawerSprintSelect');
+      const qaBanner = document.getElementById('drawerQaBanner');
+      const linkedBox = document.getElementById('drawerLinkedTCContainer');
+      const subtasksBox = document.getElementById('drawerSubtasksList');
+      const commentsBox = document.getElementById('drawerCommentsList');
+
+      if (keyEl) keyEl.textContent = issue.key;
+      if (typeBadge) {
+        typeBadge.className = `jira-type-pill jira-type-${issue.type.toLowerCase()}`;
+        typeBadge.textContent = issue.type;
+      }
+      if (sumEl) sumEl.textContent = issue.summary;
+      if (descEl) descEl.textContent = issue.desc || 'No detailed description provided.';
+      if (statSelect) statSelect.value = issue.status;
+      if (assignSelect) assignSelect.value = issue.assignee;
+      if (prioSelect) prioSelect.value = issue.priority;
+      if (ptsInput) ptsInput.value = issue.points || 0;
+      if (sprintSelect) sprintSelect.value = issue.sprint || 'Sprint 14';
+
+      // QA Status Banner Check
+      const isQaStatus = issue.status === 'QA / Testing' || (issue.assignee && issue.assignee.toLowerCase().includes('qa'));
+      const linkedCases = (issue.linkedTCs || []).map(id => this.testCases.find(t => t.id === id)).filter(Boolean);
+      const passedCount = linkedCases.filter(t => t.result === 'Pass').length;
+      const failedCount = linkedCases.filter(t => t.result === 'Fail').length;
+
+      if (qaBanner) {
+        if (isQaStatus) {
+          qaBanner.style.display = 'flex';
+          qaBanner.className = 'qa-alert-banner';
+          qaBanner.style.background = '#FFFBEB';
+          qaBanner.style.border = '1.5px solid #FCD34D';
+          qaBanner.innerHTML = `
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <div style="width: 32px; height: 32px; border-radius: 6px; background: #F59E0B; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 13px;">QA</div>
+              <div>
+                <div style="font-weight: 700; font-size: 13px; color: #92400E;">Task Assigned for QA Verification</div>
+                <div style="font-size: 11.5px; color: #B45309;">
+                  ${passedCount} of ${linkedCases.length} Test Cases Passed ${failedCount > 0 ? `• <span style="color:#DC2626; font-weight:700;">${failedCount} Failing</span>` : ''} • Lead: <strong>${escapeHTML(issue.assignee)}</strong>
+                </div>
+              </div>
+            </div>
+            <button type="button" class="task-btn-success" style="font-size: 11.5px; padding: 4px 12px;" onclick="window.taskManagerApp.runTaskVerificationSuite('${issue.key}')">⚡ Execute QA Tests</button>
+          `;
+        } else {
+          qaBanner.style.display = 'flex';
+          qaBanner.className = '';
+          qaBanner.style.background = '#F1F5F9';
+          qaBanner.style.border = '1px solid #CBD5E1';
+          qaBanner.innerHTML = `
+            <span style="font-size: 12px; color: #475569;">Workflow Status: <strong>${issue.status}</strong>. When dev work is completed, transition to <strong>QA / Testing</strong>.</span>
+            <button type="button" class="task-btn-secondary" style="font-size: 11px; padding: 2px 8px;" onclick="updateDrawerIssueStatus('QA / Testing')">Send to QA &rarr;</button>
+          `;
+        }
+      }
+
+      // Linked TCs & QA Test Verification Cards
+      if (linkedBox) {
+        if (linkedCases.length > 0) {
+          linkedBox.innerHTML = linkedCases.map(tc => {
+            const resClass = tc.result === 'Pass' ? 'tc-status-pass' : tc.result === 'Fail' ? 'tc-status-fail' : tc.result === 'Blocked' ? 'tc-status-blocked' : 'tc-status-untested';
+            
+            // Proofs HTML inside drawer card
+            let proofsHtml = '';
+            if (tc.proofs && tc.proofs.length > 0) {
+              proofsHtml = tc.proofs.map(p => {
+                const isVid = p.type === 'video';
+                return `
+                  <div class="proof-item-card" style="position:relative; display:inline-block;" title="${escapeHTML(p.name)} (${p.time}) - Click to preview">
+                    ${isVid ? `
+                      <div class="proof-video-card" style="width:48px; height:48px; background:#0F172A; border-radius:6px; display:flex; flex-direction:column; align-items:center; justify-content:center; color:#fff; cursor:pointer;" onclick="openProofLightbox('${p.url}', '${p.type}', '${tc.id}: ${escapeHTML(p.name)}', '${p.time} • ${escapeHTML(p.note || '')}')">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFFFFF"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                        <span style="font-size:7.5px; margin-top:2px; font-weight:700; color:#93C5FD;">VIDEO</span>
+                      </div>
+                    ` : `
+                      <img src="${p.url}" class="proof-thumbnail" style="width:48px; height:48px; border-radius:6px; object-fit:cover; cursor:pointer;" onclick="openProofLightbox('${p.url}', '${p.type}', '${tc.id}: ${escapeHTML(p.name)}', '${p.time} • ${escapeHTML(p.note || '')}')" alt="Proof">
+                    `}
+                    <button type="button" style="position:absolute; top:-3px; right:-3px; background:#EF4444; color:#fff; border:none; border-radius:50%; width:15px; height:15px; font-size:10px; cursor:pointer; display:flex; align-items:center; justify-content:center;" onclick="event.stopPropagation(); deleteProofFromTc('${tc.id}', '${p.id}')" title="Delete proof">&times;</button>
+                  </div>
+                `;
+              }).join('');
+            } else {
+              proofsHtml = `<span style="font-size:11.5px; color:#94A3B8;">No screenshot or video proofs attached yet.</span>`;
+            }
+
+            return `
+              <div class="drawer-tc-card" style="background:#FFFFFF; border:1px solid #CBD5E1; border-radius:8px; padding:12px 14px; box-shadow:0 1px 3px rgba(0,0,0,0.03);">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; flex-wrap:wrap; gap:6px;">
+                  <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                    <span style="font-weight:700; font-size:12.5px; color:#0F172A; background:#F1F5F9; border:1px solid #CBD5E1; padding:2px 7px; border-radius:4px;">${tc.id}</span>
+                    <select class="tc-status-pill ${resClass}" style="font-size:11px; padding:2px 8px; cursor:pointer;" onchange="window.taskManagerApp.changeTCStatus('${tc.id}', this.value); window.taskManagerApp.openDrawer('${issue.key}');">
+                      <option value="Pass" ${tc.result === 'Pass' ? 'selected' : ''}>Pass</option>
+                      <option value="Fail" ${tc.result === 'Fail' ? 'selected' : ''}>Fail</option>
+                      <option value="Blocked" ${tc.result === 'Blocked' ? 'selected' : ''}>Blocked</option>
+                      <option value="Untested" ${tc.result === 'Untested' ? 'selected' : ''}>Untested</option>
+                    </select>
+                    <span class="env-pill env-staging" title="Testing Environment">${escapeHTML(tc.env || 'Staging LMS v2.4.1')}</span>
+                    <span class="regression-pill ${tc.inRegression ? 'in-plan' : 'not-in-plan'}" onclick="toggleRegressionPlan('${tc.id}'); window.taskManagerApp.openDrawer('${issue.key}');" title="Click to toggle Regression Plan">
+                      📌 ${escapeHTML(tc.regressionCycle || (tc.inRegression ? 'Sprint 15 Regression' : 'None'))}
+                    </span>
+                  </div>
+                  <div style="display:flex; align-items:center; gap:6px;">
+                    <button type="button" class="task-btn-secondary" style="font-size:11px; padding:3px 8px;" onclick="window.taskManagerApp.openStepRunner('${tc.id}')">▶ Run</button>
+                    <button type="button" class="task-btn-secondary" style="font-size:11px; padding:3px 8px; color:#EF4444;" onclick="unlinkTcFromTask('${tc.id}')" title="Unlink this test case from task">&times; Unlink</button>
+                  </div>
+                </div>
+
+                <div style="font-size:13px; font-weight:600; color:#1E293B; margin-bottom:4px;">${escapeHTML(tc.scenario)}</div>
+                <div style="font-size:12px; color:#64748B; margin-bottom:6px;"><strong>Expected:</strong> ${escapeHTML(tc.expected)}</div>
+                ${tc.actual ? `<div style="font-size:11.5px; color:${tc.result==='Fail'?'#DC2626':'#475569'}; background:${tc.result==='Fail'?'#FEF2F2':'#F8FAFC'}; border:1px solid ${tc.result==='Fail'?'#FECACA':'#E2E8F0'}; border-radius:4px; padding:6px 10px; margin-bottom:8px;"><strong>Actual:</strong> ${escapeHTML(tc.actual)}</div>` : ''}
+
+                <!-- Proof of Testing Section -->
+                <div style="border-top:1px dashed #E2E8F0; padding-top:8px; margin-top:6px;">
+                  <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+                    <span style="font-size:11px; font-weight:700; color:#475569; text-transform:uppercase; display:flex; align-items:center; gap:4px;">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+                      QA Proof of Testing (${tc.proofs ? tc.proofs.length : 0})
+                    </span>
+                    <button type="button" class="task-btn-outline" style="font-size:10.5px; padding:2px 8px;" onclick="triggerAddProofForTc('${tc.id}')">+ Add Proof (Screen / Video)</button>
+                  </div>
+                  <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center; min-height:36px;">
+                    ${proofsHtml}
+                  </div>
+                </div>
+              </div>
+            `;
+          }).join('');
+        } else {
+          linkedBox.innerHTML = `
+            <div style="text-align:center; padding:24px 16px; background:#FFFFFF; border:1px dashed #CBD5E1; border-radius:8px;">
+              <p style="margin:0 0 10px 0; font-size:12.5px; color:#64748B;">No test cases currently linked to <strong>${issue.key}</strong>.</p>
+              <div style="display:flex; justify-content:center; gap:8px;">
+                <button type="button" class="task-btn-primary" style="font-size:11.5px; padding:4px 10px;" onclick="createTestCaseForCurrentTask()">+ Create New Test Case</button>
+                <button type="button" class="task-btn-secondary" style="font-size:11.5px; padding:4px 10px;" onclick="toggleDrawerLinkTcMenu()">+ Link Existing TC</button>
+              </div>
+            </div>
+          `;
+        }
+      }
+
+      // Subtasks
+      if (subtasksBox) {
+        if (issue.subtasks && issue.subtasks.length > 0) {
+          subtasksBox.innerHTML = issue.subtasks.map((st, i) => `
+            <div class="jira-subtask-item">
+              <input type="checkbox" ${st.done ? 'checked' : ''} onchange="window.taskManagerApp.toggleSubtask(${i}, this.checked)">
+              <span style="text-decoration: ${st.done ? 'line-through' : 'none'}; color: ${st.done ? '#94A3B8' : '#1E293B'};">${escapeHTML(st.text)}</span>
+            </div>
+          `).join('');
+        } else {
+          subtasksBox.innerHTML = `<span style="font-size:12px; color:#94A3B8;">No checklist subtasks</span>`;
+        }
+      }
+
+      // Comments
+      if (commentsBox) {
+        if (issue.comments && issue.comments.length > 0) {
+          commentsBox.innerHTML = issue.comments.map(c => `
+            <div style="background:#F8FAFC; border:1px solid #E2E8F0; border-radius:6px; padding:10px; margin-bottom:8px;">
+              <div style="display:flex; justify-content:space-between; font-size:11px; color:#64748B; margin-bottom:4px;">
+                <strong style="color:#0F172A;">${escapeHTML(c.author)}</strong>
+                <span>${c.time}</span>
+              </div>
+              <div style="font-size:12.5px; color:#334155;">${escapeHTML(c.text)}</div>
+            </div>
+          `).join('');
+        } else {
+          commentsBox.innerHTML = `<span style="font-size:12px; color:#94A3B8;">No comments yet</span>`;
+        }
+      }
+
+      if (drawer) drawer.style.display = 'flex';
+      if (backdrop) backdrop.style.display = 'block';
+    },
+
+    toggleSubtask: function(idx, isDone) {
+      const issue = this.issues.find(i => i.key === this.activeDrawerKey);
+      if (issue && issue.subtasks && issue.subtasks[idx]) {
+        issue.subtasks[idx].done = isDone;
+      }
+    },
+
+    addComment: function(text) {
+      const issue = this.issues.find(i => i.key === this.activeDrawerKey);
+      if (issue && text) {
+        if (!issue.comments) issue.comments = [];
+        issue.comments.push({
+          author: 'Chris Hemsworth',
+          time: 'Just now',
+          text: text
+        });
+        this.openDrawer(this.activeDrawerKey);
+      }
+    },
+
+    moveIssue: function(key, newStatus) {
+      const issue = this.issues.find(i => i.key === key);
+      if (issue) {
+        issue.status = newStatus;
+        this.renderBoard();
+        if (typeof showToast === 'function') showToast(`Moved ${key} to ${newStatus}`);
+      }
+    },
+
+    renderTestRuns: function() {
+      const container = document.getElementById('testRunsListContainer');
+      if (!container) return;
+
+      let html = `
+        <div style="padding: 24px;">
+          <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px;">
+            <div>
+              <h3 style="font-size: 18px; font-weight: 700; color: #0F172A; margin: 0 0 4px 0;">Test Execution Cycles</h3>
+              <p style="margin: 0; font-size: 13px; color: #64748B;">Plan, assign, and track regression runs across environments.</p>
+            </div>
+            <button type="button" class="task-btn-primary" onclick="openStartTestRunModal()">+ Start Test Run</button>
+          </div>
+
+          <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 16px;">
+      `;
+
+      this.testRuns.forEach(run => {
+        const passPct = run.total ? Math.round((run.passed / run.total) * 100) : 0;
+        const statusBadge = run.status === 'Passed' ? 'background:#ECFDF5; color:#059669;' : run.status === 'In Progress' ? 'background:#EFF6FF; color:#2563EB;' : 'background:#F1F5F9; color:#64748B;';
+
+        html += `
+          <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 10px; padding: 20px; box-shadow: 0 1px 3px rgba(0,0,0,0.04); display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+              <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
+                <span style="font-size: 11px; font-weight: 700; background: #F8FAFC; border: 1px solid #E2E8F0; padding: 2px 6px; border-radius: 4px; color: #64748B;">${run.id}</span>
+                <span style="font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 12px; ${statusBadge}">${run.status}</span>
+              </div>
+              <h4 style="font-size: 16px; font-weight: 700; color: #0F172A; margin: 0 0 6px 0;">${escapeHTML(run.title)}</h4>
+              <div style="font-size: 12px; color: #64748B; margin-bottom: 14px;">Environment: <strong>${escapeHTML(run.env)}</strong> | Lead: <strong>${escapeHTML(run.tester)}</strong></div>
+
+              <div style="margin-bottom: 14px;">
+                <div style="display: flex; justify-content: space-between; font-size: 12px; font-weight: 600; color: #475569; margin-bottom: 4px;">
+                  <span>Execution Progress</span>
+                  <span>${run.passed + run.failed} / ${run.total} Tests (${passPct}%)</span>
+                </div>
+                <div style="height: 8px; width: 100%; background: #E2E8F0; border-radius: 4px; overflow: hidden; display: flex;">
+                  <div style="background: #10B981; width: ${passPct}%;"></div>
+                  <div style="background: #EF4444; width: ${run.total ? (run.failed/run.total)*100 : 0}%;"></div>
+                </div>
+              </div>
+            </div>
+
+            <div style="display: flex; align-items: center; justify-content: space-between; border-top: 1px solid #F1F5F9; padding-top: 12px; margin-top: 6px;">
+              <span style="font-size: 11.5px; color: #94A3B8;">Last run: ${run.lastRun}</span>
+              <button type="button" class="task-btn-success" style="padding: 5px 12px; font-size: 12px;" onclick="window.taskManagerApp.openStepRunner()">Execute Run</button>
+            </div>
+          </div>
+        `;
+      });
+
+      html += `</div></div>`;
+      container.innerHTML = html;
+    },
+
+    renderBacklog: function() {
+      const container = document.getElementById('backlogSprintContainer');
+      if (!container) return;
+
+      const sprintIssues = this.issues.filter(i => i.sprint === 'Sprint 14');
+      const backlogIssues = this.issues.filter(i => i.sprint !== 'Sprint 14');
+
+      let html = `
+        <div style="padding: 24px;">
+          <!-- Active Sprint Block -->
+          <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 10px; padding: 20px; margin-bottom: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.04);">
+            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px;">
+              <div>
+                <span class="jira-sprint-badge">ACTIVE SPRINT</span>
+                <h3 style="font-size: 16px; font-weight: 700; color: #0F172A; margin: 4px 0 0 0;">Sprint 14: LMS Grievance & Insurance Refund Core</h3>
+              </div>
+              <div style="display: flex; align-items: center; gap: 10px;">
+                <span style="font-size: 12px; color: #64748B;">${sprintIssues.length} issues | ${sprintIssues.reduce((s,i)=>s+(Number(i.points)||0),0)} pts</span>
+                <button type="button" class="task-btn-secondary" onclick="completeSprintPrompt()">Complete Sprint</button>
+              </div>
+            </div>
+
+            <div style="display: flex; flex-direction: column; gap: 8px;">
+      `;
+
+      sprintIssues.forEach(it => {
+        const typeClass = `jira-type-${it.type.toLowerCase()}`;
+        html += `
+          <div style="display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 6px; cursor: pointer;" onclick="window.taskManagerApp.openDrawer('${it.key}')">
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <span class="jira-type-pill ${typeClass}">${it.type}</span>
+              <a href="javascript:void(0)" class="jira-key-link">${it.key}</a>
+              <span style="font-weight: 600; color: #1E293B; font-size: 13px;">${escapeHTML(it.summary)}</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 12px;">
+              <span class="jira-points-badge">${it.points || 0} pts</span>
+              <span style="font-size: 11.5px; font-weight: 600; padding: 2px 8px; border-radius: 12px; background: #E2E8F0; color: #334155;">${it.status}</span>
+              <span style="font-size: 12px; color: #64748B;">${it.assignee}</span>
+              <button type="button" class="task-btn-secondary" style="padding: 2px 6px; font-size: 10px;" onclick="event.stopPropagation(); window.taskManagerApp.moveSprint('${it.key}', 'Backlog')">Move to Backlog</button>
+            </div>
+          </div>
+        `;
+      });
+
+      html += `
+            </div>
+          </div>
+
+          <!-- Backlog Queue Block -->
+          <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 10px; padding: 20px; box-shadow: 0 1px 3px rgba(0,0,0,0.04);">
+            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px;">
+              <div>
+                <h3 style="font-size: 16px; font-weight: 700; color: #0F172A; margin: 0;">Backlog (${backlogIssues.length} issues)</h3>
+                <p style="margin: 2px 0 0 0; font-size: 12px; color: #64748B;">Prioritized product backlog items ready for future sprint allocation.</p>
+              </div>
+              <button type="button" class="task-btn-primary" onclick="openCreateJiraModal('To Do', 'Backlog')">+ Add to Backlog</button>
+            </div>
+
+            <div style="display: flex; flex-direction: column; gap: 8px;">
+      `;
+
+      if (backlogIssues.length === 0) {
+        html += `<div style="text-align: center; color: #94A3B8; font-size: 13px; padding: 30px;">All issues currently allocated to active sprint.</div>`;
+      } else {
+        backlogIssues.forEach(it => {
+          const typeClass = `jira-type-${it.type.toLowerCase()}`;
+          html += `
+            <div style="display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 6px; cursor: pointer;" onclick="window.taskManagerApp.openDrawer('${it.key}')">
+              <div style="display: flex; align-items: center; gap: 10px;">
+                <span class="jira-type-pill ${typeClass}">${it.type}</span>
+                <a href="javascript:void(0)" class="jira-key-link">${it.key}</a>
+                <span style="font-weight: 600; color: #1E293B; font-size: 13px;">${escapeHTML(it.summary)}</span>
+              </div>
+              <div style="display: flex; align-items: center; gap: 12px;">
+                <span class="jira-points-badge">${it.points || 0} pts</span>
+                <span style="font-size: 12px; color: #64748B;">${it.assignee}</span>
+                <button type="button" class="task-btn-secondary" style="padding: 2px 6px; font-size: 10px;" onclick="event.stopPropagation(); window.taskManagerApp.moveSprint('${it.key}', 'Sprint 14')">Add to Sprint 14</button>
+              </div>
+            </div>
+          `;
+        });
+      }
+
+      html += `</div></div></div>`;
+      container.innerHTML = html;
+    },
+
+    moveSprint: function(key, targetSprint) {
+      const issue = this.issues.find(i => i.key === key);
+      if (issue) {
+        issue.sprint = targetSprint;
+        this.renderBacklog();
+        if (typeof showToast === 'function') showToast(`Moved ${key} to ${targetSprint}`);
+      }
+    },
+
+    renderTraceability: function() {
+      const container = document.getElementById('traceabilityContainer');
+      if (!container) return;
+
+      let html = `
+        <div style="padding: 24px;">
+          <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px;">
+            <div>
+              <h3 style="font-size: 18px; font-weight: 700; color: #0F172A; margin: 0 0 4px 0;">Requirements & Test Traceability Matrix</h3>
+              <p style="margin: 0; font-size: 13px; color: #64748B;">End-to-end traceability linking User Stories, Test Cases, and Jira Defect Tickets.</p>
+            </div>
+            <button type="button" class="task-btn-secondary" onclick="exportTestCasesCSV()">Export Matrix CSV</button>
+          </div>
+
+          <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 8px; overflow-x: auto; box-shadow: 0 1px 3px rgba(0,0,0,0.04);">
+            <table class="trace-table">
+              <thead>
+                <tr>
+                  <th style="width: 140px;">Story / Requirement</th>
+                  <th style="width: 110px;">Story Status</th>
+                  <th style="width: 160px;">Linked Test Cases</th>
+                  <th style="width: 120px;">Test Result</th>
+                  <th style="width: 150px;">Associated Defect</th>
+                  <th>Defect Summary & Fix Status</th>
+                </tr>
+              </thead>
+              <tbody>
+      `;
+
+      this.issues.forEach(issue => {
+        const tcs = (issue.linkedTCs || []).map(tcId => this.testCases.find(t => t.id === tcId)).filter(Boolean);
+        const passCount = tcs.filter(t => t.result === 'Pass').length;
+        const failCount = tcs.filter(t => t.result === 'Fail').length;
+        const blockCount = tcs.filter(t => t.result === 'Blocked').length;
+
+        let resultBadge = '';
+        if (tcs.length === 0) {
+          resultBadge = `<span style="color:#94A3B8; font-size:11px;">No TCs</span>`;
+        } else if (failCount > 0) {
+          resultBadge = `<span style="background:#FEF2F2; color:#DC2626; padding:2px 6px; border-radius:4px; font-weight:700; font-size:11px;">${failCount} FAILED</span>`;
+        } else if (blockCount > 0) {
+          resultBadge = `<span style="background:#FFFBEB; color:#D97706; padding:2px 6px; border-radius:4px; font-weight:700; font-size:11px;">${blockCount} BLOCKED</span>`;
+        } else {
+          resultBadge = `<span style="background:#ECFDF5; color:#059669; padding:2px 6px; border-radius:4px; font-weight:700; font-size:11px;">ALL PASSED (${passCount})</span>`;
+        }
+
+        const tcListStr = tcs.map(t => `<span style="display:inline-block; font-size:10.5px; font-weight:600; background:#F1F5F9; border:1px solid #CBD5E1; padding:1px 5px; border-radius:3px; margin:1px;">${t.id}</span>`).join(' ') || '-';
+
+        html += `
+          <tr>
+            <td>
+              <a href="javascript:void(0)" class="jira-key-link" onclick="window.taskManagerApp.openDrawer('${issue.key}')">${issue.key}</a>
+              <div style="font-size: 11px; color: #64748B; margin-top: 2px;">${escapeHTML(issue.summary.slice(0, 32))}...</div>
+            </td>
+            <td><span style="font-size: 11px; font-weight: 600; padding: 2px 7px; border-radius: 10px; background: #E2E8F0; color: #334155;">${issue.status}</span></td>
+            <td>${tcListStr}</td>
+            <td>${resultBadge}</td>
+            <td>
+              ${issue.type === 'Bug' ? `<span class="jira-type-pill jira-type-bug" style="padding:1px 4px; font-size:9.5px;">Bug ${issue.key}</span>` : '<span style="color:#94A3B8; font-size:11px;">None</span>'}
+            </td>
+            <td style="color: #475569; font-size: 12px;">
+              ${issue.type === 'Bug' ? `<strong>[${issue.status}]</strong> ${escapeHTML(issue.summary)}` : `<span>Requirement covered by test cases.</span>`}
+            </td>
+          </tr>
+        `;
+      });
+
+      html += `</tbody></table></div></div>`;
+      container.innerHTML = html;
+    },
+
+    exportCSV: function() {
+      let csv = "TC ID,Section,Test Scenario,Expected Result,Result,Actual result,Linked Jira Bug\n";
+      this.testCases.forEach(tc => {
+        const clean = (str) => `"${(str || '').replace(/"/g, '""')}"`;
+        csv += `${clean(tc.id)},${clean(tc.section)},${clean(tc.scenario)},${clean(tc.expected)},${clean(tc.result)},${clean(tc.actual)},${clean(tc.jiraKey)}\n`;
+      });
+
+      const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+      const link = document.createElement("a");
+      const url = URL.createObjectURL(blob);
+      link.setAttribute("href", url);
+      link.setAttribute("download", "Insurance_Cancellation_Test_Cases.csv");
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      if (typeof showToast === 'function') showToast('Exported test cases to Insurance_Cancellation_Test_Cases.csv');
+    }
+  };
+
+  // Global window functions wired to HTML buttons
+  window.switchTaskTab = function(tabKey) {
+    if (window.taskManagerApp) {
+      window.taskManagerApp.currentTab = tabKey;
+      window.taskManagerApp.renderCurrentTab();
+    }
+  };
+
+  window.handleTaskFilterChange = function() {
+    if (window.taskManagerApp) {
+      if (window.taskManagerApp.currentTab === 'board') window.taskManagerApp.renderBoard();
+      else if (window.taskManagerApp.currentTab === 'testcases') window.taskManagerApp.renderTestCases();
+      else window.taskManagerApp.renderCurrentTab();
+    }
+  };
+
+  window.clearTaskFilters = function() {
+    const s = document.getElementById('taskGlobalSearch');
+    const t = document.getElementById('taskFilterType');
+    const p = document.getElementById('taskFilterPriority');
+    const a = document.getElementById('taskFilterAssignee');
+    const st = document.getElementById('taskFilterStatus');
+    if (s) s.value = '';
+    if (t) t.value = 'all';
+    if (p) p.value = 'all';
+    if (a) a.value = 'all';
+    if (st) st.value = 'all';
+    handleTaskFilterChange();
+  };
+
+  window.openCreateJiraModal = function(defaultStatus, defaultSprint) {
+    const modal = document.getElementById('jiraCreateModal');
+    if (modal) modal.style.display = 'flex';
+    window._jiraDefaultStatus = defaultStatus || 'To Do';
+    if (defaultSprint) {
+      const sp = document.getElementById('jiraIssueSprint');
+      if (sp) sp.value = defaultSprint;
+    }
+  };
+
+  window.closeCreateJiraModal = function() {
+    const modal = document.getElementById('jiraCreateModal');
+    if (modal) modal.style.display = 'none';
+  };
+
+  window.submitCreateJiraIssue = function(e) {
+    e.preventDefault();
+    const type = document.getElementById('jiraIssueType')?.value || 'Story';
+    const prio = document.getElementById('jiraIssuePriority')?.value || 'High';
+    const sum = document.getElementById('jiraIssueSummary')?.value.trim();
+    const desc = document.getElementById('jiraIssueDesc')?.value.trim();
+    const assignee = document.getElementById('jiraIssueAssignee')?.value || 'Chris Hemsworth';
+    const points = Number(document.getElementById('jiraIssuePoints')?.value) || 0;
+    const sprint = document.getElementById('jiraIssueSprint')?.value || 'Sprint 14';
+    const linkedTC = document.getElementById('jiraIssueLinkedTC')?.value.trim();
+
+    if (!sum) return;
+
+    // Generate new key
+    const nextNum = 135 + Math.floor(Math.random() * 20);
+    const newKey = `OMNI-${nextNum}`;
+
+    const newIssue = {
+      key: newKey,
+      type: type,
+      summary: sum,
+      desc: desc,
+      priority: prio,
+      status: window._jiraDefaultStatus || 'To Do',
+      assignee: assignee,
+      reporter: 'Chris Hemsworth',
+      points: points,
+      sprint: sprint,
+      linkedTCs: linkedTC ? linkedTC.split(',').map(s=>s.trim()).filter(Boolean) : [],
+      subtasks: [],
+      comments: []
+    };
+
+    window.taskManagerApp.issues.unshift(newIssue);
+
+    // Link back to test case if specified
+    if (linkedTC) {
+      const tcs = linkedTC.split(',').map(s=>s.trim());
+      tcs.forEach(tcId => {
+        const tc = window.taskManagerApp.testCases.find(t => t.id === tcId);
+        if (tc) tc.jiraKey = newKey;
+      });
+    }
+
+    closeCreateJiraModal();
+    window.taskManagerApp.renderCurrentTab();
+    if (typeof showToast === 'function') showToast(`Created ${type} ${newKey}: ${sum}`);
+    else alert(`Created ${newKey}`);
+  };
+
+  window.handleIssueTypeChange = function(type) {
+    const pts = document.getElementById('jiraIssuePoints');
+    if (pts) {
+      if (type === 'Bug') pts.value = 3;
+      else if (type === 'Story') pts.value = 5;
+      else if (type === 'Epic') pts.value = 13;
+      else pts.value = 2;
+    }
+  };
+
+  window.openCreateTestCaseModal = function() {
+    const modal = document.getElementById('tcCreateModal');
+    if (modal) modal.style.display = 'flex';
+    const idEl = document.getElementById('tcFieldId');
+    if (idEl) {
+      const nextNum = window.taskManagerApp.testCases.length + 1;
+      idEl.value = `TC_${String(nextNum).padStart(3, '0')}`;
+    }
+  };
+
+  window.closeCreateTestCaseModal = function() {
+    const modal = document.getElementById('tcCreateModal');
+    if (modal) modal.style.display = 'none';
+  };
+
+  // Staged proofs for New Test Case modal
+  window._modalStagedProofs = [];
+
+  window.createTestCaseForCurrentTask = function() {
+    const currentKey = window.taskManagerApp?.activeDrawerKey;
+    openCreateTestCaseModal();
+    if (currentKey) {
+      const keyInp = document.getElementById('tcFieldJiraKey');
+      if (keyInp) keyInp.value = currentKey;
+      const titleEl = document.getElementById('tcModalTitle');
+      if (titleEl) titleEl.textContent = `New Test Case for ${currentKey}`;
+    }
+  };
+
+  window.toggleDrawerLinkTcMenu = function() {
+    const dd = document.getElementById('drawerLinkTcDropdown');
+    if (!dd) return;
+    if (dd.style.display === 'block') {
+      dd.style.display = 'none';
+    } else {
+      window.renderDrawerLinkTcDropdown();
+      dd.style.display = 'block';
+    }
+  };
+
+  window.renderDrawerLinkTcDropdown = function(filterText) {
+    const dd = document.getElementById('drawerLinkTcDropdown');
+    if (!dd || !window.taskManagerApp) return;
+
+    const currentKey = window.taskManagerApp.activeDrawerKey;
+    const currentIssue = window.taskManagerApp.issues.find(i => i.key === currentKey);
+    const linkedSet = new Set(currentIssue?.linkedTCs || []);
+
+    const search = (filterText || '').toLowerCase().trim();
+    const cases = window.taskManagerApp.testCases.filter(t => {
+      if (!search) return true;
+      return t.id.toLowerCase().includes(search) || t.scenario.toLowerCase().includes(search);
+    });
+
+    let html = `
+      <div style="padding: 6px; border-bottom: 1px solid #E2E8F0; margin-bottom: 4px;">
+        <input type="text" placeholder="Search test cases by ID or keyword..." class="task-form-control" style="font-size: 11px; padding: 4px 8px; width: 100%;" oninput="window.renderDrawerLinkTcDropdown(this.value)">
+      </div>
+      <div style="max-height: 220px; overflow-y: auto;">
+    `;
+
+    if (cases.length === 0) {
+      html += `<div style="padding: 12px; text-align: center; color: #94A3B8; font-size: 11.5px;">No matching test cases</div>`;
+    } else {
+      cases.forEach(tc => {
+        const isLinked = linkedSet.has(tc.id);
+        const resColor = tc.result === 'Pass' ? '#059669' : tc.result === 'Fail' ? '#DC2626' : '#D97706';
+
+        html += `
+          <div style="display: flex; align-items: center; justify-content: space-between; padding: 6px 8px; border-radius: 4px; font-size: 11.5px; border-bottom: 1px solid #F1F5F9;" onmouseover="this.style.background='#F8FAFC'" onmouseout="this.style.background='transparent'">
+            <div style="flex: 1; padding-right: 8px; overflow: hidden;">
+              <div style="display: flex; align-items: center; gap: 6px;">
+                <span style="font-weight: 700; color: #0F172A;">${tc.id}</span>
+                <span style="font-size: 9.5px; padding: 1px 4px; border-radius: 3px; font-weight: 600; color: #fff; background: ${resColor};">${tc.result}</span>
+              </div>
+              <div style="color: #475569; font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">${escapeHTML(tc.scenario)}</div>
+            </div>
+            <div>
+              ${isLinked ? `
+                <button type="button" class="task-btn-secondary" style="font-size: 10px; padding: 2px 6px; color: #DC2626;" onclick="unlinkTcFromTask('${tc.id}')">Unlink</button>
+              ` : `
+                <button type="button" class="task-btn-primary" style="font-size: 10px; padding: 2px 7px;" onclick="linkExistingTcToTask('${tc.id}')">+ Link</button>
+              `}
+            </div>
+          </div>
+        `;
+      });
+    }
+
+    html += `</div>`;
+    dd.innerHTML = html;
+  };
+
+  window.linkExistingTcToTask = function(tcId) {
+    const currentKey = window.taskManagerApp?.activeDrawerKey;
+    if (!currentKey) return;
+    const issue = window.taskManagerApp.issues.find(i => i.key === currentKey);
+    const tc = window.taskManagerApp.testCases.find(t => t.id === tcId);
+    if (issue && tc) {
+      if (!issue.linkedTCs) issue.linkedTCs = [];
+      if (!issue.linkedTCs.includes(tcId)) issue.linkedTCs.push(tcId);
+      tc.jiraKey = currentKey;
+      window.taskManagerApp.openDrawer(currentKey);
+      window.taskManagerApp.renderBoard();
+      if (window.taskManagerApp.currentTab === 'testcases') window.taskManagerApp.renderTestCases();
+      window.renderDrawerLinkTcDropdown();
+      if (typeof showToast === 'function') showToast(`Linked ${tcId} to ${currentKey}`);
+    }
+  };
+
+  window.unlinkTcFromTask = function(tcId) {
+    const currentKey = window.taskManagerApp?.activeDrawerKey;
+    if (!currentKey) return;
+    const issue = window.taskManagerApp.issues.find(i => i.key === currentKey);
+    const tc = window.taskManagerApp.testCases.find(t => t.id === tcId);
+    if (issue) {
+      issue.linkedTCs = (issue.linkedTCs || []).filter(id => id !== tcId);
+      if (tc && tc.jiraKey === currentKey) tc.jiraKey = '';
+      window.taskManagerApp.openDrawer(currentKey);
+      window.taskManagerApp.renderBoard();
+      if (window.taskManagerApp.currentTab === 'testcases') window.taskManagerApp.renderTestCases();
+      window.renderDrawerLinkTcDropdown();
+      if (typeof showToast === 'function') showToast(`Unlinked ${tcId} from ${currentKey}`);
+    }
+  };
+
+  // Proof Upload Handlers
+  window.handleModalProofFileSelect = function(input) {
+    const files = Array.from(input.files || []);
+    if (!files.length) return;
+    const previewContainer = document.getElementById('tcFieldProofPreview');
+
+    files.forEach(file => {
+      const isVideo = file.type.startsWith('video/') || /\.(mp4|webm|mov|mkv)$/i.test(file.name);
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const proofObj = {
+          id: 'prf-' + Date.now() + '-' + Math.floor(Math.random() * 1000),
+          type: isVideo ? 'video' : 'image',
+          name: file.name,
+          url: e.target.result,
+          time: 'Just now',
+          note: 'Staged proof'
+        };
+        window._modalStagedProofs.push(proofObj);
+
+        if (previewContainer) {
+          const div = document.createElement('div');
+          div.className = 'proof-item-card';
+          div.style.position = 'relative';
+          div.style.display = 'inline-block';
+          div.innerHTML = `
+            ${isVideo ? `
+              <div style="width:44px; height:44px; background:#1E293B; border-radius:4px; display:flex; align-items:center; justify-content:center; color:#fff; font-size:8px;">VIDEO</div>
+            ` : `
+              <img src="${e.target.result}" style="width:44px; height:44px; border-radius:4px; object-fit:cover;" alt="Preview">
+            `}
+            <span style="display:block; font-size:9px; color:#64748B; max-width:50px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">${escapeHTML(file.name)}</span>
+          `;
+          previewContainer.appendChild(div);
+        }
+      };
+      reader.readAsDataURL(file);
+    });
+  };
+
+  window.handleRunnerProofUpload = function(input) {
+    const files = Array.from(input.files || []);
+    if (!files.length || !window.taskManagerApp || !window.taskManagerApp.runnerCases) return;
+    const c = window.taskManagerApp.runnerCases[window.taskManagerApp.runnerIndex];
+    if (!c) return;
+    if (!c.proofs) c.proofs = [];
+
+    let loaded = 0;
+    files.forEach(file => {
+      const isVideo = file.type.startsWith('video/') || /\.(mp4|webm|mov|mkv)$/i.test(file.name);
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        c.proofs.push({
+          id: 'prf-' + Date.now() + '-' + Math.floor(Math.random() * 1000),
+          type: isVideo ? 'video' : 'image',
+          name: file.name,
+          url: e.target.result,
+          time: 'Just now',
+          note: 'Uploaded via Runner'
+        });
+        loaded++;
+        if (loaded === files.length) {
+          const mainTC = window.taskManagerApp.testCases.find(t => t.id === c.id);
+          if (mainTC) mainTC.proofs = c.proofs;
+          window.taskManagerApp.renderRunnerProofGallery();
+          if (typeof showToast === 'function') showToast(`Attached ${files.length} proof(s) to ${c.id}`);
+        }
+      };
+      reader.readAsDataURL(file);
+    });
+  };
+
+  window.triggerAddProofForTc = function(tcId) {
+    const fileInput = document.createElement('input');
+    fileInput.type = 'file';
+    fileInput.accept = 'image/*,video/*';
+    fileInput.multiple = true;
+    fileInput.onchange = function(e) {
+      const files = Array.from(e.target.files || []);
+      if (!files.length) return;
+      const tc = window.taskManagerApp?.testCases.find(t => t.id === tcId);
+      if (!tc) return;
+      if (!tc.proofs) tc.proofs = [];
+
+      let loaded = 0;
+      files.forEach(file => {
+        const isVideo = file.type.startsWith('video/') || /\.(mp4|webm|mov|mkv)$/i.test(file.name);
+        const reader = new FileReader();
+        reader.onload = function(evt) {
+          tc.proofs.push({
+            id: 'prf-' + Date.now() + '-' + Math.floor(Math.random() * 1000),
+            type: isVideo ? 'video' : 'image',
+            name: file.name,
+            url: evt.target.result,
+            time: 'Just now',
+            note: 'Added by QA Tester'
+          });
+          loaded++;
+          if (loaded === files.length) {
+            if (window.taskManagerApp.activeDrawerKey) {
+              window.taskManagerApp.openDrawer(window.taskManagerApp.activeDrawerKey);
+            }
+            if (window.taskManagerApp.currentTab === 'testcases') {
+              window.taskManagerApp.renderTestCases();
+            }
+            if (typeof showToast === 'function') showToast(`Attached ${files.length} proof file(s) to ${tcId}`);
+          }
+        };
+        reader.readAsDataURL(file);
+      });
+    };
+    fileInput.click();
+  };
+
+  window.deleteProofFromRunner = function(proofId) {
+    if (!window.taskManagerApp || !window.taskManagerApp.runnerCases) return;
+    const c = window.taskManagerApp.runnerCases[window.taskManagerApp.runnerIndex];
+    if (c && c.proofs) {
+      c.proofs = c.proofs.filter(p => p.id !== proofId);
+      const mainTC = window.taskManagerApp.testCases.find(t => t.id === c.id);
+      if (mainTC) mainTC.proofs = c.proofs;
+      window.taskManagerApp.renderRunnerProofGallery();
+      if (typeof showToast === 'function') showToast('Proof removed');
+    }
+  };
+
+  window.deleteProofFromTc = function(tcId, proofId) {
+    const tc = window.taskManagerApp?.testCases.find(t => t.id === tcId);
+    if (tc && tc.proofs) {
+      tc.proofs = tc.proofs.filter(p => p.id !== proofId);
+      if (window.taskManagerApp.activeDrawerKey) {
+        window.taskManagerApp.openDrawer(window.taskManagerApp.activeDrawerKey);
+      }
+      if (window.taskManagerApp.currentTab === 'testcases') {
+        window.taskManagerApp.renderTestCases();
+      }
+      if (typeof showToast === 'function') showToast(`Proof removed from ${tcId}`);
+    }
+  };
+
+  window.openProofLightbox = function(url, type, title, meta) {
+    const modal = document.getElementById('proofLightboxModal');
+    const imgEl = document.getElementById('proofLightboxImg');
+    const vidEl = document.getElementById('proofLightboxVideo');
+    const titleEl = document.getElementById('proofLightboxTitle');
+    const metaEl = document.getElementById('proofLightboxMeta');
+    const badgeEl = document.getElementById('proofLightboxBadge');
+
+    if (!modal) return;
+
+    if (titleEl) titleEl.textContent = title || 'Proof of Testing';
+    if (metaEl) metaEl.textContent = meta || 'Recorded by QA Tester';
+
+    if (type === 'video') {
+      if (imgEl) imgEl.style.display = 'none';
+      if (vidEl) {
+        vidEl.style.display = 'block';
+        vidEl.src = url;
+      }
+      if (badgeEl) {
+        badgeEl.textContent = 'VIDEO RECORDING';
+        badgeEl.style.background = '#7C3AED';
+      }
+    } else {
+      if (vidEl) {
+        vidEl.style.display = 'none';
+        vidEl.pause();
+      }
+      if (imgEl) {
+        imgEl.style.display = 'block';
+        imgEl.src = url;
+      }
+      if (badgeEl) {
+        badgeEl.textContent = 'SCREENSHOT';
+        badgeEl.style.background = '#2563EB';
+      }
+    }
+
+    modal.style.display = 'flex';
+  };
+
+  window.closeProofLightbox = function() {
+    const modal = document.getElementById('proofLightboxModal');
+    const vidEl = document.getElementById('proofLightboxVideo');
+    if (vidEl) {
+      vidEl.pause();
+      vidEl.src = '';
+    }
+    if (modal) modal.style.display = 'none';
+  };
+
+  window.toggleRegressionPlan = function(tcId) {
+    const tc = window.taskManagerApp?.testCases.find(t => t.id === tcId);
+    if (!tc) return;
+
+    if (tc.inRegression) {
+      tc.inRegression = false;
+      tc.regressionCycle = 'None';
+      if (typeof showToast === 'function') showToast(`Removed ${tcId} from Next Regression Plan`);
+    } else {
+      tc.inRegression = true;
+      tc.regressionCycle = 'Sprint 15 Regression';
+      if (typeof showToast === 'function') showToast(`Added ${tcId} to Sprint 15 Regression Plan`);
+    }
+
+    if (window.taskManagerApp.currentTab === 'testcases') {
+      window.taskManagerApp.renderTestCases();
+    }
+    if (window.taskManagerApp.activeDrawerKey) {
+      window.taskManagerApp.openDrawer(window.taskManagerApp.activeDrawerKey);
+    }
+  };
+
+  window.submitCreateTestCase = function(e) {
+    e.preventDefault();
+    const id = document.getElementById('tcFieldId')?.value.trim();
+    const section = document.getElementById('tcFieldSection')?.value;
+    const scenario = document.getElementById('tcFieldScenario')?.value.trim();
+    const expected = document.getElementById('tcFieldExpected')?.value.trim();
+    const result = document.getElementById('tcFieldResult')?.value || 'Untested';
+    const jiraKey = document.getElementById('tcFieldJiraKey')?.value.trim();
+    const env = document.getElementById('tcFieldEnv')?.value || 'Staging LMS v2.4.1';
+    const regression = document.getElementById('tcFieldRegression')?.value || 'Sprint 15 Regression';
+    const actual = document.getElementById('tcFieldActual')?.value.trim();
+    const proofs = window._modalStagedProofs ? [...window._modalStagedProofs] : [];
+
+    if (!id || !scenario || !expected) return;
+
+    const newTc = {
+      id,
+      section,
+      scenario,
+      expected,
+      result,
+      actual,
+      jiraKey,
+      env,
+      inRegression: (regression !== 'None'),
+      regressionCycle: regression,
+      proofs
+    };
+
+    window.taskManagerApp.testCases.push(newTc);
+
+    // If linked to an issue, register in its linkedTCs
+    if (jiraKey) {
+      const issue = window.taskManagerApp.issues.find(i => i.key === jiraKey);
+      if (issue) {
+        if (!issue.linkedTCs) issue.linkedTCs = [];
+        if (!issue.linkedTCs.includes(id)) issue.linkedTCs.push(id);
+      }
+    }
+
+    window._modalStagedProofs = [];
+    const previewBox = document.getElementById('tcFieldProofPreview');
+    if (previewBox) previewBox.innerHTML = '';
+    const fileInp = document.getElementById('tcFieldProofFile');
+    if (fileInp) fileInp.value = '';
+
+    closeCreateTestCaseModal();
+    window.taskManagerApp.renderCurrentTab();
+    if (window.taskManagerApp.activeDrawerKey) {
+      window.taskManagerApp.openDrawer(window.taskManagerApp.activeDrawerKey);
+    }
+    if (typeof showToast === 'function') showToast(`Saved test case ${id}${jiraKey ? ` & linked to ${jiraKey}` : ''}`);
+  };
+
+  // Close dropdown when clicking outside
+  document.addEventListener('click', function(e) {
+    const dd = document.getElementById('drawerLinkTcDropdown');
+    if (dd && dd.style.display === 'block') {
+      if (!dd.contains(e.target) && !e.target.closest('button[onclick*="toggleDrawerLinkTcMenu"]')) {
+        dd.style.display = 'none';
+      }
+    }
+  });
+
+  // Global Clipboard Paste (Ctrl+V) handler for QA screenshots
+  document.addEventListener('paste', function(e) {
+    const items = e.clipboardData?.items;
+    if (!items) return;
+
+    for (let i = 0; i < items.length; i++) {
+      if (items[i].type.indexOf('image') !== -1) {
+        const file = items[i].getAsFile();
+        if (!file) continue;
+
+        const reader = new FileReader();
+        reader.onload = function(evt) {
+          const runnerModal = document.getElementById('testRunnerModal');
+          if (runnerModal && runnerModal.style.display !== 'none' && window.taskManagerApp?.runnerCases) {
+            const currentCase = window.taskManagerApp.runnerCases[window.taskManagerApp.runnerIndex];
+            if (currentCase) {
+              if (!currentCase.proofs) currentCase.proofs = [];
+              currentCase.proofs.push({
+                id: 'prf-' + Date.now(),
+                type: 'image',
+                name: `Pasted_Screenshot_${Date.now()}.png`,
+                url: evt.target.result,
+                time: 'Just now',
+                note: 'Pasted from clipboard'
+              });
+              const mainTC = window.taskManagerApp.testCases.find(t => t.id === currentCase.id);
+              if (mainTC) mainTC.proofs = currentCase.proofs;
+              window.taskManagerApp.renderRunnerProofGallery();
+              if (typeof showToast === 'function') showToast(`Pasted screenshot attached to ${currentCase.id}`);
+            }
+          } else if (window.taskManagerApp?.activeDrawerKey) {
+            const currentIssue = window.taskManagerApp.issues.find(i => i.key === window.taskManagerApp.activeDrawerKey);
+            if (currentIssue && currentIssue.linkedTCs && currentIssue.linkedTCs.length > 0) {
+              const targetTcId = currentIssue.linkedTCs[0];
+              const tc = window.taskManagerApp.testCases.find(t => t.id === targetTcId);
+              if (tc) {
+                if (!tc.proofs) tc.proofs = [];
+                tc.proofs.push({
+                  id: 'prf-' + Date.now(),
+                  type: 'image',
+                  name: `Pasted_Screenshot_${Date.now()}.png`,
+                  url: evt.target.result,
+                  time: 'Just now',
+                  note: 'Pasted from clipboard'
+                });
+                window.taskManagerApp.openDrawer(window.taskManagerApp.activeDrawerKey);
+                if (typeof showToast === 'function') showToast(`Pasted screenshot attached to ${targetTcId}`);
+              }
+            }
+          }
+        };
+        reader.readAsDataURL(file);
+      }
+    }
+  });
+
+  window.batchMarkSelectedTC = function(status) {
+    if (window.taskManagerApp) window.taskManagerApp.batchMarkStatus(status);
+  };
+
+  window.openStartTestRunModal = function() {
+    if (window.taskManagerApp) window.taskManagerApp.openStepRunner();
+  };
+
+  window.closeTestRunnerModal = function() {
+    const modal = document.getElementById('testRunnerModal');
+    if (modal) modal.style.display = 'none';
+  };
+
+  window.runnerSubmitStatus = function(status) {
+    if (window.taskManagerApp) window.taskManagerApp.submitRunnerStatus(status);
+  };
+
+  window.runnerNav = function(delta) {
+    if (window.taskManagerApp) window.taskManagerApp.navRunner(delta);
+  };
+
+  window.closeJiraDrawer = function() {
+    const drawer = document.getElementById('jiraIssueDrawer');
+    const backdrop = document.getElementById('jiraIssueDrawerBackdrop');
+    if (drawer) drawer.style.display = 'none';
+    if (backdrop) backdrop.style.display = 'none';
+  };
+
+  window.copyIssueLink = function() {
+    if (window.taskManagerApp && window.taskManagerApp.activeDrawerKey) {
+      navigator.clipboard?.writeText(window.taskManagerApp.activeDrawerKey);
+      if (typeof showToast === 'function') showToast(`Copied ${window.taskManagerApp.activeDrawerKey} to clipboard`);
+    }
+  };
+
+  window.updateDrawerIssueSummary = function(text) {
+    const issue = window.taskManagerApp?.issues.find(i => i.key === window.taskManagerApp.activeDrawerKey);
+    if (issue && text) {
+      issue.summary = text.trim();
+      window.taskManagerApp.renderBoard();
+    }
+  };
+
+  window.updateDrawerIssueDesc = function(text) {
+    const issue = window.taskManagerApp?.issues.find(i => i.key === window.taskManagerApp.activeDrawerKey);
+    if (issue && text) {
+      issue.desc = text.trim();
+    }
+  };
+
+  window.updateDrawerIssueStatus = function(status) {
+    if (window.taskManagerApp && window.taskManagerApp.activeDrawerKey) {
+      window.taskManagerApp.moveIssue(window.taskManagerApp.activeDrawerKey, status);
+      window.taskManagerApp.openDrawer(window.taskManagerApp.activeDrawerKey);
+    }
+  };
+
+  window.updateDrawerIssueAssignee = function(assignee) {
+    const issue = window.taskManagerApp?.issues.find(i => i.key === window.taskManagerApp.activeDrawerKey);
+    if (issue && assignee) {
+      issue.assignee = assignee;
+      window.taskManagerApp.renderBoard();
+      window.taskManagerApp.openDrawer(window.taskManagerApp.activeDrawerKey);
+    }
+  };
+
+  window.updateDrawerIssuePriority = function(prio) {
+    const issue = window.taskManagerApp?.issues.find(i => i.key === window.taskManagerApp.activeDrawerKey);
+    if (issue && prio) {
+      issue.priority = prio;
+      window.taskManagerApp.renderBoard();
+    }
+  };
+
+  window.updateDrawerIssuePoints = function(pts) {
+    const issue = window.taskManagerApp?.issues.find(i => i.key === window.taskManagerApp.activeDrawerKey);
+    if (issue) {
+      issue.points = Number(pts) || 0;
+      window.taskManagerApp.renderBoard();
+    }
+  };
+
+  window.updateDrawerIssueSprint = function(sprint) {
+    const issue = window.taskManagerApp?.issues.find(i => i.key === window.taskManagerApp.activeDrawerKey);
+    if (issue && sprint) {
+      issue.sprint = sprint;
+      window.taskManagerApp.renderBoard();
+    }
+  };
+
+  window.addDrawerSubtask = function() {
+    const text = prompt('Enter subtask title:');
+    if (text) {
+      const issue = window.taskManagerApp?.issues.find(i => i.key === window.taskManagerApp.activeDrawerKey);
+      if (issue) {
+        if (!issue.subtasks) issue.subtasks = [];
+        issue.subtasks.push({ text: text.trim(), done: false });
+        window.taskManagerApp.openDrawer(window.taskManagerApp.activeDrawerKey);
+      }
+    }
+  };
+
+  window.submitDrawerComment = function() {
+    const inp = document.getElementById('drawerNewCommentInput');
+    if (inp && inp.value.trim()) {
+      window.taskManagerApp.addComment(inp.value.trim());
+      inp.value = '';
+    }
+  };
+
+  window.exportTestCasesCSV = function() {
+    if (window.taskManagerApp) window.taskManagerApp.exportCSV();
+  };
+
+  window.completeSprintPrompt = function() {
+    const total = window.taskManagerApp?.issues.filter(i => i.sprint === 'Sprint 14').length || 0;
+    const done = window.taskManagerApp?.issues.filter(i => i.sprint === 'Sprint 14' && i.status === 'Done').length || 0;
+    const remaining = total - done;
+
+    const conf = confirm(`Complete Sprint 14?\n\n- ${done} issues resolved\n- ${remaining} open issues will be rolled over to Sprint 15\n\nProceed?`);
+    if (conf) {
+      window.taskManagerApp.issues.forEach(i => {
+        if (i.sprint === 'Sprint 14' && i.status !== 'Done') {
+          i.sprint = 'Sprint 15';
+        }
+      });
+      const titleEl = document.getElementById('jiraActiveSprintTitle');
+      if (titleEl) titleEl.textContent = 'Sprint 15: LMS Hardening & Production Rollout';
+      window.taskManagerApp.renderCurrentTab();
+      if (typeof showToast === 'function') showToast('Sprint 14 completed! Open issues rolled over to Sprint 15.');
+    }
+  };
+
+  window.initTaskManagerView = function() {
+    if (window.taskManagerApp) {
+      window.taskManagerApp.init();
+    }
+  };
+
+})();
