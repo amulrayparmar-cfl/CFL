@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -2709,6 +2709,232 @@
       background: #EFF6FF;
     }
 
+    /* Add Legal Document Modal (Customer Profile -> Documents -> Legal Documents) */
+    .ld-modal-dialog {
+      background: #FFFFFF;
+      border-radius: 10px;
+      width: 640px;
+      max-width: 94vw;
+      box-shadow: 0 22px 48px rgba(15, 23, 42, 0.25);
+      padding: 24px 26px 22px;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      transition: width 0.18s ease;
+    }
+
+    .ld-modal-dialog.ld-expanded {
+      width: 960px;
+      max-height: 92vh;
+      overflow-y: auto;
+    }
+
+    .ld-fields-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .ld-modal-dialog.ld-expanded .ld-fields-grid {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .ld-float-field {
+      position: relative;
+      width: 100%;
+    }
+
+    .ld-float-field select,
+    .ld-float-field input {
+      width: 100%;
+      height: 44px;
+      border: 1px solid #CBD5E1;
+      border-radius: 7px;
+      padding: 10px 34px 10px 14px;
+      font-size: 13px;
+      color: #0F172A;
+      background: #FFFFFF;
+      outline: none;
+      appearance: none;
+      -webkit-appearance: none;
+      box-sizing: border-box;
+      font-family: inherit;
+    }
+
+    .ld-float-field select {
+      cursor: pointer;
+    }
+
+    .ld-float-field input[type="text"] {
+      padding-right: 14px;
+    }
+
+    .ld-float-field input[type="date"] {
+      padding-right: 10px;
+      cursor: pointer;
+    }
+
+    .ld-float-field:not(.has-val) input[type="date"]:not(:focus) {
+      color: transparent;
+    }
+
+    .ld-float-field select:focus,
+    .ld-float-field input:focus {
+      border-color: #203275;
+      box-shadow: 0 0 0 2px rgba(32, 50, 117, 0.08);
+    }
+
+    .ld-float-field > label {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 12.5px;
+      color: #94A3B8;
+      pointer-events: none;
+      background: #FFFFFF;
+      padding: 0 4px;
+      transition: all 0.14s ease;
+    }
+
+    .ld-float-field.has-val > label,
+    .ld-float-field select:focus + label,
+    .ld-float-field input:focus + label {
+      top: 0;
+      transform: translateY(-50%);
+      font-size: 11px;
+      color: #94A3B8;
+      font-weight: 500;
+    }
+
+    .ld-float-field .ld-caret {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      pointer-events: none;
+      color: #475569;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .ld-float-field select:disabled,
+    .ld-float-field input:disabled {
+      background: #F8FAFC;
+      color: #94A3B8;
+      cursor: not-allowed;
+    }
+
+    .ld-upload-dropzone {
+      grid-column: 1 / -1;
+      border: 1.5px dashed #203275;
+      border-radius: 8px;
+      background: #FFFFFF;
+      padding: 26px 16px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+
+    .ld-modal-dialog.ld-expanded .ld-upload-dropzone {
+      grid-column: auto;
+      height: 44px;
+      padding: 0 14px;
+      box-sizing: border-box;
+      flex-direction: row;
+      justify-content: space-between;
+    }
+
+    .ld-modal-dialog.ld-expanded .ld-upload-dropzone #ldUploadEmptyState {
+      flex-direction: row !important;
+      justify-content: space-between;
+      width: 100%;
+      gap: 8px !important;
+    }
+
+    .ld-modal-dialog.ld-expanded .ld-upload-dropzone #ldUploadEmptyState svg {
+      width: 22px;
+      height: 22px;
+      flex-shrink: 0;
+    }
+
+    .ld-upload-dropzone:hover {
+      background: #F8FAFC;
+    }
+
+    .ld-upload-dropzone.has-file {
+      border: 1px solid #E2E8F0;
+      padding: 14px 16px;
+      cursor: default;
+    }
+
+    .ld-submit-btn {
+      min-width: 96px;
+      height: 40px;
+      padding: 0 22px;
+      border-radius: 7px;
+      border: none;
+      background: #203275;
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .ld-submit-btn:disabled {
+      background: #D8DAE5;
+      color: #FFFFFF;
+      cursor: not-allowed;
+    }
+
+    .ld-confirm-dialog {
+      background: #FFFFFF;
+      width: 400px;
+      max-width: 92vw;
+      border-radius: 10px;
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.28);
+      padding: 24px 26px;
+      animation: popIn 0.18s ease-out;
+    }
+
+    .ld-toolbar-type-wrap {
+      position: relative;
+      display: none;
+    }
+
+    .ld-toolbar-type-wrap label {
+      position: absolute;
+      top: -7px;
+      left: 9px;
+      background: #FFFFFF;
+      padding: 0 4px;
+      font-size: 10px;
+      font-weight: 500;
+      color: #64748B;
+      line-height: 1;
+      pointer-events: none;
+    }
+
+    .ld-toolbar-type-wrap select {
+      height: 30px;
+      padding: 0 26px 0 10px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      background: #FFFFFF;
+      color: #0F172A;
+      font-size: 11.5px;
+      outline: none;
+      cursor: pointer;
+      min-width: 215px;
+    }
+
     .doc-type-select-dropdown {
       position: relative;
       width: 100%;
@@ -3346,7 +3572,7 @@
         <!-- Row 1: Header / Caller & Live Status (Clickable name & header space opens customer profile) -->
         <div class="inc-new-header" onclick="openCustomerProfile(document.getElementById('incCallName').textContent.trim())" title="Click to view Customer Profile">
           <div class="inc-new-hdr-left">
-            <a href="javascript:void(0)" class="inc-new-name" id="incCallName" onclick="event.stopPropagation(); openCustomerProfile(this.textContent.trim()); return false;" title="Click to open Customer Profile">Shah Rukh Khan</a>
+            <a href="javascript:void(0)" class="inc-new-name" id="incCallName" onclick="event.stopPropagation(); openCustomerProfile(this.textContent.trim()); return false;" title="Click to open Customer Profile">Shah Rukh Shaikh</a>
             <span class="inc-new-phone" id="incCallPhone">+91 98765 01011</span>
             <span class="inc-new-dot">•</span>
             <span class="inc-new-loan-lbl">LOAN ID:</span>
@@ -3436,7 +3662,7 @@
                 <line x1="16" y1="17" x2="8" y2="17" />
               </svg>
               <span style="font-size: 11px; color: #64748B;">Last CRM by</span>
-              <span class="inc-new-crm-agent" id="incCallCrmAgent">Sandra Bullock</span>
+              <span class="inc-new-crm-agent" id="incCallCrmAgent">Sandra Jennings</span>
             </div>
             <div class="inc-new-crm-time" id="incCallCrmTime">
               <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2">
@@ -3730,7 +3956,7 @@
             <span>Joined: <b>11 May, 2025</b></span>
             <span class="followed-pill">
               <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-              Followed by: <span id="agentFollowed">Sandra Bullock</span>
+              Followed by: <span id="agentFollowed">Sandra Jennings</span>
             </span>
           </div>
           <div class="blocked-badge-banner">
@@ -3747,7 +3973,7 @@
             </div>
             <div class="cust-meta-content">
               <div class="name-pills-row">
-                <span class="cust-name-title" id="custNameHeading">Shah Rukh Khan</span>
+                <span class="cust-name-title" id="custNameHeading">Shah Rukh Shaikh</span>
                 <span class="badge-app-purple">CHINMAY</span>
                 <span class="badge-id-dark">2419410</span>
               </div>
@@ -3851,7 +4077,7 @@
                 Email Address
               </span>
               <span class="field-value-group">
-                <span id="custEmailDisplay">shahrukh.khan@example.com</span>
+                <span id="custEmailDisplay">shahrukh.shaikh@example.com</span>
                 <span class="verified-icon" title="Verified Email">✓</span>
               </span>
             </div>
@@ -3900,7 +4126,7 @@
             </div>
 
             <div class="quick-activity-btns-row">
-              <button class="quick-btn" onclick="openModal('Call Activity', 'Recent customer calls: 4 incoming attempts logged. Last connected with agent Sandra Bullock on 17/11/2026.')">
+              <button class="quick-btn" onclick="openModal('Call Activity', 'Recent customer calls: 4 incoming attempts logged. Last connected with agent Sandra Jennings on 17/11/2026.')">
                 Call Activity ⓘ
               </button>
               <button class="quick-btn" onclick="openModal('Account List', 'Linked Bank: HDFC Bank A/C ending in ****4108 (IFSC: *******1244). Primary salary credit account verified via AA.')">
@@ -3958,7 +4184,7 @@
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
                 Spouse Name
               </span>
-              <span class="field-value-group">Alia Bhatt</span>
+              <span class="field-value-group">Alia Joshi</span>
             </div>
 
             <div class="field-row-item">
@@ -4198,7 +4424,7 @@
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/></svg>
                   Loan agreement
                 </td>
-                <td class="repay-val-cell" style="cursor:pointer;" onclick="openModal('Loan Agreement', 'Loan Agreement No: LN-CHIN-884701\nBorrower: Shah Rukh Khan\nLender: Chinmay Finlease Limited\nPrincipal: ₹2,50,000\nTenure: 8 Months\nInterest: 36.5% p.a.\nStatus: Digitally Signed via e-Mudhra Aadhar eSign.')">
+                <td class="repay-val-cell" style="cursor:pointer;" onclick="openModal('Loan Agreement', 'Loan Agreement No: LN-CHIN-884701\nBorrower: Shah Rukh Shaikh\nLender: Chinmay Finlease Limited\nPrincipal: ₹2,50,000\nTenure: 8 Months\nInterest: 36.5% p.a.\nStatus: Digitally Signed via e-Mudhra Aadhar eSign.')">
                   <span style="color:#2563EB; font-weight:600;">📄 View Agreement ⓘ</span>
                 </td>
               </tr>
@@ -4353,7 +4579,7 @@
                   <a href="javascript:void(0)" onclick="openModal('CRM Full Note', 'Agent Note: Customer requested OTP verification support; callback scheduled after document review. Customer confirmed availability tomorrow morning at 10:30 AM.')" style="color:#2563EB; font-weight:600; text-decoration:none;">Read More ∨</a>
                 </td>
                 <td><b>884701</b></td>
-                <td>Sandra Bullock</td>
+                <td>Sandra Jennings</td>
                 <td><span style="background:#F1F5F9; color:#475569; padding:2px 8px; border-radius:4px; font-weight:700; font-size:10.5px;">COLLECTION</span></td>
                 <td>—</td>
                 <td>17/11/2026 10:27 AM</td>
@@ -4576,7 +4802,7 @@
               </div>
 
               <!-- Step 10: Disbursement -->
-              <div class="lifecycle-step-item current" onclick="openModal('Disbursement Complete', 'Status: Disbursed\nCompleted: 42 minutes ago\nAmount: ₹1,00,500\nUTR Reference: YESBNK20261119004812\nBeneficiary: Shah Rukh Khan')">
+              <div class="lifecycle-step-item current" onclick="openModal('Disbursement Complete', 'Status: Disbursed\nCompleted: 42 minutes ago\nAmount: ₹1,00,500\nUTR Reference: YESBNK20261119004812\nBeneficiary: Shah Rukh Shaikh')">
                 <div class="lifecycle-step-circle">✓</div>
                 <div class="lifecycle-step-label">
                   <span>💰</span> Disbursement
@@ -4768,7 +4994,7 @@
                 </td>
                 <td>—</td>
                 <td>Chinmay Finlease Limited</td>
-                <td>Sandra Bullock</td>
+                <td>Sandra Jennings</td>
                 <td>
                   <button type="button" class="btn-table-action-sm" onclick="openModal('Log Trail: 732105', '06 Aug 2026 04:10:12 - Application Submitted\n06 Aug 2026 05:38:01 - Disbursed ₹80,000\n05 Nov 2026 11:20:00 - Final EMI Paid\n05 Nov 2026 12:00:00 - Loan Closed & NOC Generated')">
                     👁
@@ -4869,7 +5095,7 @@
                 </td>
                 <td>BC</td>
                 <td>BlueRock Capital Finance Pvt Ltd</td>
-                <td>Sandra Bullock</td>
+                <td>Sandra Jennings</td>
                 <td>
                   <button type="button" class="btn-table-action-sm" onclick="openModal('Log Trail: 540918', '05 Aug 2026 02:42:48 - Initial Offer Presented\n05 Aug 2026 02:50:00 - User Declined Offer')">
                     👁
@@ -6155,7 +6381,7 @@
                   </div>
                 </div>
                 <div class="credit-accordion-body">
-                  <div class="panel-info-row"><span class="panel-info-lbl">Primary Email:</span><span class="panel-info-val">shahrukh.khan@example.com</span></div>
+                  <div class="panel-info-row"><span class="panel-info-lbl">Primary Email:</span><span class="panel-info-val">shahrukh.shaikh@example.com</span></div>
                   <div class="panel-info-row"><span class="panel-info-lbl">Corporate Email:</span><span class="panel-info-val">aarav.s@apextechcorp.com</span></div>
                   <div class="panel-info-row"><span class="panel-info-lbl">Secondary Email:</span><span class="panel-info-val">aarav.invest@example.com</span></div>
                   <div class="panel-info-row"><span class="panel-info-lbl">Domain Verification:</span><span class="panel-info-val" style="color:#10B981;">Active & Valid</span></div>
@@ -6278,8 +6504,16 @@
               </button>
 
               <div style="display:flex; align-items:center; gap:8px;">
+                <div id="legalDocTypeFilterWrap" class="ld-toolbar-type-wrap">
+                  <label for="legalDocTypeFilter">Type</label>
+                  <select id="legalDocTypeFilter" onchange="filterLegalDocTable()">
+                    <option value="Legal Against User &amp; Other">Legal Against User &amp; Other</option>
+                    <option value="Legal Against Our Company after case">Legal Against Our Company after case</option>
+                    <option value="Legal Against Our Company before case">Legal Against Our Company before case</option>
+                  </select>
+                </div>
                 <div style="display:flex; align-items:center; border:1px solid var(--line); border-radius:6px; padding:3px 8px; background:#fff;">
-                  <input type="text" placeholder="Loan Id / Document / Type..." style="border:none; outline:none; font-size:11.5px; width:180px;" oninput="searchDocTable(this.value)">
+                  <input type="text" id="docSubtabSearchInput" placeholder="Loan Id / Document / Type..." style="border:none; outline:none; font-size:11.5px; width:180px;" oninput="searchDocTable(this.value)">
                   <span style="color:#94A3B8; margin-left:4px;">🔍</span>
                 </div>
                 <button type="button" class="all-loans-refresh-btn" title="Refresh Documents" onclick="alert('Document records refreshed.')">
@@ -6449,31 +6683,167 @@
 
             <!-- Subpanel 3: Legal Documents -->
             <div id="subpanelLegalDoc" style="display:none;">
-              <div class="table-container-scroll">
-                <table class="custom-data-table" style="white-space:nowrap; font-size:11.5px;">
+              <div class="table-container-scroll" id="legalDocTableWrap">
+                <table class="custom-data-table" id="legalDocTable" style="white-space:nowrap; font-size:11.5px;">
                   <thead>
                     <tr>
+                      <th>Loan ID</th>
                       <th>Document</th>
-                      <th>Notice Reference</th>
-                      <th>Issued Date</th>
-                      <th>Delivery Status</th>
-                      <th style="text-align:center;">Action</th>
+                      <th>Document Type</th>
+                      <th>Uploaded By</th>
+                      <th>Uploaded at</th>
+                      <th style="text-align:center;">View</th>
                     </tr>
                   </thead>
-                  <tbody>
+                  <tbody id="legalDocTableBody">
+                    <tr data-legal-type="Legal Against User &amp; Other">
+                      <td><b>1758175</b></td>
+                      <td>Cyber Complaint</td>
+                      <td>pdf</td>
+                      <td>Rahul Mehta</td>
+                      <td>8 Jul 2025 08:16 AM</td>
+                      <td style="text-align:center;"><button type="button" class="btn-table-action-sm" onclick="alert('Viewing Cyber Complaint')">👁</button></td>
+                    </tr>
+                    <tr data-legal-type="Legal Against Our Company before case" style="display:none;">
+                      <td><b>1758175</b></td>
+                      <td>Legal Notice Reply</td>
+                      <td>pdf</td>
+                      <td>Rahul Mehta</td>
+                      <td>8 Jul 2025 09:30 AM</td>
+                      <td style="text-align:center;"><button type="button" class="btn-table-action-sm" onclick="alert('Viewing Legal Notice Reply')">👁</button></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <!-- Wide Table for Legal Against Our Company -> After Case -->
+              <div class="table-container-scroll" id="legalCompanyAfterTableWrap" style="display:none;">
+                <table class="custom-data-table" id="legalCompanyAfterTable" style="white-space:nowrap; font-size:11.5px;">
+                  <thead>
                     <tr>
-                      <td><b>Loan Sanction Letter</b></td>
-                      <td>SANCT-884701</td>
-                      <td>19 Nov 2026</td>
-                      <td><span class="pill-status-success">Delivered via Email</span></td>
-                      <td style="text-align:center;"><button type="button" class="btn-table-action-sm" onclick="alert('Viewing Sanction Letter')">👁</button></td>
+                      <th style="text-align:center;">Action</th>
+                      <th>Loan ID</th>
+                      <th>Document</th>
+                      <th>Document Type</th>
+                      <th style="text-align:center;">View</th>
+                      <th style="text-align:center;">Additional Document</th>
+                      <th>Loan Status</th>
+                      <th>Loan Closed Date</th>
+                      <th>Source</th>
+                      <th>Pending Amount at case filing</th>
+                      <th>Pending Amount as of now</th>
+                      <th>Case filed against them / CCNo.</th>
+                      <th>Case Status (Against them)</th>
+                      <th>Case Against Company / CCNo.</th>
+                      <th>Case Status (Against us)</th>
+                      <th>CNR no.</th>
+                      <th>State of Complaint</th>
+                      <th>District</th>
+                      <th>Court Name/ Complex</th>
+                      <th>Court No.</th>
+                      <th>Judge Name</th>
+                      <th>Case Filed Date</th>
+                      <th>Year of Filing</th>
+                      <th>Last Hearing Date</th>
+                      <th>Next Hearing Date</th>
+                      <th>Action Taken From Us</th>
+                      <th>Financial Liability</th>
+                      <th>Petitioner Advocate's Name</th>
+                      <th>Respondent Advocate</th>
+                      <th>Doc.Received From</th>
+                      <th>Uploaded By</th>
+                      <th>Uploaded at</th>
+                    </tr>
+                  </thead>
+                  <tbody id="legalCompanyAfterTableBody">
+                    <tr
+                      data-doc="Petition"
+                      data-case-number="eCC/8284/2025"
+                      data-cnr="MHAU019999992015"
+                      data-case-filed-date="2025-01-01"
+                      data-state="Gujarat"
+                      data-district="Ahmedabad"
+                      data-court-name="SARAS N.I. Court"
+                      data-court-no="1"
+                      data-judge-name="Adityasingh Gurjar"
+                      data-last-hearing=""
+                      data-next-hearing=""
+                      data-pet-adv="Pankaj Tripathi"
+                      data-resp-adv="Baburao Aapte"
+                      data-fin-liab="To be determined"
+                      data-pend-filing="₹1,00,000"
+                      data-pend-now="₹1,09,000"
+                      data-action-taken="Understand &amp; Visit the Court"
+                      data-doc-received="Court"
+                      data-pdf-name="Petition Doc2025.pdf">
+                      <td style="text-align:center;">
+                        <button type="button" class="btn-table-action-sm" title="Update Legal Document" onclick="openUpdateLegalDocModal(this.closest('tr'))" style="color:#EF4444; background:none; border:none; font-size:14px;">📝</button>
+                      </td>
+                      <td><b>1758175</b></td>
+                      <td><b>Petition</b></td>
+                      <td>pdf</td>
+                      <td style="text-align:center;"><button type="button" class="btn-table-action-sm" onclick="alert('Viewing Petition Doc2025.pdf')">👁</button></td>
+                      <td style="text-align:center;"><button type="button" class="btn-table-action-sm" onclick="alert('Viewing Additional Document')">👁</button></td>
+                      <td>Active</td>
+                      <td></td>
+                      <td>Lenditt</td>
+                      <td>₹1,00,000</td>
+                      <td>₹1,06,000</td>
+                      <td>CR EN/17151/2024</td>
+                      <td><span class="pill-status-delay">Summons</span></td>
+                      <td>eCC/8284/2025</td>
+                      <td><span class="pill-status-delay">Petition</span></td>
+                      <td>MHAU019999992015</td>
+                      <td>Gujarat</td>
+                      <td>Ahmedabad</td>
+                      <td>SARAS N.I. Court</td>
+                      <td>1</td>
+                      <td>Adityasingh Gurjar</td>
+                      <td>01-01-2025</td>
+                      <td>2025</td>
+                      <td>-</td>
+                      <td>-</td>
+                      <td>Understand &amp; Visit the Court</td>
+                      <td>To be determined</td>
+                      <td>Pankaj Tripathi</td>
+                      <td>Baburao Aapte</td>
+                      <td>Court</td>
+                      <td>Rahul Mehta</td>
+                      <td>8 Jul 2025 08:16 AM</td>
                     </tr>
                     <tr>
-                      <td><b>Demand Notice (Reminder)</b></td>
-                      <td>DEMAND-884701-01</td>
-                      <td>02 Nov 2026</td>
-                      <td><span class="pill-status-delay">Delivered</span></td>
-                      <td style="text-align:center;"><button type="button" class="btn-table-action-sm" onclick="alert('Viewing Demand Notice')">👁</button></td>
+                      <td style="text-align:center;"></td>
+                      <td><b>1758170</b></td>
+                      <td><b>Petition</b></td>
+                      <td>pdf</td>
+                      <td style="text-align:center;"><button type="button" class="btn-table-action-sm" onclick="alert('Viewing Petition')">👁</button></td>
+                      <td style="text-align:center;">-</td>
+                      <td>Complete</td>
+                      <td>01/01/2024</td>
+                      <td>Lenditt</td>
+                      <td>₹1,00,000</td>
+                      <td>₹1,06,000</td>
+                      <td>CR EN/17151/2024</td>
+                      <td><span class="pill-status-delay">Summons</span></td>
+                      <td>CC/1256/2025</td>
+                      <td><span class="pill-status-delay">Petition</span></td>
+                      <td>TNCH010354522023</td>
+                      <td>Gujarat</td>
+                      <td>Ahmedabad</td>
+                      <td>CMM Court</td>
+                      <td>48</td>
+                      <td>Swapnil Shah</td>
+                      <td>14-10-2025</td>
+                      <td>2025</td>
+                      <td>-</td>
+                      <td>-</td>
+                      <td>Petition not received</td>
+                      <td>To Be Determined</td>
+                      <td>Rajesh Sharma</td>
+                      <td>Mahesh Jain</td>
+                      <td>Court</td>
+                      <td>Rahul Mehta</td>
+                      <td>8 Jul 2025 08:16 AM</td>
                     </tr>
                   </tbody>
                 </table>
@@ -6496,7 +6866,7 @@
                   <tbody>
                     <tr>
                       <td><b>Payment Commitment Form</b></td>
-                      <td>Sandra Bullock</td>
+                      <td>Sandra Jennings</td>
                       <td>17 Nov 2026</td>
                       <td>Customer promised clearance by 20th Nov</td>
                       <td style="text-align:center;"><button type="button" class="btn-table-action-sm" onclick="alert('Viewing Commitment Form')">👁</button></td>
@@ -6617,7 +6987,7 @@
                   <td>—</td>
                   <td>02 Dec 2026, 10:00 am</td>
                   <td>SUPPORT</td>
-                  <td>Sandra Bullock</td>
+                  <td>Sandra Jennings</td>
                   <td>—</td>
                 </tr>
                 <tr data-category="Pre-calling" data-date="2026-11-17">
@@ -6803,7 +7173,7 @@
               <tbody>
                 <tr>
                   <td><b>Loan Agreement & Sanction Letter - LN-884701</b></td>
-                  <td>shahrukh.khan@example.com</td>
+                  <td>shahrukh.shaikh@example.com</td>
                   <td>Disbursement Completion</td>
                   <td>19 Nov 2026 04:05 PM</td>
                   <td><span class="pill-status-success">Delivered & Opened</span></td>
@@ -6811,7 +7181,7 @@
                 </tr>
                 <tr>
                   <td><b>e-Mandate Registration Confirmation</b></td>
-                  <td>shahrukh.khan@example.com</td>
+                  <td>shahrukh.shaikh@example.com</td>
                   <td>e-Mandate Setup</td>
                   <td>19 Nov 2026 02:45 PM</td>
                   <td><span class="pill-status-success">Delivered</span></td>
@@ -6819,7 +7189,7 @@
                 </tr>
                 <tr>
                   <td><b>Loan Offer Approval Notification</b></td>
-                  <td>shahrukh.khan@example.com</td>
+                  <td>shahrukh.shaikh@example.com</td>
                   <td>Underwriting Approval</td>
                   <td>19 Nov 2026 01:20 PM</td>
                   <td><span class="pill-status-success">Delivered & Clicked</span></td>
@@ -6903,6 +7273,211 @@
       <button type="button" style="background:#6366F1; border:none; border-radius:6px; font-size:12px; font-weight:600; color:#FFFFFF; padding:7px 16px; cursor:pointer; display:inline-flex; align-items:center; gap:6px;" onclick="submitDocUpload()">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" x2="12" y1="3" y2="15"/></svg>
         Upload Documents
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ADD LEGAL DOCUMENT MODAL (Customer Profile -> Documents -> Legal Documents) -->
+<div class="modal-overlay" id="addLegalDocModal" onclick="if(event.target===this)closeLegalDocModal()">
+  <div class="ld-modal-dialog" id="ldModalDialog">
+    <div style="padding-bottom:14px; border-bottom:1px solid #E2E8F0; margin-bottom:20px; display:flex; align-items:center; justify-content:space-between;">
+      <h3 style="margin:0; font-size:17px; font-weight:700; color:#203275;">Add Legal Document</h3>
+      <button type="button" onclick="closeLegalDocModal()" style="background:none; border:none; font-size:18px; color:#94A3B8; cursor:pointer; padding:2px 6px;">✕</button>
+    </div>
+
+    <div class="ld-fields-grid" id="ldFieldsGrid">
+      <!-- Select type* -->
+      <div class="ld-float-field" id="ldTypeWrap">
+        <select id="ldTypeSelect" onchange="onLegalDocTypeChange()">
+          <option value=""></option>
+          <option value="Legal Against User">Legal Against User</option>
+          <option value="Legal Against Our Company">Legal Against Our Company</option>
+          <option value="Other Legal Related Document">Other Legal Related Document</option>
+        </select>
+        <label for="ldTypeSelect" data-empty="Select type" data-filled="Type">Select type</label>
+        <span class="ld-caret"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7 10l5 5 5-5z"/></svg></span>
+      </div>
+
+      <!-- Select Case -->
+      <div class="ld-float-field" id="ldCaseWrap" style="display:none;">
+        <select id="ldCaseSelect" onchange="onLegalDocCaseChange()">
+          <option value=""></option>
+          <option value="Before Legal">Before Legal</option>
+          <option value="After Legal">After Legal</option>
+        </select>
+        <label for="ldCaseSelect" data-empty="Select Case" data-filled="Case">Select Case</label>
+        <span class="ld-caret"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7 10l5 5 5-5z"/></svg></span>
+      </div>
+
+      <!-- Select Document -->
+      <div class="ld-float-field" id="ldDocumentWrap" style="display:none;">
+        <select id="ldDocumentSelect" onchange="validateLegalDocForm()">
+          <option value=""></option>
+        </select>
+        <label for="ldDocumentSelect" data-empty="Select Document" data-filled="Document">Select Document</label>
+        <span class="ld-caret"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7 10l5 5 5-5z"/></svg></span>
+      </div>
+
+      <!-- Extended fields for Legal Against Our Company -> After Legal -->
+      <div class="ld-float-field ld-after-company-field" id="ldCaseNumberWrap" style="display:none;">
+        <input type="text" id="ldCaseNumberInput" oninput="validateLegalDocForm()">
+        <label for="ldCaseNumberInput" data-empty="Enter Case Number" data-filled="Case Number">Enter Case Number</label>
+      </div>
+
+      <div class="ld-float-field ld-after-company-field" id="ldCnrWrap" style="display:none;">
+        <input type="text" id="ldCnrInput" oninput="validateLegalDocForm()">
+        <label for="ldCnrInput" data-empty="Enter CNR" data-filled="CNR">Enter CNR</label>
+      </div>
+
+      <div class="ld-float-field ld-after-company-field" id="ldCaseFiledDateWrap" style="display:none;">
+        <input type="date" id="ldCaseFiledDateInput" onchange="validateLegalDocForm()" oninput="validateLegalDocForm()">
+        <label for="ldCaseFiledDateInput" data-empty="Select Case Filed Date" data-filled="Case Filed Date">Select Case Filed Date</label>
+      </div>
+
+      <div class="ld-float-field ld-after-company-field" id="ldStateWrap" style="display:none;">
+        <select id="ldStateSelect" onchange="onLegalDocStateChange()">
+          <option value=""></option>
+          <option value="Gujarat">Gujarat</option>
+          <option value="Maharashtra">Maharashtra</option>
+          <option value="Delhi">Delhi</option>
+          <option value="Punjab">Punjab</option>
+          <option value="Tamil Nadu">Tamil Nadu</option>
+          <option value="Karnataka">Karnataka</option>
+        </select>
+        <label for="ldStateSelect" data-empty="Select State of Complaint" data-filled="State of Complaint">Select State of Complaint</label>
+        <span class="ld-caret"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7 10l5 5 5-5z"/></svg></span>
+      </div>
+
+      <div class="ld-float-field ld-after-company-field" id="ldDistrictWrap" style="display:none;">
+        <select id="ldDistrictSelect" onchange="validateLegalDocForm()">
+          <option value=""></option>
+          <option value="Ahmedabad">Ahmedabad</option>
+          <option value="Mumbai">Mumbai</option>
+          <option value="New Delhi">New Delhi</option>
+          <option value="Ludhiana">Ludhiana</option>
+          <option value="Chennai">Chennai</option>
+        </select>
+        <label for="ldDistrictSelect" data-empty="Select District" data-filled="District">Select District</label>
+        <span class="ld-caret"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7 10l5 5 5-5z"/></svg></span>
+      </div>
+
+      <div class="ld-float-field ld-after-company-field" id="ldCourtNameWrap" style="display:none;">
+        <input type="text" id="ldCourtNameInput" oninput="validateLegalDocForm()">
+        <label for="ldCourtNameInput" data-empty="Enter Court Name" data-filled="Court Name">Enter Court Name</label>
+      </div>
+
+      <div class="ld-float-field ld-after-company-field" id="ldCourtNoWrap" style="display:none;">
+        <input type="text" id="ldCourtNoInput" oninput="validateLegalDocForm()">
+        <label for="ldCourtNoInput" data-empty="Enter Court No." data-filled="Court No.">Enter Court No.</label>
+      </div>
+
+      <div class="ld-float-field ld-after-company-field" id="ldJudgeNameWrap" style="display:none;">
+        <input type="text" id="ldJudgeNameInput" oninput="validateLegalDocForm()">
+        <label for="ldJudgeNameInput" data-empty="Enter Judge Name" data-filled="Judge Name">Enter Judge Name</label>
+      </div>
+
+      <div class="ld-float-field ld-after-company-field" id="ldLastHearingDateWrap" style="display:none;">
+        <input type="date" id="ldLastHearingDateInput" onchange="validateLegalDocForm()" oninput="validateLegalDocForm()">
+        <label for="ldLastHearingDateInput" data-empty="Select Last Hearing Date" data-filled="Last Hearing Date">Select Last Hearing Date</label>
+      </div>
+
+      <div class="ld-float-field ld-after-company-field" id="ldNextHearingDateWrap" style="display:none;">
+        <input type="date" id="ldNextHearingDateInput" onchange="validateLegalDocForm()" oninput="validateLegalDocForm()">
+        <label for="ldNextHearingDateInput" data-empty="Select Next Hearing Date" data-filled="Next Hearing Date">Select Next Hearing Date</label>
+      </div>
+
+      <div class="ld-float-field ld-after-company-field" id="ldPetAdvWrap" style="display:none;">
+        <input type="text" id="ldPetAdvInput" oninput="validateLegalDocForm()">
+        <label for="ldPetAdvInput" data-empty="Enter Petitioner Advocate's Name" data-filled="Petitioner Advocate's Name">Enter Petitioner Advocate's Name</label>
+      </div>
+
+      <div class="ld-float-field ld-after-company-field" id="ldRespAdvWrap" style="display:none;">
+        <input type="text" id="ldRespAdvInput" oninput="validateLegalDocForm()">
+        <label for="ldRespAdvInput" data-empty="Enter Respondent Advocate" data-filled="Respondent Advocate">Enter Respondent Advocate</label>
+      </div>
+
+      <div class="ld-float-field ld-after-company-field" id="ldFinLiabWrap" style="display:none;">
+        <input type="text" id="ldFinLiabInput" oninput="validateLegalDocForm()">
+        <label for="ldFinLiabInput" data-empty="Enter Financial Liability" data-filled="Financial Liability">Enter Financial Liability</label>
+      </div>
+
+      <div class="ld-float-field ld-after-company-field" id="ldPendFilingWrap" style="display:none;">
+        <input type="text" id="ldPendFilingInput" oninput="validateLegalDocForm()">
+        <label for="ldPendFilingInput" data-empty="Enter Pending Amount at Case Filing" data-filled="Pending Amount at Case Filing">Enter Pending Amount at Case Filing</label>
+      </div>
+
+      <div class="ld-float-field ld-after-company-field" id="ldPendNowWrap" style="display:none;">
+        <input type="text" id="ldPendNowInput" oninput="validateLegalDocForm()">
+        <label for="ldPendNowInput" data-empty="Enter Pending Amount as of now" data-filled="Pending Amount as of now">Enter Pending Amount as of now</label>
+      </div>
+
+      <div class="ld-float-field ld-after-company-field" id="ldActionTakenWrap" style="display:none;">
+        <input type="text" id="ldActionTakenInput" oninput="validateLegalDocForm()">
+        <label for="ldActionTakenInput" data-empty="Enter Action Taken From Us" data-filled="Action Taken From Us">Enter Action Taken From Us</label>
+      </div>
+
+      <div class="ld-float-field ld-after-company-field" id="ldDocReceivedFromWrap" style="display:none;">
+        <select id="ldDocReceivedFromSelect" onchange="validateLegalDocForm()">
+          <option value=""></option>
+          <option value="Court">Court</option>
+          <option value="User">User</option>
+          <option value="Advocate">Advocate</option>
+          <option value="Police">Police</option>
+          <option value="Other">Other</option>
+        </select>
+        <label for="ldDocReceivedFromSelect" data-empty="Select Doc. Received From" data-filled="Doc. Received From">Select Doc. Received From</label>
+        <span class="ld-caret"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7 10l5 5 5-5z"/></svg></span>
+      </div>
+
+      <!-- Upload File Dropzone -->
+      <div id="ldUploadDropzone" class="ld-upload-dropzone" onclick="triggerLegalDocPdfPicker()"
+        ondragover="event.preventDefault(); this.style.background='#F1F5F9';"
+        ondragleave="this.style.background='';"
+        ondrop="handleLegalDocPdfDrop(event)">
+        <input type="file" id="ldPdfInput" accept=".pdf,application/pdf" style="display:none;" onchange="handleLegalDocPdfSelect(this.files[0])">
+        <div id="ldUploadEmptyState" style="display:flex; flex-direction:column; align-items:center; gap:6px;">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="#9CA3AF"><path d="M19.35 10.04A7.49 7.49 0 0 0 12 4C9.11 4 6.6 5.64 5.35 8.04A5.994 5.994 0 0 0 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM14 13v4h-4v-4H7l5-5 5 5h-3z"/></svg>
+          <div style="font-size:13.5px; font-weight:700; color:#1E293B;">Upload File</div>
+          <div style="font-size:11.5px; color:#64748B;">Valid format: Pdf</div>
+        </div>
+        <div id="ldUploadFileState" style="display:none; align-items:center; justify-content:space-between; width:100%;">
+          <span style="display:inline-flex; align-items:center; gap:10px; font-size:13px; color:#334155; font-weight:500;">
+            <span style="background:#EF4444; color:#FFFFFF; font-size:9px; font-weight:800; padding:3px 6px; border-radius:4px;">PDF</span>
+            <span id="ldUploadedFileName">Document.pdf</span>
+          </span>
+          <button type="button" onclick="clearLegalDocPdf(event)" title="Remove file"
+            style="width:22px; height:22px; border-radius:9999px; border:none; background:#CBD5E1; color:#475569; font-size:11px; font-weight:700; cursor:pointer;">✕</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal Footer -->
+    <div style="display:flex; justify-content:flex-end; align-items:center; gap:12px; margin-top:22px;">
+      <button type="button" onclick="closeLegalDocModal()"
+        style="min-width:96px; height:40px; padding:0 22px; border-radius:7px; border:1px solid #203275; background:#FFFFFF; color:#203275; font-size:13px; font-weight:600; cursor:pointer;">
+        Cancel
+      </button>
+      <button type="button" id="ldSubmitBtn" class="ld-submit-btn" onclick="submitLegalDocUpload()" disabled>
+        Submit
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- CONFIRMATION MODAL FOR ADD LEGAL DOCUMENT -->
+<div class="modal-overlay" id="legalDocConfirmModal" style="z-index:10050;" onclick="if(event.target===this)closeLegalDocConfirmModal()">
+  <div class="ld-confirm-dialog">
+    <h3 style="margin:0 0 8px 0; font-size:19px; font-weight:700; color:#203275;">Confirmation</h3>
+    <p style="margin:0 0 24px 0; font-size:13.5px; color:#6B7280;">Are you sure want to Add new Document?</p>
+    <div style="display:flex; justify-content:flex-end; align-items:center; gap:12px;">
+      <button type="button" id="ldConfirmNoBtn" onclick="closeLegalDocConfirmModal()"
+        style="min-width:96px; height:40px; padding:0 22px; border-radius:7px; border:1px solid #203275; background:#FFFFFF; color:#203275; font-size:13px; font-weight:600; cursor:pointer;">
+        No
+      </button>
+      <button type="button" id="ldConfirmYesBtn" onclick="confirmLegalDocUpload()"
+        style="min-width:96px; height:40px; padding:0 22px; border-radius:7px; border:none; background:#203275; color:#FFFFFF; font-size:13px; font-weight:600; cursor:pointer;">
+        Yes
       </button>
     </div>
   </div>
@@ -7018,7 +7593,7 @@
 <script>
   // Customer database for synthetic simulation
   const CUSTOMER_DIRECTORY = {
-    'Shah Rukh Khan': {
+    'Shah Rukh Shaikh': {
       phone: '+91 ********11',
       email: 'sh******@example.com',
       loanId: '884701',
@@ -7030,11 +7605,11 @@
       pan: '******234K',
       aadhaar: '**** **** 9501',
       aadhaarReal: '**** **** 9501',
-      spouse: 'Alia Bhatt',
-      agent: 'Sandra Bullock',
+      spouse: 'Alia Joshi',
+      agent: 'Sandra Jennings',
       initials: 'AS'
     },
-    'Deepika Padukone': {
+    'Deepika Kulkarni': {
       phone: '+91 ********09',
       email: 'de******@example.com',
       loanId: '663412',
@@ -7046,11 +7621,11 @@
       pan: '******678M',
       aadhaar: '**** **** 4421',
       aadhaarReal: '**** **** 4421',
-      spouse: 'Salman Khan',
-      agent: 'Will Smith',
+      spouse: 'Salman Pathan',
+      agent: 'Will Fletcher',
       initials: 'SP'
     },
-    'Hrithik Roshan': {
+    'Hrithik Bansal': {
       phone: '+91 ********56',
       email: 'hr******@example.com',
       loanId: '551209',
@@ -7062,14 +7637,14 @@
       pan: '******912L',
       aadhaar: '**** **** 7712',
       aadhaarReal: '**** **** 7712',
-      spouse: 'Kareena Kapoor',
-      agent: 'Sandra Bullock',
+      spouse: 'Kareena Oberoi',
+      agent: 'Sandra Jennings',
       initials: 'VM'
     }
   };
 
   let currentAadhaarMasked = true;
-  let activeCustomerKey = 'Shah Rukh Khan';
+  let activeCustomerKey = 'Shah Rukh Shaikh';
 
   // Subtab switching
   function switchCustomerTab(tabName) {
@@ -7103,7 +7678,7 @@
 
   // Aadhaar Toggle
   function toggleAadhaar() {
-    const cust = CUSTOMER_DIRECTORY[activeCustomerKey] || CUSTOMER_DIRECTORY['Shah Rukh Khan'];
+    const cust = CUSTOMER_DIRECTORY[activeCustomerKey] || CUSTOMER_DIRECTORY['Shah Rukh Shaikh'];
     currentAadhaarMasked = !currentAadhaarMasked;
     document.getElementById('aadhaarDisplay').textContent = currentAadhaarMasked ? cust.aadhaar : cust.aadhaarReal;
   }
@@ -7226,7 +7801,7 @@
   // Initialization
   window.addEventListener('DOMContentLoaded', () => {
     const params = new URLSearchParams(window.location.search);
-    const customerParam = params.get('customer') || 'Shah Rukh Khan';
+    const customerParam = params.get('customer') || 'Shah Rukh Shaikh';
     activeCustomerKey = customerParam;
 
     const data = CUSTOMER_DIRECTORY[customerParam] || {
@@ -7241,8 +7816,8 @@
       pan: '******234K',
       aadhaar: '**** **** 9501',
       aadhaarReal: '**** **** 9501',
-      spouse: 'Alia Bhatt',
-      agent: 'Sandra Bullock',
+      spouse: 'Alia Joshi',
+      agent: 'Sandra Jennings',
       initials: customerParam.split(' ').map(n=>n[0]).join('').substring(0,2).toUpperCase()
     };
 
@@ -7263,7 +7838,7 @@
   // Incoming Call Simulated Directory
   const INCOMING_CUSTOMERS = [
     {
-      name: 'Shah Rukh Khan',
+      name: 'Shah Rukh Shaikh',
       phone: '+91 98765 01011',
       loanId: '884701',
       lang: 'English',
@@ -7273,7 +7848,7 @@
       stage: 'KYC',
       stuckReason: 'AA failed',
       timeStuck: '18 min',
-      lastCrmAgent: 'Sandra Bullock',
+      lastCrmAgent: 'Sandra Jennings',
       lastCrmTime: 'Today, 11:45 AM',
       lastFeedback: 'Customer requested OTP verification support; callback scheduled after document review.',
       callHistory: [
@@ -7284,7 +7859,7 @@
       ]
     },
     {
-      name: 'Deepika Padukone',
+      name: 'Deepika Kulkarni',
       phone: '+91 98334 11209',
       loanId: '663412',
       lang: 'Hindi',
@@ -7294,7 +7869,7 @@
       stage: 'Selfie',
       stuckReason: 'Selfie Retry Limit',
       timeStuck: '34 min',
-      lastCrmAgent: 'Will Smith',
+      lastCrmAgent: 'Will Fletcher',
       lastCrmTime: 'Today, 03:15 PM',
       lastFeedback: 'Camera permission glitch on Android 14; suggested app cache clear.',
       callHistory: [
@@ -7543,7 +8118,9 @@
 
   
   // Documents Subtab Navigation
+  let activeDocSubtab = 'loan';
   function switchDocSubtab(subtab) {
+    activeDocSubtab = subtab || 'loan';
     const tabs = ['loan', 'kyc', 'legal', 'collection'];
     tabs.forEach(t => {
       const btn = document.getElementById('subtabBtn' + t.charAt(0).toUpperCase() + t.slice(1) + 'Doc');
@@ -7556,9 +8133,21 @@
     const activePanel = document.getElementById('subpanel' + subtab.charAt(0).toUpperCase() + subtab.slice(1) + 'Doc');
     if (activeBtn) activeBtn.classList.add('active');
     if (activePanel) activePanel.style.display = 'block';
+
+    const typeFilterWrap = document.getElementById('legalDocTypeFilterWrap');
+    if (typeFilterWrap) {
+      typeFilterWrap.style.display = (subtab === 'legal') ? 'inline-block' : 'none';
+    }
+    if (subtab === 'legal') {
+      filterLegalDocTable();
+    }
   }
 
   function searchDocTable(query) {
+    if (activeDocSubtab === 'legal') {
+      filterLegalDocTable();
+      return;
+    }
     const q = query.toLowerCase();
     const rows = document.querySelectorAll('#loanDocTable tbody tr');
     rows.forEach(r => {
@@ -7567,10 +8156,405 @@
     });
   }
 
+  function filterLegalDocTable() {
+    const selectedType = document.getElementById('legalDocTypeFilter')?.value || 'Legal Against User & Other';
+    const q = (document.getElementById('docSubtabSearchInput')?.value || '').trim().toLowerCase();
+    const stdWrap = document.getElementById('legalDocTableWrap');
+    const afterWrap = document.getElementById('legalCompanyAfterTableWrap');
+    const isAfterCompany = (selectedType === 'Legal Against Our Company after case');
+
+    if (stdWrap) stdWrap.style.display = isAfterCompany ? 'none' : 'block';
+    if (afterWrap) afterWrap.style.display = isAfterCompany ? 'block' : 'none';
+
+    if (isAfterCompany) {
+      document.querySelectorAll('#legalCompanyAfterTableBody tr').forEach(r => {
+        const matchesSearch = !q || r.textContent.toLowerCase().includes(q);
+        r.style.display = matchesSearch ? '' : 'none';
+      });
+    } else {
+      document.querySelectorAll('#legalDocTableBody tr').forEach(r => {
+        const rowType = r.getAttribute('data-legal-type') || 'Legal Against User & Other';
+        const matchesType = (rowType === selectedType);
+        const matchesSearch = !q || r.textContent.toLowerCase().includes(q);
+        r.style.display = (matchesType && matchesSearch) ? '' : 'none';
+      });
+    }
+  }
+
   // Add Documents Modal Controllers
   function openAddDocModal() {
+    if (activeDocSubtab === 'legal') {
+      openLegalDocModal();
+      return;
+    }
     const m = document.getElementById('addDocModal');
     if (m) m.classList.add('active');
+  }
+
+  // Add Legal Document Modal Controllers
+  let ldUploadedPdfName = '';
+  let ldEditingRow = null;
+  const LD_LOCKED_ON_UPDATE_IDS = [
+    'ldTypeSelect', 'ldCaseSelect', 'ldCaseNumberInput',
+    'ldCnrInput', 'ldCaseFiledDateInput', 'ldStateSelect', 'ldPendFilingInput'
+  ];
+  const LEGAL_DOC_OPTIONS = {
+    'Legal Against User': {
+      'Before Legal': ['Reply To The Demand Notice', 'Reply To The Legal Notice', 'Other'],
+      'After Legal': ['Summons Reply', 'Warrant Recall Application', 'Settlement / Withdrawal Letter', 'Case Disposal Order', 'Other']
+    },
+    'Legal Against Our Company': {
+      'Before Legal': ['Legal Notice', 'Show Cause Notice', 'Other'],
+      'After Legal': ['Petition', 'Complaint Copy', 'Summons', 'Warrant', 'Intimation Letter', 'Disposal Copy']
+    },
+    'Other Legal Related Document': ['Cyber Complaint', 'Police Notice', 'RBI Ombudsman Notice', 'Advocate Vakalatnama', 'Other']
+  };
+
+  const LEGAL_DISTRICT_BY_STATE = {
+    'Gujarat': ['Ahmedabad', 'Surat', 'Vadodara', 'Rajkot'],
+    'Maharashtra': ['Mumbai', 'Pune', 'Thane', 'Nagpur'],
+    'Delhi': ['New Delhi', 'Central Delhi', 'South Delhi'],
+    'Punjab': ['Ludhiana', 'Amritsar', 'Jalandhar'],
+    'Tamil Nadu': ['Chennai', 'Coimbatore', 'Madurai'],
+    'Karnataka': ['Bengaluru', 'Mysuru', 'Mangaluru']
+  };
+
+  function syncLegalDocFloatLabels() {
+    document.querySelectorAll('#addLegalDocModal .ld-float-field').forEach(wrap => {
+      const field = wrap.querySelector('select, input');
+      if (!field) return;
+      const lbl = wrap.querySelector('label');
+      const hasVal = String(field.value || '').trim() !== '';
+      wrap.classList.toggle('has-val', hasVal);
+      if (lbl) {
+        lbl.textContent = hasVal ? (lbl.getAttribute('data-filled') || lbl.textContent) : (lbl.getAttribute('data-empty') || lbl.textContent);
+      }
+    });
+  }
+
+  function toggleAfterLegalCompanyFields(show) {
+    const dlg = document.getElementById('ldModalDialog');
+    if (dlg) dlg.classList.toggle('ld-expanded', Boolean(show));
+    document.querySelectorAll('#addLegalDocModal .ld-after-company-field').forEach(el => {
+      el.style.display = show ? 'block' : 'none';
+    });
+  }
+
+  function onLegalDocStateChange() {
+    const stateVal = document.getElementById('ldStateSelect')?.value || '';
+    const distSel = document.getElementById('ldDistrictSelect');
+    if (distSel) {
+      const opts = LEGAL_DISTRICT_BY_STATE[stateVal] || ['Ahmedabad', 'Mumbai', 'New Delhi', 'Ludhiana', 'Chennai'];
+      distSel.innerHTML = '<option value=""></option>' + opts.map(d => `<option value="${d}">${d}</option>`).join('');
+      distSel.value = '';
+    }
+    validateLegalDocForm();
+  }
+
+  function openLegalDocModal() {
+    ldEditingRow = null;
+    const m = document.getElementById('addLegalDocModal');
+    const titleEl = m?.querySelector('h3');
+    if (titleEl) titleEl.textContent = 'Add Legal Document';
+    LD_LOCKED_ON_UPDATE_IDS.forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.disabled = false;
+    });
+    const typeSel = document.getElementById('ldTypeSelect');
+    const caseSel = document.getElementById('ldCaseSelect');
+    const docSel = document.getElementById('ldDocumentSelect');
+    if (typeSel) typeSel.value = '';
+    if (caseSel) caseSel.value = '';
+    if (docSel) docSel.innerHTML = '<option value=""></option>';
+    document.getElementById('ldCaseWrap').style.display = 'none';
+    document.getElementById('ldDocumentWrap').style.display = 'none';
+    document.querySelectorAll('#addLegalDocModal .ld-after-company-field input, #addLegalDocModal .ld-after-company-field select').forEach(el => {
+      el.value = '';
+    });
+    toggleAfterLegalCompanyFields(false);
+    clearLegalDocPdf();
+    syncLegalDocFloatLabels();
+    validateLegalDocForm();
+    if (m) m.classList.add('active');
+  }
+
+  function openUpdateLegalDocModal(tr) {
+    if (!tr) return;
+    openLegalDocModal();
+    ldEditingRow = tr;
+    const m = document.getElementById('addLegalDocModal');
+    const titleEl = m?.querySelector('h3');
+    if (titleEl) titleEl.textContent = 'Update Legal Document';
+
+    document.getElementById('ldTypeSelect').value = 'Legal Against Our Company';
+    onLegalDocTypeChange();
+    document.getElementById('ldCaseSelect').value = 'After Legal';
+    onLegalDocCaseChange();
+
+    document.getElementById('ldDocumentSelect').value = tr.dataset.doc || 'Petition';
+    document.getElementById('ldCaseNumberInput').value = tr.dataset.caseNumber || '';
+    document.getElementById('ldCnrInput').value = tr.dataset.cnr || '';
+    document.getElementById('ldCaseFiledDateInput').value = tr.dataset.caseFiledDate || '';
+    document.getElementById('ldStateSelect').value = tr.dataset.state || '';
+    onLegalDocStateChange();
+    document.getElementById('ldDistrictSelect').value = tr.dataset.district || '';
+    document.getElementById('ldCourtNameInput').value = tr.dataset.courtName || '';
+    document.getElementById('ldCourtNoInput').value = tr.dataset.courtNo || '';
+    document.getElementById('ldJudgeNameInput').value = tr.dataset.judgeName || '';
+    document.getElementById('ldLastHearingDateInput').value = tr.dataset.lastHearing || '';
+    document.getElementById('ldNextHearingDateInput').value = tr.dataset.nextHearing || '';
+    document.getElementById('ldPetAdvInput').value = tr.dataset.petAdv || '';
+    document.getElementById('ldRespAdvInput').value = tr.dataset.respAdv || '';
+    document.getElementById('ldFinLiabInput').value = tr.dataset.finLiab || '';
+    document.getElementById('ldPendFilingInput').value = tr.dataset.pendFiling || '';
+    document.getElementById('ldPendNowInput').value = tr.dataset.pendNow || '';
+    document.getElementById('ldActionTakenInput').value = tr.dataset.actionTaken || '';
+    document.getElementById('ldDocReceivedFromSelect').value = tr.dataset.docReceived || '';
+
+    const pdfName = tr.dataset.pdfName || 'Document.pdf';
+    ldUploadedPdfName = pdfName;
+    document.getElementById('ldUploadedFileName').textContent = pdfName;
+    document.getElementById('ldUploadEmptyState').style.display = 'none';
+    document.getElementById('ldUploadFileState').style.display = 'flex';
+    document.getElementById('ldUploadDropzone').classList.add('has-file');
+
+    LD_LOCKED_ON_UPDATE_IDS.forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.disabled = true;
+    });
+
+    syncLegalDocFloatLabels();
+    validateLegalDocForm();
+  }
+
+  function closeLegalDocModal() {
+    const m = document.getElementById('addLegalDocModal');
+    if (m) m.classList.remove('active');
+  }
+
+  function onLegalDocTypeChange() {
+    const typeVal = document.getElementById('ldTypeSelect')?.value || '';
+    const caseWrap = document.getElementById('ldCaseWrap');
+    const caseSel = document.getElementById('ldCaseSelect');
+    const docWrap = document.getElementById('ldDocumentWrap');
+    const docSel = document.getElementById('ldDocumentSelect');
+
+    if (caseSel) caseSel.value = '';
+    if (docSel) docSel.innerHTML = '<option value=""></option>';
+
+    if (typeVal === 'Legal Against User' || typeVal === 'Legal Against Our Company') {
+      if (caseWrap) caseWrap.style.display = 'block';
+      if (docWrap) docWrap.style.display = 'block';
+    } else if (typeVal) {
+      if (caseWrap) caseWrap.style.display = 'none';
+      if (docWrap) docWrap.style.display = 'block';
+      const opts = LEGAL_DOC_OPTIONS[typeVal] || [];
+      if (docSel) {
+        docSel.innerHTML = '<option value=""></option>' + opts.map(o => `<option value="${o}">${o}</option>`).join('');
+      }
+    } else {
+      if (caseWrap) caseWrap.style.display = 'none';
+      if (docWrap) docWrap.style.display = 'none';
+    }
+    toggleAfterLegalCompanyFields(false);
+    syncLegalDocFloatLabels();
+    validateLegalDocForm();
+  }
+
+  function onLegalDocCaseChange() {
+    const typeVal = document.getElementById('ldTypeSelect')?.value || '';
+    const caseVal = document.getElementById('ldCaseSelect')?.value || '';
+    const docSel = document.getElementById('ldDocumentSelect');
+    if (!docSel) return;
+    const opts = (LEGAL_DOC_OPTIONS[typeVal] && LEGAL_DOC_OPTIONS[typeVal][caseVal]) ? LEGAL_DOC_OPTIONS[typeVal][caseVal] : [];
+    docSel.innerHTML = '<option value=""></option>' + opts.map(o => `<option value="${o}">${o}</option>`).join('');
+    docSel.value = '';
+    toggleAfterLegalCompanyFields(typeVal === 'Legal Against Our Company' && caseVal === 'After Legal');
+    syncLegalDocFloatLabels();
+    validateLegalDocForm();
+  }
+
+  function triggerLegalDocPdfPicker() {
+    const drop = document.getElementById('ldUploadDropzone');
+    if (drop && drop.classList.contains('has-file')) return;
+    const inp = document.getElementById('ldPdfInput');
+    if (inp) inp.click();
+  }
+
+  function handleLegalDocPdfDrop(ev) {
+    ev.preventDefault();
+    const drop = document.getElementById('ldUploadDropzone');
+    if (drop) drop.style.background = '';
+    const f = ev.dataTransfer && ev.dataTransfer.files && ev.dataTransfer.files[0];
+    if (f) handleLegalDocPdfSelect(f);
+  }
+
+  function handleLegalDocPdfSelect(file) {
+    if (!file) return;
+    const isPdf = (file.type === 'application/pdf') || /\.pdf$/i.test(file.name || '');
+    if (!isPdf) {
+      alert('Please select a valid PDF (.pdf) file.');
+      return;
+    }
+    ldUploadedPdfName = file.name;
+    document.getElementById('ldUploadedFileName').textContent = file.name;
+    document.getElementById('ldUploadEmptyState').style.display = 'none';
+    document.getElementById('ldUploadFileState').style.display = 'flex';
+    document.getElementById('ldUploadDropzone').classList.add('has-file');
+    validateLegalDocForm();
+  }
+
+  function clearLegalDocPdf(ev) {
+    if (ev && ev.stopPropagation) ev.stopPropagation();
+    ldUploadedPdfName = '';
+    const inp = document.getElementById('ldPdfInput');
+    const drop = document.getElementById('ldUploadDropzone');
+    const emptySt = document.getElementById('ldUploadEmptyState');
+    const fileSt = document.getElementById('ldUploadFileState');
+    if (inp) inp.value = '';
+    if (emptySt) emptySt.style.display = 'flex';
+    if (fileSt) fileSt.style.display = 'none';
+    if (drop) drop.classList.remove('has-file');
+    validateLegalDocForm();
+  }
+
+  function validateLegalDocForm() {
+    syncLegalDocFloatLabels();
+    const btn = document.getElementById('ldSubmitBtn');
+    if (btn) btn.disabled = false;
+    return true;
+  }
+
+  function submitLegalDocUpload() {
+    if (!validateLegalDocForm()) return;
+    const confirmModal = document.getElementById('legalDocConfirmModal');
+    const msgEl = confirmModal?.querySelector('p');
+    if (msgEl) {
+      msgEl.textContent = ldEditingRow ? 'Are you sure want to Update Legal Document?' : 'Are you sure want to Add new Document?';
+    }
+    if (confirmModal) confirmModal.classList.add('active');
+  }
+
+  function closeLegalDocConfirmModal() {
+    const confirmModal = document.getElementById('legalDocConfirmModal');
+    if (confirmModal) confirmModal.classList.remove('active');
+  }
+
+  function confirmLegalDocUpload() {
+    if (!validateLegalDocForm()) {
+      closeLegalDocConfirmModal();
+      return;
+    }
+    const typeVal = document.getElementById('ldTypeSelect').value || 'Legal Against User';
+    const caseVal = document.getElementById('ldCaseSelect').value || '';
+    const docVal = document.getElementById('ldDocumentSelect').value || 'Legal Document';
+
+    let mappedType = 'Legal Against User & Other';
+    if (typeVal === 'Legal Against Our Company') {
+      mappedType = (caseVal && caseVal.toLowerCase().includes('after'))
+        ? 'Legal Against Our Company after case'
+        : 'Legal Against Our Company before case';
+    }
+
+    const now = new Date();
+    const datePart = now.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+    const timePart = now.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', hour12: true });
+    const uploadedAt = `${datePart} ${timePart}`;
+    const loanId = document.querySelector('#loanPortfolioTbody tr td b')?.textContent.trim() || '1758175';
+    const safeFileName = (ldUploadedPdfName || 'Document.pdf').replace(/'/g, "\\'");
+
+    if (typeVal === 'Legal Against Our Company' && caseVal === 'After Legal') {
+      const afterTbody = document.getElementById('legalCompanyAfterTableBody');
+      const vals = {
+        doc: docVal,
+        caseNumber: document.getElementById('ldCaseNumberInput').value.trim(),
+        cnr: document.getElementById('ldCnrInput').value.trim(),
+        caseFiledDate: document.getElementById('ldCaseFiledDateInput').value,
+        state: document.getElementById('ldStateSelect').value,
+        district: document.getElementById('ldDistrictSelect').value,
+        courtName: document.getElementById('ldCourtNameInput').value.trim(),
+        courtNo: document.getElementById('ldCourtNoInput').value.trim(),
+        judgeName: document.getElementById('ldJudgeNameInput').value.trim(),
+        lastHearing: document.getElementById('ldLastHearingDateInput').value,
+        nextHearing: document.getElementById('ldNextHearingDateInput').value,
+        petAdv: document.getElementById('ldPetAdvInput').value.trim(),
+        respAdv: document.getElementById('ldRespAdvInput').value.trim(),
+        finLiab: document.getElementById('ldFinLiabInput').value.trim() || 'To be determined',
+        pendFiling: document.getElementById('ldPendFilingInput').value.trim(),
+        pendNow: document.getElementById('ldPendNowInput').value.trim(),
+        actionTaken: document.getElementById('ldActionTakenInput').value.trim() || '-',
+        docReceived: document.getElementById('ldDocReceivedFromSelect').value,
+        pdfName: ldUploadedPdfName || 'Document.pdf'
+      };
+      const filedDisplay = vals.caseFiledDate ? vals.caseFiledDate.split('-').reverse().join('-') : '-';
+      const filingYear = vals.caseFiledDate ? vals.caseFiledDate.split('-')[0] : String(now.getFullYear());
+      const lastHDisplay = vals.lastHearing ? vals.lastHearing.split('-').reverse().join('-') : '-';
+      const nextHDisplay = vals.nextHearing ? vals.nextHearing.split('-').reverse().join('-') : '-';
+
+      const row = ldEditingRow || document.createElement('tr');
+      Object.entries(vals).forEach(([k, v]) => { row.dataset[k] = v; });
+      const existingLoanId = ldEditingRow ? (ldEditingRow.cells[1]?.textContent.trim() || loanId) : loanId;
+      row.innerHTML = `
+        <td style="text-align:center;">
+          <button type="button" class="btn-table-action-sm" title="Update Legal Document" onclick="openUpdateLegalDocModal(this.closest('tr'))" style="color:#EF4444; background:none; border:none; font-size:14px;">📝</button>
+        </td>
+        <td><b>${existingLoanId}</b></td>
+        <td><b>${vals.doc}</b></td>
+        <td>pdf</td>
+        <td style="text-align:center;"><button type="button" class="btn-table-action-sm" onclick="alert('Viewing ${safeFileName}')">👁</button></td>
+        <td style="text-align:center;"><button type="button" class="btn-table-action-sm" onclick="alert('Viewing Additional Document')">👁</button></td>
+        <td>Active</td>
+        <td></td>
+        <td>Lenditt</td>
+        <td>${vals.pendFiling}</td>
+        <td>${vals.pendNow}</td>
+        <td>CR EN/17151/2024</td>
+        <td><span class="pill-status-delay">Summons</span></td>
+        <td>${vals.caseNumber}</td>
+        <td><span class="pill-status-delay">${vals.doc}</span></td>
+        <td>${vals.cnr}</td>
+        <td>${vals.state}</td>
+        <td>${vals.district}</td>
+        <td>${vals.courtName}</td>
+        <td>${vals.courtNo}</td>
+        <td>${vals.judgeName}</td>
+        <td>${filedDisplay}</td>
+        <td>${filingYear}</td>
+        <td>${lastHDisplay}</td>
+        <td>${nextHDisplay}</td>
+        <td>${vals.actionTaken}</td>
+        <td>${vals.finLiab}</td>
+        <td>${vals.petAdv}</td>
+        <td>${vals.respAdv}</td>
+        <td>${vals.docReceived}</td>
+        <td>Rahul Mehta</td>
+        <td>${uploadedAt}</td>
+      `;
+      if (!ldEditingRow && afterTbody) afterTbody.prepend(row);
+      ldEditingRow = null;
+    } else {
+      const tbody = document.getElementById('legalDocTableBody');
+      if (tbody) {
+        const tr = document.createElement('tr');
+        tr.setAttribute('data-legal-type', mappedType);
+        tr.innerHTML = `
+          <td><b>${loanId}</b></td>
+          <td>${docVal}</td>
+          <td>pdf</td>
+          <td>Rahul Mehta</td>
+          <td>${uploadedAt}</td>
+          <td style="text-align:center;"><button type="button" class="btn-table-action-sm" onclick="alert('Viewing ${safeFileName}')">👁</button></td>
+        `;
+        tbody.prepend(tr);
+      }
+    }
+
+    const typeFilter = document.getElementById('legalDocTypeFilter');
+    if (typeFilter) typeFilter.value = mappedType;
+
+    closeLegalDocConfirmModal();
+    closeLegalDocModal();
+    filterLegalDocTable();
   }
 
   function closeAddDocModal() {
@@ -7796,7 +8780,7 @@
         <td>₹0</td>
         <td>-</td>
         <td>OPERATIONS</td>
-        <td>Sandra Bullock</td>
+        <td>Sandra Jennings</td>
         <td>-</td>
       `;
       tableBody.insertBefore(newTr, tableBody.firstChild);

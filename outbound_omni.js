@@ -28,23 +28,23 @@
   ];
 
   const INITIAL_FOLLOWERS = [
-    { id: 'f1', name: 'Natalie Portman', role: 'Collections Follower', dept: 'Collections', status: 'Online', maxCapacity: 25, since: '09:30 AM · Dec 2' },
-    { id: 'f2', name: 'Matt Damon', role: 'Collections Follower', dept: 'Collections', status: 'Busy', maxCapacity: 25, since: '02:15 PM · Dec 2' },
-    { id: 'f3', name: 'Ryan Gosling', role: 'Sales CSE', dept: 'Sales', status: 'Online', maxCapacity: 25, since: '09:45 AM · Dec 2' },
-    { id: 'f4', name: 'Chris Evans', role: 'Team Leader', dept: 'Collections', status: 'Online', maxCapacity: 15, since: '10:00 AM · Dec 2' },
-    { id: 'f5', name: 'Angelina Jolie', role: 'Legal Officer', dept: 'Legal', status: 'Online', maxCapacity: 15, since: '10:30 AM · Dec 2' },
-    { id: 'f6', name: 'Robert Downey Jr.', role: 'Manager', dept: 'All', status: 'Offline', maxCapacity: 10, since: '05:00 PM · Dec 2' }
+    { id: 'f1', name: 'Natalie Parker', role: 'Collections Follower', dept: 'Collections', status: 'Online', maxCapacity: 25, since: '09:30 AM · Dec 2' },
+    { id: 'f2', name: 'Matt Callahan', role: 'Collections Follower', dept: 'Collections', status: 'Busy', maxCapacity: 25, since: '02:15 PM · Dec 2' },
+    { id: 'f3', name: 'Ryan Gallagher', role: 'Sales CSE', dept: 'Sales', status: 'Online', maxCapacity: 25, since: '09:45 AM · Dec 2' },
+    { id: 'f4', name: 'Chris Bradley', role: 'Team Leader', dept: 'Collections', status: 'Online', maxCapacity: 15, since: '10:00 AM · Dec 2' },
+    { id: 'f5', name: 'Angelina Mercer', role: 'Legal Officer', dept: 'Legal', status: 'Online', maxCapacity: 15, since: '10:30 AM · Dec 2' },
+    { id: 'f6', name: 'Robert Mercer Jr.', role: 'Manager', dept: 'All', status: 'Offline', maxCapacity: 10, since: '05:00 PM · Dec 2' }
   ];
 
   const INITIAL_TEMPLATES = [
-    { id: 'TPL-101', name: 'EMI Payment Reminder & Link', dept: 'Collections', category: 'Payment Reminder', waStatus: 'Approved', active: true, updatedBy: 'Chris Evans (TL)', body: 'Dear {{CustomerName}}, your EMI of ₹{{OverdueAmount}} for Loan {{LoanID}} is due. Pay securely here: {{PaymentLink}} - Chinmay Finlease.' },
-    { id: 'TPL-102', name: 'Part Payment Confirmation Prompt', dept: 'Collections', category: 'Payment Reminder', waStatus: 'Approved', active: true, updatedBy: 'Robert Downey Jr. (Manager)', body: 'Hello {{CustomerName}}, thank you for requesting a part payment on Loan {{LoanID}}. Use this instant payment link: {{PaymentLink}}' },
-    { id: 'TPL-103', name: 'One-Time Settlement (OTS) Approved Offer', dept: 'Collections', category: 'Settlement Offer', waStatus: 'Approved', active: true, updatedBy: 'Chris Evans (TL)', body: 'Dear {{CustomerName}}, your OTS proposal for Loan {{LoanID}} has been reviewed. Complete the approved settlement payment via {{PaymentLink}} before due date.' },
+    { id: 'TPL-101', name: 'EMI Payment Reminder & Link', dept: 'Collections', category: 'Payment Reminder', waStatus: 'Approved', active: true, updatedBy: 'Chris Bradley (TL)', body: 'Dear {{CustomerName}}, your EMI of ₹{{OverdueAmount}} for Loan {{LoanID}} is due. Pay securely here: {{PaymentLink}} - Chinmay Finlease.' },
+    { id: 'TPL-102', name: 'Part Payment Confirmation Prompt', dept: 'Collections', category: 'Payment Reminder', waStatus: 'Approved', active: true, updatedBy: 'Robert Mercer Jr. (Manager)', body: 'Hello {{CustomerName}}, thank you for requesting a part payment on Loan {{LoanID}}. Use this instant payment link: {{PaymentLink}}' },
+    { id: 'TPL-103', name: 'One-Time Settlement (OTS) Approved Offer', dept: 'Collections', category: 'Settlement Offer', waStatus: 'Approved', active: true, updatedBy: 'Chris Bradley (TL)', body: 'Dear {{CustomerName}}, your OTS proposal for Loan {{LoanID}} has been reviewed. Complete the approved settlement payment via {{PaymentLink}} before due date.' },
     { id: 'TPL-104', name: '20th-Hour Automated Check-In', dept: 'Both', category: 'Payment Reminder', waStatus: 'Approved', active: true, updatedBy: 'System (BR-15)', body: 'Hi {{CustomerName}}, checking in on your open request regarding Loan {{LoanID}}. Please reply if you need help or use {{PaymentLink}} to finish payment.' },
-    { id: 'TPL-105', name: 'Loan Closure & NOC Dispatch', dept: 'Collections', category: 'NOC / Closure', waStatus: 'Approved', active: true, updatedBy: 'Robert Downey Jr. (Manager)', body: 'Congratulations {{CustomerName}}! Loan {{LoanID}} has zero balance. Your Digital NOC will be issued within 48 working hours.' },
-    { id: 'TPL-106', name: 'Pre-Approved Sales Top-Up Offer', dept: 'Sales', category: 'Sales Follow-up', waStatus: 'Approved', active: true, updatedBy: 'Robert Downey Jr. (Manager)', body: 'Hi {{CustomerName}}, you qualify for an instant top-up loan! Reply YES to connect with your Sales CSE {{AgentName}}.' },
-    { id: 'TPL-107', name: 'Legacy Manual UPI Notice (Obsolete)', dept: 'Collections', category: 'Payment Reminder', waStatus: 'Approved', active: false, updatedBy: 'Chris Evans (TL)', body: 'Old template retired from active sending.' },
-    { id: 'TPL-108', name: 'Festive Zero-Fee Waiver Offer', dept: 'Collections', category: 'Settlement Offer', waStatus: 'Pending WhatsApp Approval', active: false, updatedBy: 'Chris Evans (TL)', body: 'Dear {{CustomerName}}, festive penalty waiver approved for Loan {{LoanID}}.' }
+    { id: 'TPL-105', name: 'Loan Closure & NOC Dispatch', dept: 'Collections', category: 'NOC / Closure', waStatus: 'Approved', active: true, updatedBy: 'Robert Mercer Jr. (Manager)', body: 'Congratulations {{CustomerName}}! Loan {{LoanID}} has zero balance. Your Digital NOC will be issued within 48 working hours.' },
+    { id: 'TPL-106', name: 'Pre-Approved Sales Top-Up Offer', dept: 'Sales', category: 'Sales Follow-up', waStatus: 'Approved', active: true, updatedBy: 'Robert Mercer Jr. (Manager)', body: 'Hi {{CustomerName}}, you qualify for an instant top-up loan! Reply YES to connect with your Sales CSE {{AgentName}}.' },
+    { id: 'TPL-107', name: 'Legacy Manual UPI Notice (Obsolete)', dept: 'Collections', category: 'Payment Reminder', waStatus: 'Approved', active: false, updatedBy: 'Chris Bradley (TL)', body: 'Old template retired from active sending.' },
+    { id: 'TPL-108', name: 'Festive Zero-Fee Waiver Offer', dept: 'Collections', category: 'Settlement Offer', waStatus: 'Pending WhatsApp Approval', active: false, updatedBy: 'Chris Bradley (TL)', body: 'Dear {{CustomerName}}, festive penalty waiver approved for Loan {{LoanID}}.' }
   ];
 
   const INITIAL_CONVERSATIONS = [
@@ -53,10 +53,10 @@
       department: 'Collections',
       waBusinessNumber: '+91 79 4800 1122',
       customerId: 'CUST-88401',
-      customerName: 'Shah Rukh Khan',
+      customerName: 'Shah Rukh Shaikh',
       mobile: '+91 98250 11001',
       registered: true,
-      assignedTo: 'Natalie Portman',
+      assignedTo: 'Natalie Parker',
       assignedRole: 'Collections Follower',
       lastMsgTime: '02/12/2026 05:42 PM',
       inactivityHours: 20,
@@ -65,12 +65,12 @@
       crm: { loanId: 'LN-902411', nbfc: 'Chinmay Finlease Ltd', product: 'Personal Loan', emiAmount: 8450, overdueAmount: 16900, dpd: 24, bucket: 'SMA-1', lastPaymentDate: '12/10/2026' },
       summary: { points: 'Customer requested split part payment due to salary delay and asked for late penalty waiver.', requests: 'Part payment link for ₹8,450; 50% penalty waiver approval.', pendingActions: 'Follower to share payment link; TL review needed for Waiver request.' },
       messages: [
-        { id: 'm1', dir: 'out', sender: 'Natalie Portman', text: 'Hello Shah Rukh ji, your Loan LN-902411 has 2 EMIs overdue (₹16,900). Please confirm when you can clear it.', time: '02/12/2026 10:15 AM', status: 'read' },
-        { id: 'm2', dir: 'in', sender: 'Shah Rukh Khan', text: 'Madam my salary got delayed. Can I do a part payment of ₹8,450 today and get penalty waiver for the late charges?', time: '02/12/2026 05:42 PM' }
+        { id: 'm1', dir: 'out', sender: 'Natalie Parker', text: 'Hello Shah Rukh ji, your Loan LN-902411 has 2 EMIs overdue (₹16,900). Please confirm when you can clear it.', time: '02/12/2026 10:15 AM', status: 'read' },
+        { id: 'm2', dir: 'in', sender: 'Shah Rukh Shaikh', text: 'Madam my salary got delayed. Can I do a part payment of ₹8,450 today and get penalty waiver for the late charges?', time: '02/12/2026 05:42 PM' }
       ],
       queries: [
-        { id: 'QRY-2041', category: 'Part Payment', status: 'Pending Action', owner: 'Natalie Portman', createdAt: '02/12/2026 05:42 PM', escalated: false, reason: 'Part payment ₹8,450 requested today', closureReason: '' },
-        { id: 'QRY-2042', category: 'Waiver', status: 'Escalated', owner: 'Chris Evans (Team Leader)', createdAt: '02/12/2026 05:42 PM', escalated: true, reason: 'Penalty waiver requires TL approval (BR-11)', closureReason: '' }
+        { id: 'QRY-2041', category: 'Part Payment', status: 'Pending Action', owner: 'Natalie Parker', createdAt: '02/12/2026 05:42 PM', escalated: false, reason: 'Part payment ₹8,450 requested today', closureReason: '' },
+        { id: 'QRY-2042', category: 'Waiver', status: 'Escalated', owner: 'Chris Bradley (Team Leader)', createdAt: '02/12/2026 05:42 PM', escalated: true, reason: 'Penalty waiver requires TL approval (BR-11)', closureReason: '' }
       ]
     },
     {
@@ -78,10 +78,10 @@
       department: 'Collections',
       waBusinessNumber: '+91 79 4800 1133',
       customerId: 'CUST-88409',
-      customerName: 'Salman Khan',
+      customerName: 'Salman Pathan',
       mobile: '+91 98250 11004',
       registered: true,
-      assignedTo: 'Natalie Portman',
+      assignedTo: 'Natalie Parker',
       assignedRole: 'Collections Follower',
       lastMsgTime: '02/12/2026 04:18 PM',
       inactivityHours: 20,
@@ -90,12 +90,12 @@
       crm: { loanId: 'LN-875320', nbfc: 'Chinmay Finlease Ltd', product: 'Instant Business Loan', emiAmount: 14200, overdueAmount: 56800, dpd: 94, bucket: 'NPA / Legal', lastPaymentDate: '19/08/2026' },
       summary: { points: 'Customer received arbitration notice and requested one-time settlement.', requests: 'Clarification on legal notice & OTS lump sum discount.', pendingActions: 'Legal Officer & Manager approval required for OTS figure.' },
       messages: [
-        { id: 'm3', dir: 'out', sender: 'Natalie Portman', text: 'Dear Salman, Loan LN-875320 is 94 DPD. Formal demand notice was dispatched. Let us resolve this amicably.', time: '02/12/2026 02:10 PM', status: 'read' },
-        { id: 'm4', dir: 'in', sender: 'Salman Khan', text: 'I received a legal notice yesterday. I want to close via one time settlement if you reduce interest.', time: '02/12/2026 04:18 PM' }
+        { id: 'm3', dir: 'out', sender: 'Natalie Parker', text: 'Dear Salman, Loan LN-875320 is 94 DPD. Formal demand notice was dispatched. Let us resolve this amicably.', time: '02/12/2026 02:10 PM', status: 'read' },
+        { id: 'm4', dir: 'in', sender: 'Salman Pathan', text: 'I received a legal notice yesterday. I want to close via one time settlement if you reduce interest.', time: '02/12/2026 04:18 PM' }
       ],
       queries: [
-        { id: 'QRY-2038', category: 'Legal', status: 'Escalated', owner: 'Angelina Jolie (Legal Officer)', createdAt: '02/12/2026 04:18 PM', escalated: true, reason: 'Legal notice query routed to Legal Officer', closureReason: '' },
-        { id: 'QRY-2039', category: 'Settlement', status: 'Escalated', owner: 'Robert Downey Jr. (Manager)', createdAt: '02/12/2026 04:18 PM', escalated: true, reason: 'OTS approval workflow triggered', closureReason: '' }
+        { id: 'QRY-2038', category: 'Legal', status: 'Escalated', owner: 'Angelina Mercer (Legal Officer)', createdAt: '02/12/2026 04:18 PM', escalated: true, reason: 'Legal notice query routed to Legal Officer', closureReason: '' },
+        { id: 'QRY-2039', category: 'Settlement', status: 'Escalated', owner: 'Robert Mercer Jr. (Manager)', createdAt: '02/12/2026 04:18 PM', escalated: true, reason: 'OTS approval workflow triggered', closureReason: '' }
       ]
     },
     {
@@ -103,10 +103,10 @@
       department: 'Collections',
       waBusinessNumber: '+91 79 4800 1122',
       customerId: 'CUST-88415',
-      customerName: 'Deepika Padukone',
+      customerName: 'Deepika Kulkarni',
       mobile: '+91 98250 11002',
       registered: true,
-      assignedTo: 'Matt Damon',
+      assignedTo: 'Matt Callahan',
       assignedRole: 'Collections Follower',
       lastMsgTime: '02/12/2026 01:05 PM',
       inactivityHours: 2,
@@ -115,12 +115,12 @@
       crm: { loanId: 'LN-910055', nbfc: 'Chinmay Finlease Ltd', product: 'Personal Loan', emiAmount: 6200, overdueAmount: 0, dpd: 0, bucket: 'Regular / Paid', lastPaymentDate: '02/12/2026' },
       summary: { points: 'Customer paid pending foreclosure amount via Razorpay link; 1hr inactivity auto-closed query.', requests: 'Digital NOC certificate for closed loan.', pendingActions: 'Auto-closed cleanly; chat history preserved if customer replies.' },
       messages: [
-        { id: 'm5', dir: 'in', sender: 'Deepika Padukone', text: 'Please share payment link for full closure and NOC.', time: '02/12/2026 11:20 AM' },
-        { id: 'm6', dir: 'out', sender: 'Matt Damon', text: 'Sure Deepika ji! Here is your secure closure link.', time: '02/12/2026 11:25 AM', status: 'read', paymentLink: { id: 'PAY-7701', amount: 18600, gateway: 'Razorpay', purpose: 'Full Loan Closure / Foreclosure', url: 'https://rzp.io/l/cfl-910055', status: 'Paid' } },
+        { id: 'm5', dir: 'in', sender: 'Deepika Kulkarni', text: 'Please share payment link for full closure and NOC.', time: '02/12/2026 11:20 AM' },
+        { id: 'm6', dir: 'out', sender: 'Matt Callahan', text: 'Sure Deepika ji! Here is your secure closure link.', time: '02/12/2026 11:25 AM', status: 'read', paymentLink: { id: 'PAY-7701', amount: 18600, gateway: 'Razorpay', purpose: 'Full Loan Closure / Foreclosure', url: 'https://rzp.io/l/cfl-910055', status: 'Paid' } },
         { id: 'm7', dir: 'auto', sender: 'System Automation', text: 'BR-16 Auto-Closure: Payment confirmed (₹18,600 via Razorpay) and 1-hour inactivity completed. Query QRY-2031 automatically closed.', time: '02/12/2026 01:05 PM' }
       ],
       queries: [
-        { id: 'QRY-2031', category: 'Closure', status: 'Auto-Closed', owner: 'Matt Damon', createdAt: '02/12/2026 11:20 AM', escalated: false, reason: 'Full foreclosure & NOC requested', closureReason: 'Payment confirmed (PAY-7701) + 1-hour inactivity completed (02/12/2026 01:05 PM)' }
+        { id: 'QRY-2031', category: 'Closure', status: 'Auto-Closed', owner: 'Matt Callahan', createdAt: '02/12/2026 11:20 AM', escalated: false, reason: 'Full foreclosure & NOC requested', closureReason: 'Payment confirmed (PAY-7701) + 1-hour inactivity completed (02/12/2026 01:05 PM)' }
       ]
     },
     {
@@ -128,10 +128,10 @@
       department: 'Collections',
       waBusinessNumber: '+91 79 4800 1122',
       customerId: 'CUST-88422',
-      customerName: 'Alia Bhatt',
+      customerName: 'Alia Joshi',
       mobile: '+91 98250 11003',
       registered: true,
-      assignedTo: 'Natalie Portman',
+      assignedTo: 'Natalie Parker',
       assignedRole: 'Collections Follower',
       lastMsgTime: '02/12/2026 03:30 PM',
       inactivityHours: 3,
@@ -140,11 +140,11 @@
       crm: { loanId: 'LN-904882', nbfc: 'Chinmay Finlease Ltd', product: 'Salary Advance Loan', emiAmount: 5500, overdueAmount: 5500, dpd: 9, bucket: 'Bucket-1', lastPaymentDate: '04/11/2026' },
       summary: { points: 'Customer requested 5-day extension until 7th salary credit and asked for statement of account.', requests: 'Extension until 07/12/2026 and SOA PDF.', pendingActions: 'Generate payment link scheduled for 07/12/2026.' },
       messages: [
-        { id: 'm8', dir: 'in', sender: 'Alia Bhatt', text: 'Can I get extension till 7th next week? Also please tell me exact balance in statement.', time: '02/12/2026 03:30 PM' }
+        { id: 'm8', dir: 'in', sender: 'Alia Joshi', text: 'Can I get extension till 7th next week? Also please tell me exact balance in statement.', time: '02/12/2026 03:30 PM' }
       ],
       queries: [
-        { id: 'QRY-2040', category: 'Extension', status: 'Open', owner: 'Natalie Portman', createdAt: '02/12/2026 03:30 PM', escalated: false, reason: 'Salary extension till 07/12/2026', closureReason: '' },
-        { id: 'QRY-2043', category: 'Queries', status: 'Open', owner: 'Natalie Portman', createdAt: '02/12/2026 03:30 PM', escalated: false, reason: 'Loan statement / balance clarification', closureReason: '' }
+        { id: 'QRY-2040', category: 'Extension', status: 'Open', owner: 'Natalie Parker', createdAt: '02/12/2026 03:30 PM', escalated: false, reason: 'Salary extension till 07/12/2026', closureReason: '' },
+        { id: 'QRY-2043', category: 'Queries', status: 'Open', owner: 'Natalie Parker', createdAt: '02/12/2026 03:30 PM', escalated: false, reason: 'Loan statement / balance clarification', closureReason: '' }
       ]
     },
     {
@@ -152,22 +152,22 @@
       department: 'Sales',
       waBusinessNumber: '+91 79 4800 2211',
       customerId: 'LEAD-44012',
-      customerName: 'Ranbir Kapoor',
+      customerName: 'Ranbir Sengupta',
       mobile: '+91 98250 22001',
       registered: true,
-      assignedTo: 'Ryan Gosling',
+      assignedTo: 'Ryan Gallagher',
       assignedRole: 'Sales CSE',
       lastMsgTime: '02/12/2026 05:10 PM',
       inactivityHours: 1,
       hour20Sent: false,
       tags: ['Queries'],
-      crm: { leadId: 'LEAD-44012', source: 'WhatsApp Top-Up Campaign', appliedAmount: 150000, eligibleLimit: 175000, stage: 'Bank Statement KYC', cseName: 'Ryan Gosling', city: 'Ahmedabad' },
-      summary: { points: 'Customer replied to Sales Top-Up campaign asking about ROI and processing fee.', requests: 'Eligibility clarification & tenure breakup.', pendingActions: 'Sales CSE Ryan Gosling to share 12-month EMI schedule.' },
+      crm: { leadId: 'LEAD-44012', source: 'WhatsApp Top-Up Campaign', appliedAmount: 150000, eligibleLimit: 175000, stage: 'Bank Statement KYC', cseName: 'Ryan Gallagher', city: 'Ahmedabad' },
+      summary: { points: 'Customer replied to Sales Top-Up campaign asking about ROI and processing fee.', requests: 'Eligibility clarification & tenure breakup.', pendingActions: 'Sales CSE Ryan Gallagher to share 12-month EMI schedule.' },
       messages: [
-        { id: 'm9', dir: 'in', sender: 'Ranbir Kapoor', text: 'Saw your pre-approved loan offer. How much EMI for ₹1.5 Lakh for 12 months?', time: '02/12/2026 05:10 PM' }
+        { id: 'm9', dir: 'in', sender: 'Ranbir Sengupta', text: 'Saw your pre-approved loan offer. How much EMI for ₹1.5 Lakh for 12 months?', time: '02/12/2026 05:10 PM' }
       ],
       queries: [
-        { id: 'QRY-2044', category: 'Queries', status: 'Open', owner: 'Ryan Gosling', createdAt: '02/12/2026 05:10 PM', escalated: false, reason: 'Sales top-up EMI & ROI inquiry (Routed from Bulk Campaign)', closureReason: '' }
+        { id: 'QRY-2044', category: 'Queries', status: 'Open', owner: 'Ryan Gallagher', createdAt: '02/12/2026 05:10 PM', escalated: false, reason: 'Sales top-up EMI & ROI inquiry (Routed from Bulk Campaign)', closureReason: '' }
       ]
     },
     {
@@ -199,24 +199,24 @@
       department: 'Collections',
       waBusinessNumber: '+91 79 4800 1133',
       customerId: 'CUST-88430',
-      customerName: 'Akshay Kumar',
+      customerName: 'Akshay Menon',
       mobile: '+91 98250 11005',
       registered: true,
-      assignedTo: 'Natalie Portman',
+      assignedTo: 'Natalie Parker',
       assignedRole: 'Collections Follower',
       lastMsgTime: '03/12/2026 11:15 AM',
       inactivityHours: 4,
       hour20Sent: false,
       tags: ['Settlement', 'Extension'],
       crm: { loanId: 'LN-908114', nbfc: 'Chinmay Finlease Ltd', product: 'Business Loan', emiAmount: 18500, overdueAmount: 55500, dpd: 68, bucket: 'SMA-2', lastPaymentDate: '25/09/2026' },
-      summary: { points: 'Customer requested 2-tranche OTS settlement and asked to extend payment window until Friday.', requests: 'OTS approval for ₹44,000; extension till 05/12/2026.', pendingActions: 'Manager Robert Downey Jr. to approve OTS offer.' },
+      summary: { points: 'Customer requested 2-tranche OTS settlement and asked to extend payment window until Friday.', requests: 'OTS approval for ₹44,000; extension till 05/12/2026.', pendingActions: 'Manager Robert Mercer Jr. to approve OTS offer.' },
       messages: [
-        { id: 'm12', dir: 'out', sender: 'Natalie Portman', text: 'Dear Akshay ji, your Loan LN-908114 has ₹55,500 overdue (68 DPD). We can evaluate a settlement plan if closed this week.', time: '03/12/2026 10:40 AM', status: 'read' },
-        { id: 'm13', dir: 'in', sender: 'Akshay Kumar', text: 'Yes please approve one time settlement for ₹44,000 and give extension till Friday to arrange funds.', time: '03/12/2026 11:15 AM' }
+        { id: 'm12', dir: 'out', sender: 'Natalie Parker', text: 'Dear Akshay ji, your Loan LN-908114 has ₹55,500 overdue (68 DPD). We can evaluate a settlement plan if closed this week.', time: '03/12/2026 10:40 AM', status: 'read' },
+        { id: 'm13', dir: 'in', sender: 'Akshay Menon', text: 'Yes please approve one time settlement for ₹44,000 and give extension till Friday to arrange funds.', time: '03/12/2026 11:15 AM' }
       ],
       queries: [
-        { id: 'QRY-2046', category: 'Settlement', status: 'Escalated', owner: 'Robert Downey Jr. (Manager)', createdAt: '03/12/2026 11:15 AM', escalated: true, reason: 'OTS proposal ₹44,000 against ₹55,500 overdue', closureReason: '' },
-        { id: 'QRY-2047', category: 'Extension', status: 'Open', owner: 'Natalie Portman', createdAt: '03/12/2026 11:15 AM', escalated: false, reason: 'Requested grace extension until Friday 05/12/2026', closureReason: '' }
+        { id: 'QRY-2046', category: 'Settlement', status: 'Escalated', owner: 'Robert Mercer Jr. (Manager)', createdAt: '03/12/2026 11:15 AM', escalated: true, reason: 'OTS proposal ₹44,000 against ₹55,500 overdue', closureReason: '' },
+        { id: 'QRY-2047', category: 'Extension', status: 'Open', owner: 'Natalie Parker', createdAt: '03/12/2026 11:15 AM', escalated: false, reason: 'Requested grace extension until Friday 05/12/2026', closureReason: '' }
       ]
     },
     {
@@ -224,23 +224,23 @@
       department: 'Collections',
       waBusinessNumber: '+91 79 4800 1122',
       customerId: 'CUST-88438',
-      customerName: 'Priyanka Chopra',
+      customerName: 'Priyanka Nair',
       mobile: '+91 98250 11006',
       registered: true,
-      assignedTo: 'Matt Damon',
+      assignedTo: 'Matt Callahan',
       assignedRole: 'Collections Follower',
       lastMsgTime: '03/12/2026 12:20 PM',
       inactivityHours: 3,
       hour20Sent: false,
       tags: ['Waiver', 'Closure'],
       crm: { loanId: 'LN-912340', nbfc: 'Chinmay Finlease Ltd', product: 'Personal Loan', emiAmount: 9800, overdueAmount: 29400, dpd: 19, bucket: 'SMA-1', lastPaymentDate: '14/10/2026' },
-      summary: { points: 'Customer wants to foreclose loan today if bounce charges are waived.', requests: '₹1,200 bounce penalty waiver & immediate full closure link.', pendingActions: 'TL Chris Evans to approve waiver; share closure link.' },
+      summary: { points: 'Customer wants to foreclose loan today if bounce charges are waived.', requests: '₹1,200 bounce penalty waiver & immediate full closure link.', pendingActions: 'TL Chris Bradley to approve waiver; share closure link.' },
       messages: [
-        { id: 'm14', dir: 'in', sender: 'Priyanka Chopra', text: 'I want full loan closure today. Please grant bounce penalty waiver of ₹1,200 and send link.', time: '03/12/2026 12:20 PM' }
+        { id: 'm14', dir: 'in', sender: 'Priyanka Nair', text: 'I want full loan closure today. Please grant bounce penalty waiver of ₹1,200 and send link.', time: '03/12/2026 12:20 PM' }
       ],
       queries: [
-        { id: 'QRY-2048', category: 'Waiver', status: 'Escalated', owner: 'Chris Evans (Team Leader)', createdAt: '03/12/2026 12:20 PM', escalated: true, reason: '₹1,200 bounce penalty waiver requested prior to foreclosure', closureReason: '' },
-        { id: 'QRY-2049', category: 'Closure', status: 'Pending Action', owner: 'Matt Damon', createdAt: '03/12/2026 12:20 PM', escalated: false, reason: 'Full foreclosure quote & NOC confirmation needed', closureReason: '' }
+        { id: 'QRY-2048', category: 'Waiver', status: 'Escalated', owner: 'Chris Bradley (Team Leader)', createdAt: '03/12/2026 12:20 PM', escalated: true, reason: '₹1,200 bounce penalty waiver requested prior to foreclosure', closureReason: '' },
+        { id: 'QRY-2049', category: 'Closure', status: 'Pending Action', owner: 'Matt Callahan', createdAt: '03/12/2026 12:20 PM', escalated: false, reason: 'Full foreclosure quote & NOC confirmation needed', closureReason: '' }
       ]
     },
     {
@@ -248,24 +248,24 @@
       department: 'Sales',
       waBusinessNumber: '+91 79 4800 2211',
       customerId: 'LEAD-44019',
-      customerName: 'Hrithik Roshan',
+      customerName: 'Hrithik Bansal',
       mobile: '+91 98250 22002',
       registered: true,
-      assignedTo: 'Ryan Gosling',
+      assignedTo: 'Ryan Gallagher',
       assignedRole: 'Sales CSE',
       lastMsgTime: '03/12/2026 01:45 PM',
       inactivityHours: 2,
       hour20Sent: false,
       tags: ['Queries', 'Part Payment'],
-      crm: { leadId: 'LEAD-44019', source: 'Pre-Approved WhatsApp Blast', appliedAmount: 300000, eligibleLimit: 350000, stage: 'Sanction & E-Sign', cseName: 'Ryan Gosling', city: 'Mumbai' },
-      summary: { points: 'Sales applicant asking about zero-fee part payment rules and sanction schedule.', requests: 'Clarification on part payment lock-in & disbursal TAT.', pendingActions: 'Sales CSE Ryan Gosling to send sanction FAQ.' },
+      crm: { leadId: 'LEAD-44019', source: 'Pre-Approved WhatsApp Blast', appliedAmount: 300000, eligibleLimit: 350000, stage: 'Sanction & E-Sign', cseName: 'Ryan Gallagher', city: 'Mumbai' },
+      summary: { points: 'Sales applicant asking about zero-fee part payment rules and sanction schedule.', requests: 'Clarification on part payment lock-in & disbursal TAT.', pendingActions: 'Sales CSE Ryan Gallagher to send sanction FAQ.' },
       messages: [
-        { id: 'm15', dir: 'out', sender: 'Ryan Gosling', text: 'Hi Hrithik ji, your ₹3,00,000 loan is sanctioned! Please review the e-sign link sent to your WhatsApp.', time: '03/12/2026 01:10 PM', status: 'read' },
-        { id: 'm16', dir: 'in', sender: 'Hrithik Roshan', text: 'Thanks! Just wanted to clarify if part payment is allowed after 3 EMIs and when funds will credit?', time: '03/12/2026 01:45 PM' }
+        { id: 'm15', dir: 'out', sender: 'Ryan Gallagher', text: 'Hi Hrithik ji, your ₹3,00,000 loan is sanctioned! Please review the e-sign link sent to your WhatsApp.', time: '03/12/2026 01:10 PM', status: 'read' },
+        { id: 'm16', dir: 'in', sender: 'Hrithik Bansal', text: 'Thanks! Just wanted to clarify if part payment is allowed after 3 EMIs and when funds will credit?', time: '03/12/2026 01:45 PM' }
       ],
       queries: [
-        { id: 'QRY-2050', category: 'Queries', status: 'Open', owner: 'Ryan Gosling', createdAt: '03/12/2026 01:45 PM', escalated: false, reason: 'Sales sanction & disbursal TAT clarification', closureReason: '' },
-        { id: 'QRY-2051', category: 'Part Payment', status: 'Open', owner: 'Ryan Gosling', createdAt: '03/12/2026 01:45 PM', escalated: false, reason: 'Pre-disbursal part payment policy inquiry', closureReason: '' }
+        { id: 'QRY-2050', category: 'Queries', status: 'Open', owner: 'Ryan Gallagher', createdAt: '03/12/2026 01:45 PM', escalated: false, reason: 'Sales sanction & disbursal TAT clarification', closureReason: '' },
+        { id: 'QRY-2051', category: 'Part Payment', status: 'Open', owner: 'Ryan Gallagher', createdAt: '03/12/2026 01:45 PM', escalated: false, reason: 'Pre-disbursal part payment policy inquiry', closureReason: '' }
       ]
     },
     {
@@ -273,24 +273,24 @@
       department: 'Collections',
       waBusinessNumber: '+91 79 4800 1133',
       customerId: 'CUST-88445',
-      customerName: 'Kareena Kapoor',
+      customerName: 'Kareena Oberoi',
       mobile: '+91 98250 11007',
       registered: true,
-      assignedTo: 'Matt Damon',
+      assignedTo: 'Matt Callahan',
       assignedRole: 'Collections Follower',
       lastMsgTime: '03/12/2026 02:35 PM',
       inactivityHours: 1,
       hour20Sent: false,
       tags: ['Legal', 'Waiver', 'Queries'],
       crm: { loanId: 'LN-899412', nbfc: 'Chinmay Finlease Ltd', product: 'Personal Loan', emiAmount: 12400, overdueAmount: 49600, dpd: 108, bucket: 'NPA / Legal', lastPaymentDate: '08/08/2026' },
-      summary: { points: 'Customer questioned arbitration notice, asked for full statement, and requested interest waiver.', requests: 'Copy of SOA, legal hold, and interest waiver.', pendingActions: 'Legal Officer Angelina Jolie & Follower Matt Damon coordinating response.' },
+      summary: { points: 'Customer questioned arbitration notice, asked for full statement, and requested interest waiver.', requests: 'Copy of SOA, legal hold, and interest waiver.', pendingActions: 'Legal Officer Angelina Mercer & Follower Matt Callahan coordinating response.' },
       messages: [
-        { id: 'm17', dir: 'in', sender: 'Kareena Kapoor', text: 'Please clarify legal arbitration email I received. Also send updated statement and check if interest waiver is possible.', time: '03/12/2026 02:35 PM' }
+        { id: 'm17', dir: 'in', sender: 'Kareena Oberoi', text: 'Please clarify legal arbitration email I received. Also send updated statement and check if interest waiver is possible.', time: '03/12/2026 02:35 PM' }
       ],
       queries: [
-        { id: 'QRY-2052', category: 'Legal', status: 'Escalated', owner: 'Angelina Jolie (Legal Officer)', createdAt: '03/12/2026 02:35 PM', escalated: true, reason: 'Arbitration notice clarification requested', closureReason: '' },
-        { id: 'QRY-2053', category: 'Waiver', status: 'Escalated', owner: 'Chris Evans (Team Leader)', createdAt: '03/12/2026 02:35 PM', escalated: true, reason: 'Overdue interest waiver evaluation', closureReason: '' },
-        { id: 'QRY-2054', category: 'Queries', status: 'Open', owner: 'Matt Damon', createdAt: '03/12/2026 02:35 PM', escalated: false, reason: 'Updated Statement of Account (SOA) requested', closureReason: '' }
+        { id: 'QRY-2052', category: 'Legal', status: 'Escalated', owner: 'Angelina Mercer (Legal Officer)', createdAt: '03/12/2026 02:35 PM', escalated: true, reason: 'Arbitration notice clarification requested', closureReason: '' },
+        { id: 'QRY-2053', category: 'Waiver', status: 'Escalated', owner: 'Chris Bradley (Team Leader)', createdAt: '03/12/2026 02:35 PM', escalated: true, reason: 'Overdue interest waiver evaluation', closureReason: '' },
+        { id: 'QRY-2054', category: 'Queries', status: 'Open', owner: 'Matt Callahan', createdAt: '03/12/2026 02:35 PM', escalated: false, reason: 'Updated Statement of Account (SOA) requested', closureReason: '' }
       ]
     },
     {
@@ -298,23 +298,23 @@
       department: 'Sales',
       waBusinessNumber: '+91 79 4800 2211',
       customerId: 'LEAD-44028',
-      customerName: 'Varun Dhawan',
+      customerName: 'Varun Sood',
       mobile: '+91 98250 22003',
       registered: true,
-      assignedTo: 'Ryan Gosling',
+      assignedTo: 'Ryan Gallagher',
       assignedRole: 'Sales CSE',
       lastMsgTime: '03/12/2026 03:10 PM',
       inactivityHours: 1,
       hour20Sent: false,
       tags: ['Extension', 'Queries'],
-      crm: { leadId: 'LEAD-44028', source: 'Website Loan Funnel', appliedAmount: 120000, eligibleLimit: 120000, stage: 'Income Docs Pending', cseName: 'Ryan Gosling', city: 'Pune' },
+      crm: { leadId: 'LEAD-44028', source: 'Website Loan Funnel', appliedAmount: 120000, eligibleLimit: 120000, stage: 'Income Docs Pending', cseName: 'Ryan Gallagher', city: 'Pune' },
       summary: { points: 'Lead asked to extend KYC document upload window by 4 days and clarified net payout.', requests: 'Upload extension & net disbursement breakdown.', pendingActions: 'Sales CSE to share fee breakup and extend link expiry.' },
       messages: [
-        { id: 'm18', dir: 'in', sender: 'Varun Dhawan', text: 'Can I get extension till Monday to upload latest bank statement? Also clarify net credited amount.', time: '03/12/2026 03:10 PM' }
+        { id: 'm18', dir: 'in', sender: 'Varun Sood', text: 'Can I get extension till Monday to upload latest bank statement? Also clarify net credited amount.', time: '03/12/2026 03:10 PM' }
       ],
       queries: [
-        { id: 'QRY-2055', category: 'Extension', status: 'Open', owner: 'Ryan Gosling', createdAt: '03/12/2026 03:10 PM', escalated: false, reason: '4-day bank statement upload extension', closureReason: '' },
-        { id: 'QRY-2056', category: 'Queries', status: 'Open', owner: 'Ryan Gosling', createdAt: '03/12/2026 03:10 PM', escalated: false, reason: 'Processing fee & net disbursement breakdown', closureReason: '' }
+        { id: 'QRY-2055', category: 'Extension', status: 'Open', owner: 'Ryan Gallagher', createdAt: '03/12/2026 03:10 PM', escalated: false, reason: '4-day bank statement upload extension', closureReason: '' },
+        { id: 'QRY-2056', category: 'Queries', status: 'Open', owner: 'Ryan Gallagher', createdAt: '03/12/2026 03:10 PM', escalated: false, reason: 'Processing fee & net disbursement breakdown', closureReason: '' }
       ]
     },
     {
@@ -322,10 +322,10 @@
       department: 'Collections',
       waBusinessNumber: '+91 79 4800 1122',
       customerId: 'CUST-88451',
-      customerName: 'Vicky Kaushal',
+      customerName: 'Vicky Mehta',
       mobile: '+91 98250 11008',
       registered: true,
-      assignedTo: 'Natalie Portman',
+      assignedTo: 'Natalie Parker',
       assignedRole: 'Collections Follower',
       lastMsgTime: '03/12/2026 03:55 PM',
       inactivityHours: 1,
@@ -334,39 +334,39 @@
       crm: { loanId: 'LN-907731', nbfc: 'Chinmay Finlease Ltd', product: 'Salary Advance Loan', emiAmount: 7200, overdueAmount: 14400, dpd: 12, bucket: 'Bucket-1', lastPaymentDate: '20/10/2026' },
       summary: { points: 'Customer received ₹5,000 part payment link and asked for updated remaining balance.', requests: 'Part payment link confirmation + remaining balance check.', pendingActions: 'Monitor PAY-7702 payment confirmation & run BR-16 auto-close.' },
       messages: [
-        { id: 'm19', dir: 'in', sender: 'Vicky Kaushal', text: 'Please share link for ₹5,000 part payment now and let me know remaining balance.', time: '03/12/2026 03:50 PM' },
-        { id: 'm20', dir: 'out', sender: 'Natalie Portman', text: 'Sure Vicky ji, here is your secure ₹5,000 part payment link. Remaining overdue will be ₹9,400.', time: '03/12/2026 03:55 PM', status: 'read', paymentLink: { id: 'PAY-7702', amount: 5000, gateway: 'Cashfree', purpose: 'Part Payment', url: 'https://cashfree.pay/cfl/ln-907731-pay-7702', status: 'Pending' } }
+        { id: 'm19', dir: 'in', sender: 'Vicky Mehta', text: 'Please share link for ₹5,000 part payment now and let me know remaining balance.', time: '03/12/2026 03:50 PM' },
+        { id: 'm20', dir: 'out', sender: 'Natalie Parker', text: 'Sure Vicky ji, here is your secure ₹5,000 part payment link. Remaining overdue will be ₹9,400.', time: '03/12/2026 03:55 PM', status: 'read', paymentLink: { id: 'PAY-7702', amount: 5000, gateway: 'Cashfree', purpose: 'Part Payment', url: 'https://cashfree.pay/cfl/ln-907731-pay-7702', status: 'Pending' } }
       ],
       queries: [
-        { id: 'QRY-2057', category: 'Part Payment', status: 'Pending Action', owner: 'Natalie Portman', createdAt: '03/12/2026 03:55 PM', escalated: false, reason: '₹5,000 part payment link PAY-7702 pending confirmation', closureReason: '' },
-        { id: 'QRY-2058', category: 'Queries', status: 'Open', owner: 'Natalie Portman', createdAt: '03/12/2026 03:55 PM', escalated: false, reason: 'Remaining loan overdue balance clarification', closureReason: '' }
+        { id: 'QRY-2057', category: 'Part Payment', status: 'Pending Action', owner: 'Natalie Parker', createdAt: '03/12/2026 03:55 PM', escalated: false, reason: '₹5,000 part payment link PAY-7702 pending confirmation', closureReason: '' },
+        { id: 'QRY-2058', category: 'Queries', status: 'Open', owner: 'Natalie Parker', createdAt: '03/12/2026 03:55 PM', escalated: false, reason: 'Remaining loan overdue balance clarification', closureReason: '' }
       ]
     }
   ];
 
   const INITIAL_CAMPAIGNS = [
-    { id: 'CMP-301', name: 'Dec SMA-1 Overdue Reminder Batch', department: 'Collections', waNumber: '+91 79 4800 1122', sentCount: 1240, delivered: 1218, replied: 86, ticketsCreatedOnSend: 0, targetCustomer: 'Shah Rukh Khan', targetFollower: 'Natalie Portman', sampleReply: 'I want to do part payment and waiver for late charges.' },
-    { id: 'CMP-302', name: 'Pre-Approved Instant Top-Up Offer', department: 'Sales', waNumber: '+91 79 4800 2211', sentCount: 850, delivered: 834, replied: 64, ticketsCreatedOnSend: 0, targetCustomer: 'Ranbir Kapoor', targetFollower: 'Ryan Gosling', sampleReply: 'Please clarify EMI schedule and loan balance eligibility.' }
+    { id: 'CMP-301', name: 'Dec SMA-1 Overdue Reminder Batch', department: 'Collections', waNumber: '+91 79 4800 1122', sentCount: 1240, delivered: 1218, replied: 86, ticketsCreatedOnSend: 0, targetCustomer: 'Shah Rukh Shaikh', targetFollower: 'Natalie Parker', sampleReply: 'I want to do part payment and waiver for late charges.' },
+    { id: 'CMP-302', name: 'Pre-Approved Instant Top-Up Offer', department: 'Sales', waNumber: '+91 79 4800 2211', sentCount: 850, delivered: 834, replied: 64, ticketsCreatedOnSend: 0, targetCustomer: 'Ranbir Sengupta', targetFollower: 'Ryan Gallagher', sampleReply: 'Please clarify EMI schedule and loan balance eligibility.' }
   ];
 
   const INITIAL_ESCALATIONS = [
-    { id: 'ESC-401', queryId: 'QRY-2042', convId: 'CONV-501', customerName: 'Shah Rukh Khan', loanId: 'LN-902411', category: 'Waiver', prevOwner: 'Natalie Portman (Collections Follower)', currentOwner: 'Chris Evans (Team Leader)', status: 'Pending Approval', reason: '50% late fee waiver requested with part payment', time: '02/12/2026 05:43 PM' },
-    { id: 'ESC-402', queryId: 'QRY-2038', convId: 'CONV-502', customerName: 'Salman Khan', loanId: 'LN-875320', category: 'Legal', prevOwner: 'Natalie Portman (Collections Follower)', currentOwner: 'Angelina Jolie (Legal Officer)', status: 'Pending Approval', reason: 'Legal arbitration notice query + OTS settlement request', time: '02/12/2026 04:20 PM' },
-    { id: 'ESC-403', queryId: 'QRY-2046', convId: 'CONV-507', customerName: 'Akshay Kumar', loanId: 'LN-908114', category: 'Settlement', prevOwner: 'Natalie Portman (Collections Follower)', currentOwner: 'Robert Downey Jr. (Manager)', status: 'Pending Approval', reason: 'OTS proposal ₹44,000 against ₹55,500 overdue', time: '03/12/2026 11:16 AM' },
-    { id: 'ESC-404', queryId: 'QRY-2048', convId: 'CONV-508', customerName: 'Priyanka Chopra', loanId: 'LN-912340', category: 'Waiver', prevOwner: 'Matt Damon (Collections Follower)', currentOwner: 'Chris Evans (Team Leader)', status: 'Pending Approval', reason: '₹1,200 bounce charge waiver prior to foreclosure', time: '03/12/2026 12:21 PM' },
-    { id: 'ESC-405', queryId: 'QRY-2052', convId: 'CONV-510', customerName: 'Kareena Kapoor', loanId: 'LN-899412', category: 'Legal', prevOwner: 'Matt Damon (Collections Follower)', currentOwner: 'Angelina Jolie (Legal Officer)', status: 'Pending Approval', reason: 'Arbitration notice clarification + interest waiver', time: '03/12/2026 02:36 PM' }
+    { id: 'ESC-401', queryId: 'QRY-2042', convId: 'CONV-501', customerName: 'Shah Rukh Shaikh', loanId: 'LN-902411', category: 'Waiver', prevOwner: 'Natalie Parker (Collections Follower)', currentOwner: 'Chris Bradley (Team Leader)', status: 'Pending Approval', reason: '50% late fee waiver requested with part payment', time: '02/12/2026 05:43 PM' },
+    { id: 'ESC-402', queryId: 'QRY-2038', convId: 'CONV-502', customerName: 'Salman Pathan', loanId: 'LN-875320', category: 'Legal', prevOwner: 'Natalie Parker (Collections Follower)', currentOwner: 'Angelina Mercer (Legal Officer)', status: 'Pending Approval', reason: 'Legal arbitration notice query + OTS settlement request', time: '02/12/2026 04:20 PM' },
+    { id: 'ESC-403', queryId: 'QRY-2046', convId: 'CONV-507', customerName: 'Akshay Menon', loanId: 'LN-908114', category: 'Settlement', prevOwner: 'Natalie Parker (Collections Follower)', currentOwner: 'Robert Mercer Jr. (Manager)', status: 'Pending Approval', reason: 'OTS proposal ₹44,000 against ₹55,500 overdue', time: '03/12/2026 11:16 AM' },
+    { id: 'ESC-404', queryId: 'QRY-2048', convId: 'CONV-508', customerName: 'Priyanka Nair', loanId: 'LN-912340', category: 'Waiver', prevOwner: 'Matt Callahan (Collections Follower)', currentOwner: 'Chris Bradley (Team Leader)', status: 'Pending Approval', reason: '₹1,200 bounce charge waiver prior to foreclosure', time: '03/12/2026 12:21 PM' },
+    { id: 'ESC-405', queryId: 'QRY-2052', convId: 'CONV-510', customerName: 'Kareena Oberoi', loanId: 'LN-899412', category: 'Legal', prevOwner: 'Matt Callahan (Collections Follower)', currentOwner: 'Angelina Mercer (Legal Officer)', status: 'Pending Approval', reason: 'Arbitration notice clarification + interest waiver', time: '03/12/2026 02:36 PM' }
   ];
 
   const INITIAL_PAYMENT_LINKS = [
-    { id: 'PAY-7701', convId: 'CONV-503', customerName: 'Deepika Padukone', loanId: 'LN-910055', amount: 18600, purpose: 'Full Loan Closure / Foreclosure', gateway: 'Razorpay', url: 'https://rzp.io/l/cfl-910055', status: 'Paid', sentBy: 'Matt Damon', time: '02/12/2026 11:25 AM' },
-    { id: 'PAY-7702', convId: 'CONV-512', customerName: 'Vicky Kaushal', loanId: 'LN-907731', amount: 5000, purpose: 'Part Payment', gateway: 'Cashfree', url: 'https://cashfree.pay/cfl/ln-907731-pay-7702', status: 'Pending', sentBy: 'Natalie Portman', time: '03/12/2026 03:55 PM' }
+    { id: 'PAY-7701', convId: 'CONV-503', customerName: 'Deepika Kulkarni', loanId: 'LN-910055', amount: 18600, purpose: 'Full Loan Closure / Foreclosure', gateway: 'Razorpay', url: 'https://rzp.io/l/cfl-910055', status: 'Paid', sentBy: 'Matt Callahan', time: '02/12/2026 11:25 AM' },
+    { id: 'PAY-7702', convId: 'CONV-512', customerName: 'Vicky Mehta', loanId: 'LN-907731', amount: 5000, purpose: 'Part Payment', gateway: 'Cashfree', url: 'https://cashfree.pay/cfl/ln-907731-pay-7702', status: 'Pending', sentBy: 'Natalie Parker', time: '03/12/2026 03:55 PM' }
   ];
 
   const INITIAL_AUDIT_LOGS = [
-    { time: '02/12/2026 05:43 PM', actor: 'Keyword Auto-Tagger', action: 'Auto-Tagged & Query Created', target: 'Shah Rukh Khan (LN-902411)', details: 'Detected [Part Payment, Waiver] -> Spawned QRY-2041 & QRY-2042 (BR-04/BR-05)' },
+    { time: '02/12/2026 05:43 PM', actor: 'Keyword Auto-Tagger', action: 'Auto-Tagged & Query Created', target: 'Shah Rukh Shaikh (LN-902411)', details: 'Detected [Part Payment, Waiver] -> Spawned QRY-2041 & QRY-2042 (BR-04/BR-05)' },
     { time: '02/12/2026 05:25 PM', actor: 'BR-02 Identity Bot', action: 'Automated Unregistered Reply', target: '+91 99881 44556', details: 'Prompted unregistered number to provide 10-digit registered mobile' },
-    { time: '02/12/2026 04:20 PM', actor: 'Natalie Portman', action: 'Escalated Query', target: 'QRY-2038 (Salman Khan)', details: 'Natalie Portman -> Angelina Jolie (Legal Officer) for Legal Notice & Settlement' },
-    { time: '02/12/2026 01:05 PM', actor: 'BR-16 Auto-Closure Engine', action: 'Auto-Closed Query', target: 'QRY-2031 (Deepika Padukone)', details: 'Payment PAY-7701 Confirmed + 1hr Inactivity Completed' }
+    { time: '02/12/2026 04:20 PM', actor: 'Natalie Parker', action: 'Escalated Query', target: 'QRY-2038 (Salman Pathan)', details: 'Natalie Parker -> Angelina Mercer (Legal Officer) for Legal Notice & Settlement' },
+    { time: '02/12/2026 01:05 PM', actor: 'BR-16 Auto-Closure Engine', action: 'Auto-Closed Query', target: 'QRY-2031 (Deepika Kulkarni)', details: 'Payment PAY-7701 Confirmed + 1hr Inactivity Completed' }
   ];
 
   class OutboundOmniApp {
@@ -398,11 +398,11 @@
 
     getRoleProfile() {
       const map = {
-        manager: { name: 'Robert Downey Jr.', label: 'Manager', allowedDepts: ['Collections', 'Sales', 'Unregistered'], canManageTemplates: true, canEditTags: true, canSeeLegal: true, canReassign: true },
-        tl: { name: 'Chris Evans', label: 'Team Leader', allowedDepts: ['Collections', 'Sales', 'Unregistered'], canManageTemplates: true, canEditTags: true, canSeeLegal: true, canReassign: true },
-        collections_follower: { name: 'Natalie Portman', label: 'Collections Follower', allowedDepts: ['Collections', 'Unregistered'], canManageTemplates: false, canEditTags: false, canSeeLegal: false, canReassign: false },
-        sales_cse: { name: 'Ryan Gosling', label: 'Sales CSE', allowedDepts: ['Sales'], canManageTemplates: false, canEditTags: false, canSeeLegal: false, canReassign: false },
-        legal_officer: { name: 'Angelina Jolie', label: 'Legal Officer', allowedDepts: ['Collections'], legalOnly: true, canManageTemplates: false, canEditTags: true, canSeeLegal: true, canReassign: true }
+        manager: { name: 'Robert Mercer Jr.', label: 'Manager', allowedDepts: ['Collections', 'Sales', 'Unregistered'], canManageTemplates: true, canEditTags: true, canSeeLegal: true, canReassign: true },
+        tl: { name: 'Chris Bradley', label: 'Team Leader', allowedDepts: ['Collections', 'Sales', 'Unregistered'], canManageTemplates: true, canEditTags: true, canSeeLegal: true, canReassign: true },
+        collections_follower: { name: 'Natalie Parker', label: 'Collections Follower', allowedDepts: ['Collections', 'Unregistered'], canManageTemplates: false, canEditTags: false, canSeeLegal: false, canReassign: false },
+        sales_cse: { name: 'Ryan Gallagher', label: 'Sales CSE', allowedDepts: ['Sales'], canManageTemplates: false, canEditTags: false, canSeeLegal: false, canReassign: false },
+        legal_officer: { name: 'Angelina Mercer', label: 'Legal Officer', allowedDepts: ['Collections'], legalOnly: true, canManageTemplates: false, canEditTags: true, canSeeLegal: true, canReassign: true }
       };
       return map[this.currentRole] || map.manager;
     }
@@ -1347,7 +1347,7 @@
         } else if (!openMatch) {
           const newQid = `QRY-${Math.floor(2100 + Math.random() * 800)}`;
           const autoEsc = (cat === 'Settlement' || cat === 'Waiver' || cat === 'Legal');
-          const owner = cat === 'Legal' ? 'Angelina Jolie (Legal Officer)' : (cat === 'Settlement' || cat === 'Waiver') ? 'Chris Evans (Team Leader)' : conv.assignedTo;
+          const owner = cat === 'Legal' ? 'Angelina Mercer (Legal Officer)' : (cat === 'Settlement' || cat === 'Waiver') ? 'Chris Bradley (Team Leader)' : conv.assignedTo;
 
           conv.queries.push({
             id: newQid, category: cat, status: autoEsc ? 'Escalated' : 'Open', owner,
