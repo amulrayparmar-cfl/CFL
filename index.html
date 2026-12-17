@@ -1,11 +1,10 @@
-bmitted
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Omni channel · Customer Service Console</title>
+  <title>LMS</title>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.4/chart.umd.min.js"></script>
   <script src="https://unpkg.com/lucide@latest"></script>
   <!-- OCR & PDF Extraction Engines -->
@@ -18,7 +17,6 @@ bmitted
     window.toggleSidebarPanel = function () {
       var outer = document.getElementById('app-outer');
       var arrowPath = document.getElementById('topHeaderNavArrowPath');
-      var brandText = document.getElementById('topBrandText');
       var tooltip = document.getElementById('railFloatingTooltip');
       if (tooltip) {
         tooltip.classList.remove('visible');
@@ -31,9 +29,6 @@ bmitted
 
       if (arrowPath) {
         arrowPath.setAttribute('d', isExpanded ? 'm15 18-6-6 6-6' : 'm9 18 6-6-6-6');
-      }
-      if (brandText) {
-        brandText.style.display = isExpanded ? 'flex' : 'none';
       }
       try {
         localStorage.setItem('sidebarExpanded', isExpanded ? 'true' : 'false');
@@ -53,11 +48,9 @@ bmitted
           document.addEventListener('DOMContentLoaded', function () {
             var outer = document.getElementById('app-outer');
             var arrowPath = document.getElementById('topHeaderNavArrowPath');
-            var brandText = document.getElementById('topBrandText');
             if (outer) outer.classList.add('sidebar-expanded');
             document.body.classList.add('sidebar-expanded');
             if (arrowPath) arrowPath.setAttribute('d', 'm15 18-6-6 6-6');
-            if (brandText) brandText.style.display = 'flex';
           });
         }
       } catch (e) { }
@@ -79,12 +72,6 @@ bmitted
           <div class="brand" style="display: flex; align-items: center; gap: 8px;">
             <img src="https://static.wixstatic.com/media/8c15c6_7cf08434d39e4492a55322f12f3f7a4d~mv2.png" height="28"
               alt="logo" style="display: block;">
-            <div id="topBrandText" class="brand-text-expanded"
-              style="display: none; flex-direction: column; line-height: 1.1;">
-              <span style="font-weight: 800; font-size: 13px; color: #1E293B; letter-spacing: 0.5px;">CHINMAY</span>
-              <span style="font-size: 8.5px; color: #64748B; font-weight: 600; letter-spacing: 0.5px;">FINLEASE
-                LIMITED</span>
-            </div>
           </div>
         </a>
         <button class="chevron-circle-btn" id="topHeaderNavBtn" onclick="toggleSidebarPanel()"
@@ -4865,10 +4852,20 @@ bmitted
 
               <!-- Action Bar right above table -->
               <div class="ins-dash-header" style="padding: 16px 20px; border-bottom: 1px solid #E2E8F0;">
-                <div class="ins-title-group">
+                <div class="ins-title-group" style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap;">
                   <h2 style="font-size: 15px; font-weight: 700; color: #0F172A; margin: 0;">
                     Insurance Refund Tracker
                   </h2>
+                  <div style="display: inline-flex; align-items: center; gap: 2px; background: #F1F5F9; border: 1px solid #E2E8F0; border-radius: 8px; padding: 3px;">
+                    <button type="button" id="insSubtabBtn-requests" onclick="switchInsSubtab('requests')"
+                      style="border: none; background: #0F172A; color: #FFFFFF; font-size: 12px; font-weight: 600; padding: 5px 12px; border-radius: 6px; cursor: pointer; transition: all 0.15s;">
+                      Refund Requests
+                    </button>
+                    <button type="button" id="insSubtabBtn-report" onclick="switchInsSubtab('report')"
+                      style="border: none; background: transparent; color: #475569; font-size: 12px; font-weight: 600; padding: 5px 12px; border-radius: 6px; cursor: pointer; transition: all 0.15s;">
+                      Insurance Refund Report
+                    </button>
+                  </div>
                 </div>
 
                 <!-- Top Actions (Right-aligned in header row) -->
@@ -4968,7 +4965,7 @@ bmitted
               </div>
 
               <!-- Complete 21-Column Tabular Summary Responsive Table (Figma Images 2, 3, 4) -->
-              <div class="ins-table-wrap">
+              <div class="ins-table-wrap" id="insTableWrapRequests">
                 <table class="ins-table">
                   <thead>
                     <tr>
@@ -5007,13 +5004,54 @@ bmitted
               </div>
 
               <!-- Table Pagination & Summary -->
-              <div class="table-footer"
+              <div class="table-footer" id="insTableFooterRequests"
                 style="padding: 12px 20px; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid #E2E8F0;">
                 <span id="insPaginationSummary" style="font-size: 12px; color: #64748B;">Showing 1 to 10 of 12
                   items</span>
                 <div class="pagination-controls" id="insPaginationControls">
                   <!-- Pagination buttons -->
                 </div>
+              </div>
+
+              <!-- Insurance Refund Report (14 Columns) -->
+              <div class="ins-table-wrap" id="insTableWrapReport" style="display: none;">
+                <table class="ins-table" id="insReportTable">
+                  <thead>
+                    <tr>
+                      <th style="min-width: 70px;">Year</th>
+                      <th style="min-width: 95px;">Month</th>
+                      <th style="min-width: 110px;">Date</th>
+                      <th style="min-width: 115px;">Loan Id</th>
+                      <th style="min-width: 130px;">Insurance Type</th>
+                      <th style="min-width: 170px;">Client's name</th>
+                      <th style="min-width: 130px;">Contact Number</th>
+                      <th style="min-width: 145px;">Cancellation Status</th>
+                      <th style="min-width: 120px;">Refund Amount</th>
+                      <th style="min-width: 220px;">Health &amp; Emi Insurance(Care) Policy No</th>
+                      <th style="min-width: 210px;">Health &amp; Emi Insurance(Care) Premium</th>
+                      <th style="min-width: 235px;">Health &amp; Emi Insurance(Care) Refund Amount</th>
+                      <th style="min-width: 215px;">Loss of job Insurance(Acko) Policy No</th>
+                      <th style="min-width: 205px;">Loss of job Insurance(Acko) Premium</th>
+                      <th style="min-width: 230px;">Loss of job Insurance(Acko) Refund Amount</th>
+                      <th style="min-width: 175px;">OPD &amp; Wellness Policy No</th>
+                      <th style="min-width: 165px;">OPD &amp; Wellness Premium</th>
+                      <th style="min-width: 195px;">OPD &amp; Wellness Refund Amount</th>
+                      <th style="min-width: 185px;">Refund Status To Chinmay</th>
+                      <th style="min-width: 225px;">Amount Refunded To Chinmay Date</th>
+                      <th style="min-width: 190px;">Refund Status To Customer</th>
+                      <th style="min-width: 230px;">Amount Refunded To Customer Date</th>
+                      <th style="min-width: 180px;">Remarks</th>
+                    </tr>
+                  </thead>
+                  <tbody id="insReportTableBody">
+                    <!-- Populated dynamically via JavaScript -->
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="table-footer" id="insTableFooterReport"
+                style="padding: 12px 20px; display: none; align-items: center; justify-content: space-between; border-top: 1px solid #E2E8F0;">
+                <span id="insReportPaginationSummary" style="font-size: 12px; color: #64748B;">Showing 0 items</span>
               </div>
             </div>
 
@@ -12664,14 +12702,12 @@ bmitted
                       data-filled="Financial Liability">Financial Liability</label>
                   </div>
                   <div class="lc-float-field">
-                    <input type="text" id="lcAddPetitionerAdvocate" placeholder=" "
-                      oninput="validateAddLegalCoForm()">
+                    <input type="text" id="lcAddPetitionerAdvocate" placeholder=" " oninput="validateAddLegalCoForm()">
                     <label for="lcAddPetitionerAdvocate" data-empty="Enter Petitioner Advocate's Name"
                       data-filled="Petitioner Advocate's Name">Petitioner Advocate's Name</label>
                   </div>
                   <div class="lc-float-field">
-                    <input type="text" id="lcAddRespondentAdvocate" placeholder=" "
-                      oninput="validateAddLegalCoForm()">
+                    <input type="text" id="lcAddRespondentAdvocate" placeholder=" " oninput="validateAddLegalCoForm()">
                     <label for="lcAddRespondentAdvocate" data-empty="Enter Respondent Advocate"
                       data-filled="Respondent Advocate">Respondent Advocate</label>
                   </div>
@@ -14529,6 +14565,8 @@ bmitted
                   Insurance type</th>
                 <th style="padding: 12px 14px; font-size: 12px; font-weight: 700; color: #0F172A; width: 160px;">Policy
                   no</th>
+                <th style="padding: 12px 14px; font-size: 12px; font-weight: 700; color: #0F172A; width: 135px;">Insurance
+                  Premium Amount</th>
                 <th style="padding: 12px 14px; font-size: 12px; font-weight: 700; color: #0F172A; width: 110px;">Refund
                   Amount</th>
                 <th style="padding: 12px 14px; font-size: 12px; font-weight: 700; color: #0F172A; width: 200px;">Refund
@@ -14562,6 +14600,10 @@ bmitted
                       <i data-lucide="eye" style="width: 14px; height: 14px; color: #2563EB;"></i>
                     </button>
                   </div>
+                </td>
+                <td style="padding: 10px 14px;">
+                  <input type="text" id="mgrPrem_care" readonly value="0"
+                    style="width: 100%; height: 34px; border: 1px solid #E2E8F0; border-radius: 6px; padding: 0 10px; font-size: 12px; color: #475569; background: #F8FAFC; box-sizing: border-box;">
                 </td>
                 <td style="padding: 10px 14px;">
                   <input type="text" id="mgrRefund_care" readonly value="0"
@@ -14626,6 +14668,10 @@ bmitted
                   </div>
                 </td>
                 <td style="padding: 10px 14px;">
+                  <input type="text" id="mgrPrem_acko" readonly value="4800"
+                    style="width: 100%; height: 34px; border: 1px solid #E2E8F0; border-radius: 6px; padding: 0 10px; font-size: 12px; color: #475569; background: #F8FAFC; box-sizing: border-box;">
+                </td>
+                <td style="padding: 10px 14px;">
                   <input type="text" id="mgrRefund_acko" readonly value="4800"
                     style="width: 100%; height: 34px; border: 1px solid #E2E8F0; border-radius: 6px; padding: 0 10px; font-size: 12px; color: #0F172A; background: #FFFFFF; box-sizing: border-box;">
                 </td>
@@ -14687,6 +14733,10 @@ bmitted
                       <i data-lucide="eye" style="width: 14px; height: 14px; color: #2563EB;"></i>
                     </button>
                   </div>
+                </td>
+                <td style="padding: 10px 14px;">
+                  <input type="text" id="mgrPrem_opd" readonly value="0"
+                    style="width: 100%; height: 34px; border: 1px solid #E2E8F0; border-radius: 6px; padding: 0 10px; font-size: 12px; color: #475569; background: #F8FAFC; box-sizing: border-box;">
                 </td>
                 <td style="padding: 10px 14px;">
                   <input type="text" id="mgrRefund_opd" readonly value="0"
@@ -14894,6 +14944,8 @@ bmitted
                   Insurance type</th>
                 <th style="padding: 12px 14px; font-size: 12px; font-weight: 700; color: #0F172A; width: 140px;">Policy
                   no</th>
+                <th style="padding: 12px 14px; font-size: 12px; font-weight: 700; color: #0F172A; width: 135px;">Insurance
+                  Premium Amount</th>
                 <th style="padding: 12px 14px; font-size: 12px; font-weight: 700; color: #0F172A; width: 110px;">Refund
                   Amount</th>
                 <th style="padding: 12px 14px; font-size: 12px; font-weight: 700; color: #0F172A; width: 180px;">Refund
@@ -14922,6 +14974,9 @@ bmitted
                       <i data-lucide="eye" style="width: 13px; height: 13px; color: #2563EB;"></i>
                     </button>
                   </div>
+                </td>
+                <td style="padding: 10px 14px; font-size: 12.5px; color: #475569;">
+                  3,500
                 </td>
                 <td style="padding: 10px 14px; font-size: 12.5px; font-weight: 600; color: #0F172A;">
                   3,500
@@ -18283,7 +18338,8 @@ bmitted
               style="font-size: 11.5px; color: #475569; margin-bottom: 8px; line-height: 1.6; background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 6px; padding: 10px;">
               <div><strong>From:</strong> <code>admin@chinmayfinlease.com</code> (Authorized Corporate Sender)</div>
               <div><strong>To:</strong> <code>airtelcorporate.support@airtel.com</code>,
-                <code>corporatecare.gujarat@airtel.com</code></div>
+                <code>corporatecare.gujarat@airtel.com</code>
+              </div>
               <div><strong>Subject:</strong> <span id="airtelEmailSubject">Request for Immediate Deactivation of
                   Corporate SIM</span></div>
             </div>
@@ -19633,7 +19689,8 @@ bmitted
                 <div class="ct-m-opt-item" onclick="selectModalOption('ctMaker', 'HR', 'HR')"><span>HR</span></div>
                 <div class="ct-m-opt-item" onclick="selectModalOption('ctMaker', 'Paul Jensen', 'Paul Jensen')">
                   <span>Meet
-                    Shah</span></div>
+                    Shah</span>
+                </div>
                 <div class="ct-m-opt-item" onclick="selectModalOption('ctMaker', 'testing admin', 'testing admin')">
                   <span>testing admin</span>
                 </div>

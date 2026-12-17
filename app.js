@@ -15202,7 +15202,11 @@
     function handleInsuranceSearch(q) {
       insSearchQuery = q.trim().toLowerCase();
       insCurrentPage = 1;
-      renderInsuranceTable();
+      if (activeInsSubtab === 'report') {
+        renderInsuranceRefundReport();
+      } else {
+        renderInsuranceTable();
+      }
     }
 
     function handleCompGlobalSearch(val) {
@@ -16320,6 +16324,7 @@
           }
           activeReqPolicies[k] = {
             policy: p.policy || p.policyNumber || defaultPolicies[k],
+            prem: parseFloat(p.prem || p.premiumAmount || p.premium) || parseFloat(p.amount) || 3500,
             amount: parseFloat(p.amount) || parseFloat(p.prem) || 3500,
             proof: p.proof || req.policyNumber || req.proofDoc || 'proof.pdf',
             remarks: p.remarks || req.remarks || 'Customer requested cancellation.'
@@ -16328,9 +16333,9 @@
       } else if (req.loanId === '114408' && req.customerName === 'Aditya Verma' && req.amount === 10500) {
         // Multi-policy sample from Figma Image 3
         activeReqPolicies = {
-          care: { policy: 'CARE-HL-0000-01', amount: 3500, proof: 'ACK-LP-1144-08', remarks: req.remarks || 'Customer requested cancellation 2 days.' },
-          acko: { policy: 'ACK-LP-0000-01', amount: 3500, proof: 'ACK-LP-1144-08', remarks: req.remarks || 'Customer requested cancellation 2 days.' },
-          opd: { policy: 'OPD-WEL-0000-01', amount: 3500, proof: 'ACK-LP-1144-08', remarks: req.remarks || 'Customer requested cancellation 2 days.' }
+          care: { policy: 'CARE-HL-0000-01', prem: 3500, amount: 3500, proof: 'ACK-LP-1144-08', remarks: req.remarks || 'Customer requested cancellation 2 days.' },
+          acko: { policy: 'ACK-LP-0000-01', prem: 3500, amount: 3500, proof: 'ACK-LP-1144-08', remarks: req.remarks || 'Customer requested cancellation 2 days.' },
+          opd: { policy: 'OPD-WEL-0000-01', prem: 3500, amount: 3500, proof: 'ACK-LP-1144-08', remarks: req.remarks || 'Customer requested cancellation 2 days.' }
         };
       } else {
         // Single policy request from table: determine which category it is
@@ -16347,6 +16352,7 @@
 
         activeReqPolicies[targetKey] = {
           policy: req.policyNumber || defaultPolicies[targetKey],
+          prem: parseFloat(req.premiumAmount || req.prem || req.amount) || 3500,
           amount: parseFloat(req.amount) || 3500,
           proof: req.policyNumber || req.proofDoc || 'proof.pdf',
           remarks: req.remarks || 'Customer requested cancellation.'
@@ -16357,6 +16363,7 @@
         const row = document.getElementById(`mgrGridRow_${k}`);
         const check = document.getElementById(`mgrCheck_${k}`);
         const pol = document.getElementById(`mgrPolicy_${k}`);
+        const premEl = document.getElementById(`mgrPrem_${k}`);
         const ref = document.getElementById(`mgrRefund_${k}`);
         const proofText = document.getElementById(`mgrProofText_${k}`);
         const rem = document.getElementById(`mgrRemarks_${k}`);
@@ -16367,6 +16374,7 @@
           if (row) row.style.display = '';
           if (check) { check.checked = true; check.disabled = true; }
           if (pol) pol.value = item.policy;
+          if (premEl) premEl.value = item.prem !== undefined ? item.prem : item.amount;
           if (ref) ref.value = item.amount;
           if (proofText) proofText.textContent = item.proof;
           if (rem) rem.value = item.remarks;
@@ -16845,6 +16853,7 @@
         tbody.innerHTML = activePolicies.map((p, idx) => {
           const typeName = p.type || 'OPD & Wellness';
           const polNo = p.policyNumber || p.policy || 'ACK-LP-1144-08';
+          const premAmt = (p.prem || p.premiumAmount || p.premium || req.premiumAmount || p.amount || 3500).toLocaleString('en-IN');
           const amt = (p.amount || 3500).toLocaleString('en-IN');
           const gRemark = p.legalRemarks || req.grievanceRemarks || 'Customer requested cancellation';
           const mRemark = p.mgrRemarks || req.managerRemarks || 'Customer requested cancellation';
@@ -16862,6 +16871,9 @@
                     <i data-lucide="eye" style="width: 13px; height: 13px; color: #2563EB;"></i>
                   </button>
                 </div>
+              </td>
+              <td style="padding: 10px 14px; font-size: 12.5px; color: #475569;">
+                ${premAmt}
               </td>
               <td style="padding: 10px 14px; font-size: 12.5px; font-weight: 600; color: #0F172A;">
                 ${amt}
@@ -17870,6 +17882,10 @@
 
     /* Export CSV */
     function exportInsuranceCSV() {
+      if (activeInsSubtab === 'report') {
+        exportInsuranceRefundReportCSV();
+        return;
+      }
       let csv = 'Request ID,Loan ID,Ticket ID,Customer Name,Phone,Insurance Company,Insurance Type,Policy Number,Refund Amount,Created By,Customer Request Date,Refund Process Initiated Date,Approved by,Approved Date & Time,Manager Remarks,Status,Refund proof from CFL,Refund Date & Time,Accounts Remarks,Payment Reference,Refund proof from Insurance Company\n';
       INSURANCE_REQUESTS.forEach(r => {
         const approvedByDisplay = r.approvedBy !== '—' ? r.approvedBy : (r.verifiedBy !== '—' ? r.verifiedBy : '—');
@@ -17888,10 +17904,196 @@
       showToast('Exported Insurance Cancellation Tracker to CSV.');
     }
 
+    let activeInsSubtab = 'requests';
+
+    const INSURANCE_REFUND_REPORT_BASE = [
+      { year: '2025', month: 'January', date: '10-01-2025', loanId: 'CF1393563', insuranceType: 'Both', clientName: 'Mamilla Ujwala', contactNumber: '8142020761', cancellationStatus: 'Done', refundAmount: '', carePolicyNo: 'CARE-HL-1393-01', carePremium: '2400', careRefund: '', ackoPolicyNo: 'ACK-LP-1393-02', ackoPremium: '3500', ackoRefund: '', opdPolicyNo: '', opdPremium: '', opdRefund: '', refundStatusToChinmay: '', amountRefundedToChinmayDate: '', refundStatusToCustomer: '', amountRefundedToCustomerDate: '', remarks: '' },
+      { year: '2025', month: 'January', date: '17-01-2025', loanId: 'CF1406197', insuranceType: 'Both', clientName: 'Sanjay Singh', contactNumber: '7827364260', cancellationStatus: 'Done', refundAmount: '674', carePolicyNo: 'CARE-HL-1406-01', carePremium: '420', careRefund: '420', ackoPolicyNo: 'ACK-LP-1406-02', ackoPremium: '254', ackoRefund: '254', opdPolicyNo: '', opdPremium: '', opdRefund: '', refundStatusToChinmay: 'Yes', amountRefundedToChinmayDate: '03-02-2025', refundStatusToCustomer: 'Yes', amountRefundedToCustomerDate: '04-02-2025', remarks: '' },
+      { year: '2025', month: 'January', date: '20-01-2025', loanId: 'CF1408426', insuranceType: 'Care Health', clientName: 'Ravi Mehndiratta', contactNumber: '8359693069', cancellationStatus: 'Done', refundAmount: '', carePolicyNo: 'CARE-HL-1408-01', carePremium: '2400', careRefund: '', ackoPolicyNo: '', ackoPremium: '', ackoRefund: '', opdPolicyNo: '', opdPremium: '', opdRefund: '', refundStatusToChinmay: '', amountRefundedToChinmayDate: '', refundStatusToCustomer: '', amountRefundedToCustomerDate: '', remarks: '' },
+      { year: '2025', month: 'January', date: '27-01-2025', loanId: 'CF1419790', insuranceType: 'Care Health', clientName: 'Patrana Praveen Kumar', contactNumber: '8350073646', cancellationStatus: 'Pending', refundAmount: '', carePolicyNo: 'CARE-HL-1419-01', carePremium: '2400', careRefund: '', ackoPolicyNo: '', ackoPremium: '', ackoRefund: '', opdPolicyNo: '', opdPremium: '', opdRefund: '', refundStatusToChinmay: '', amountRefundedToChinmayDate: '', refundStatusToCustomer: '', amountRefundedToCustomerDate: '', remarks: '' },
+      { year: '2025', month: 'January', date: '27-01-2025', loanId: 'CF1408227', insuranceType: 'Both', clientName: 'Santhosh G N', contactNumber: '9366892615', cancellationStatus: 'Done', refundAmount: '', carePolicyNo: 'CARE-HL-1408-02', carePremium: '2400', careRefund: '', ackoPolicyNo: 'ACK-LP-1408-03', ackoPremium: '3500', ackoRefund: '', opdPolicyNo: '', opdPremium: '', opdRefund: '', refundStatusToChinmay: '', amountRefundedToChinmayDate: '', refundStatusToCustomer: '', amountRefundedToCustomerDate: '', remarks: '' }
+    ];
+
+    function getInsuranceRefundReportRows() {
+      const monthNames = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+      const mapped = (typeof INSURANCE_REQUESTS !== 'undefined' ? INSURANCE_REQUESTS : []).map(r => {
+        const rawDate = (r.customerRequestDate || r.requestDate || '').split(',')[0].trim();
+        let year = '2026', month = 'November', dateStr = rawDate || '—';
+        const dmy = rawDate.match(/^(\d{2})-(\d{2})-(\d{4})$/);
+        const mText = rawDate.match(/^(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})/);
+        if (dmy) {
+          year = dmy[3];
+          month = monthNames[Math.max(0, parseInt(dmy[2], 10) - 1)] || '';
+        } else if (mText) {
+          year = mText[3];
+          const fullM = monthNames.find(m => m.toLowerCase().startsWith(mText[2].toLowerCase()));
+          month = fullM || mText[2];
+          const mIdx = String(monthNames.indexOf(fullM) + 1).padStart(2, '0');
+          dateStr = `${mText[1].padStart(2, '0')}-${mIdx}-${year}`;
+        }
+        const cancelStatus = (r.status === 'Refunded' || r.status === 'Pending Refund') ? 'Done' : (r.status === 'Declined' || r.status === 'Cancelled' ? r.status : 'Pending');
+        const toChinmay = (r.status === 'Refunded' || r.status === 'Pending Refund') ? 'Yes' : '';
+        const toCustomer = r.status === 'Refunded' ? 'Yes' : '';
+        const chinmayDate = toChinmay ? (r.approvedDate ? r.approvedDate.split(',')[0].trim() : dateStr) : '';
+        const custDate = (r.status === 'Refunded' && r.refundDate && r.refundDate !== '—') ? r.refundDate.split(',')[0].trim() : '';
+
+        let carePolicyNo = '', carePremium = '', careRefund = '';
+        let ackoPolicyNo = '', ackoPremium = '', ackoRefund = '';
+        let opdPolicyNo = '', opdPremium = '', opdRefund = '';
+        if (Array.isArray(r.policies) && r.policies.length > 0) {
+          r.policies.forEach(p => {
+            const pType = (p.type || p.company || '').toLowerCase();
+            const pol = p.policy || p.policyNumber || '';
+            const prem = p.prem || p.premiumAmount || p.premium || p.amount || '';
+            const ref = p.amount || '';
+            if (pType.includes('opd') || pType.includes('wellness')) {
+              opdPolicyNo = pol; opdPremium = prem ? String(prem) : ''; opdRefund = ref ? String(ref) : '';
+            } else if (pType.includes('acko') || pType.includes('protector') || pType.includes('job')) {
+              ackoPolicyNo = pol; ackoPremium = prem ? String(prem) : ''; ackoRefund = ref ? String(ref) : '';
+            } else {
+              carePolicyNo = pol; carePremium = prem ? String(prem) : ''; careRefund = ref ? String(ref) : '';
+            }
+          });
+        } else {
+          const tStr = ((r.type || '') + ' ' + (r.company || '')).toLowerCase();
+          const pol = r.policyNumber || '';
+          const prem = r.premiumAmount || r.amount || '';
+          const ref = r.amount || '';
+          if (tStr.includes('opd') || tStr.includes('wellness')) {
+            opdPolicyNo = pol; opdPremium = prem ? String(prem) : ''; opdRefund = ref ? String(ref) : '';
+          } else if (tStr.includes('acko') || tStr.includes('protector') || tStr.includes('job')) {
+            ackoPolicyNo = pol; ackoPremium = prem ? String(prem) : ''; ackoRefund = ref ? String(ref) : '';
+          } else {
+            carePolicyNo = pol; carePremium = prem ? String(prem) : ''; careRefund = ref ? String(ref) : '';
+          }
+        }
+
+        return {
+          year,
+          month,
+          date: dateStr,
+          loanId: r.loanId || '—',
+          insuranceType: r.type || r.company || '—',
+          clientName: r.customerName || '—',
+          contactNumber: r.customerPhone || '—',
+          cancellationStatus: cancelStatus,
+          refundAmount: r.amount ? String(r.amount) : '',
+          carePolicyNo, carePremium, careRefund,
+          ackoPolicyNo, ackoPremium, ackoRefund,
+          opdPolicyNo, opdPremium, opdRefund,
+          refundStatusToChinmay: toChinmay,
+          amountRefundedToChinmayDate: chinmayDate,
+          refundStatusToCustomer: toCustomer,
+          amountRefundedToCustomerDate: custDate,
+          remarks: (r.accountsRemarks && r.accountsRemarks !== '—') ? r.accountsRemarks : ((r.managerRemarks && r.managerRemarks !== '—') ? r.managerRemarks : '')
+        };
+      });
+      const allRows = [...INSURANCE_REFUND_REPORT_BASE, ...mapped];
+      if (!insSearchQuery) return allRows;
+      return allRows.filter(row => Object.values(row).some(v => String(v || '').toLowerCase().includes(insSearchQuery)));
+    }
+
+    function renderInsuranceRefundReport() {
+      const tbody = document.getElementById('insReportTableBody');
+      const summary = document.getElementById('insReportPaginationSummary');
+      if (!tbody) return;
+      const rows = getInsuranceRefundReportRows();
+      if (!rows.length) {
+        tbody.innerHTML = '<tr><td colspan="23" style="text-align:center; padding:28px; color:#64748B;">No matching Insurance Refund Report records found.</td></tr>';
+      } else {
+        tbody.innerHTML = rows.map(r => {
+          const statusColor = r.cancellationStatus === 'Done' ? '#166534; background:#DCFCE7' : (r.cancellationStatus === 'Pending' ? '#B45309; background:#FEF3C7' : '#475569; background:#F1F5F9');
+          return `
+            <tr>
+              <td>${r.year}</td>
+              <td>${r.month}</td>
+              <td>${r.date}</td>
+              <td><b>${r.loanId}</b></td>
+              <td>${r.insuranceType}</td>
+              <td>${r.clientName}</td>
+              <td>${r.contactNumber}</td>
+              <td><span style="display:inline-block; padding:2px 8px; border-radius:9999px; font-size:11px; font-weight:600; color:${statusColor};">${r.cancellationStatus}</span></td>
+              <td>${r.refundAmount || '—'}</td>
+              <td>${r.carePolicyNo || '—'}</td>
+              <td>${r.carePremium || '—'}</td>
+              <td>${r.careRefund || '—'}</td>
+              <td>${r.ackoPolicyNo || '—'}</td>
+              <td>${r.ackoPremium || '—'}</td>
+              <td>${r.ackoRefund || '—'}</td>
+              <td>${r.opdPolicyNo || '—'}</td>
+              <td>${r.opdPremium || '—'}</td>
+              <td>${r.opdRefund || '—'}</td>
+              <td>${r.refundStatusToChinmay || '—'}</td>
+              <td>${r.amountRefundedToChinmayDate || '—'}</td>
+              <td>${r.refundStatusToCustomer || '—'}</td>
+              <td>${r.amountRefundedToCustomerDate || '—'}</td>
+              <td>${r.remarks || '—'}</td>
+            </tr>
+          `;
+        }).join('');
+      }
+      if (summary) summary.textContent = `Showing 1 to ${rows.length} of ${rows.length} items`;
+    }
+
+    function exportInsuranceRefundReportCSV() {
+      const rows = getInsuranceRefundReportRows();
+      let csv = "Year,Month,Date,Loan Id,Insurance Type,Client's name,Contact Number,Cancellation Status,Refund Amount,Health & Emi Insurance(Care) Policy No,Health & Emi Insurance(Care) Premium,Health & Emi Insurance(Care) Refund Amount,Loss of job Insurance(Acko) Policy No,Loss of job Insurance(Acko) Premium,Loss of job Insurance(Acko) Refund Amount,OPD & Wellness Policy No,OPD & Wellness Premium,OPD & Wellness Refund Amount,Refund Status To Chinmay,Amount Refunded To Chinmay Date,Refund Status To Customer,Amount Refunded To Customer Date,Remarks\n";
+      rows.forEach(r => {
+        const rem = String(r.remarks || '').replace(/"/g, '""');
+        csv += `"${r.year}","${r.month}","${r.date}","${r.loanId}","${r.insuranceType}","${r.clientName}","${r.contactNumber}","${r.cancellationStatus}","${r.refundAmount}","${r.carePolicyNo}","${r.carePremium}","${r.careRefund}","${r.ackoPolicyNo}","${r.ackoPremium}","${r.ackoRefund}","${r.opdPolicyNo}","${r.opdPremium}","${r.opdRefund}","${r.refundStatusToChinmay}","${r.amountRefundedToChinmayDate}","${r.refundStatusToCustomer}","${r.amountRefundedToCustomerDate}","${rem}"\n`;
+      });
+      const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(blob);
+      link.download = `Insurance_Refund_Report_${new Date().toISOString().slice(0, 10)}.csv`;
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      showToast('Exported Insurance Refund Report to CSV.');
+    }
+
+    function switchInsSubtab(tab) {
+      activeInsSubtab = (tab === 'report') ? 'report' : 'requests';
+      const reqBtn = document.getElementById('insSubtabBtn-requests');
+      const repBtn = document.getElementById('insSubtabBtn-report');
+      const reqWrap = document.getElementById('insTableWrapRequests');
+      const repWrap = document.getElementById('insTableWrapReport');
+      const reqFooter = document.getElementById('insTableFooterRequests');
+      const repFooter = document.getElementById('insTableFooterReport');
+      const bulkBtn = document.getElementById('btnInsBulkApprove');
+      const addBtn = document.getElementById('btnInsuranceAddRequest');
+
+      if (reqBtn) {
+        reqBtn.style.background = activeInsSubtab === 'requests' ? '#0F172A' : 'transparent';
+        reqBtn.style.color = activeInsSubtab === 'requests' ? '#FFFFFF' : '#475569';
+      }
+      if (repBtn) {
+        repBtn.style.background = activeInsSubtab === 'report' ? '#0F172A' : 'transparent';
+        repBtn.style.color = activeInsSubtab === 'report' ? '#FFFFFF' : '#475569';
+      }
+      if (reqWrap) reqWrap.style.display = activeInsSubtab === 'requests' ? 'block' : 'none';
+      if (reqFooter) reqFooter.style.display = activeInsSubtab === 'requests' ? 'flex' : 'none';
+      if (repWrap) repWrap.style.display = activeInsSubtab === 'report' ? 'block' : 'none';
+      if (repFooter) repFooter.style.display = activeInsSubtab === 'report' ? 'flex' : 'none';
+      if (bulkBtn) bulkBtn.style.display = activeInsSubtab === 'requests' ? 'inline-flex' : 'none';
+      if (addBtn) addBtn.style.display = activeInsSubtab === 'requests' ? 'inline-flex' : 'none';
+
+      if (activeInsSubtab === 'report') {
+        renderInsuranceRefundReport();
+      } else {
+        renderInsuranceTable();
+      }
+    }
+
     function refreshInsuranceTracker() {
       updateInsuranceKPIs();
-      renderInsuranceTable();
-      showToast('Insurance refund tracker refreshed.');
+      if (activeInsSubtab === 'report') {
+        renderInsuranceRefundReport();
+        showToast('Insurance refund report refreshed.');
+      } else {
+        renderInsuranceTable();
+        showToast('Insurance refund tracker refreshed.');
+      }
     }
 
     function openCustomerProfile(customerName) {
